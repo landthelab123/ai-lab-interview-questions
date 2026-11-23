@@ -1,6 +1,6 @@
 # CoreWeave interview questions and loop (2026)
 
-13 engineering interview questions candidates report from CoreWeave, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[CoreWeave on Land the Lab](https://landthelab.com/companies/coreweave)**.
+13 engineering interview questions candidates report from CoreWeave, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[CoreWeave on Land the Lab](https://landthelab.com/companies/coreweave)**.
 
 ## The loop
 
@@ -24,8 +24,8 @@ What each round grades, its AI policy and how to prep: [CoreWeave interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Concurrent Python CLI that queries a local service](https://landthelab.com/questions/concurrent-python-cli-that-queries-a-local-service) | Coding | Single report | Nov 2026 |
 | [Run a function on several threads and inspect them on Linux](https://landthelab.com/questions/run-a-function-on-several-threads-and-inspect-them-on-linux) | Coding | Single report | Sep 2026 |
-| [Concurrent Python CLI that queries a local service](https://landthelab.com/questions/concurrent-python-cli-that-queries-a-local-service) | Coding | Single report | Sep 2026 |
 
 ### Hiring manager
 
@@ -47,7 +47,7 @@ What each round grades, its AI policy and how to prep: [CoreWeave interview proc
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Design a strongly consistent store for fleet validation results](https://landthelab.com/questions/design-a-strongly-consistent-store-for-fleet-validation-results) | System design | Low | Oct 2026 |
-| [Design a notification system](https://landthelab.com/questions/design-a-notification-system) | System design | Single report | Sep 2026 |
+| [Design a notification system](https://landthelab.com/questions/design-a-notification-system) | System design | Single report | Oct 2026 |
 | [Design a system that distributes work to human workers](https://landthelab.com/questions/design-a-system-that-distributes-work-to-human-workers) | System design | Single report | Jul 2026 |
 | [Design a website monitoring service](https://landthelab.com/questions/design-a-website-monitoring-service) | System design | Single report | Jul 2026 |
 | [Troubleshoot a Kubernetes pod stuck in Pending](https://landthelab.com/questions/troubleshoot-a-kubernetes-pod-stuck-in-pending) | System design | Single report | Jul 2026 |
@@ -55,4 +55,4 @@ What each round grades, its AI policy and how to prep: [CoreWeave interview proc
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

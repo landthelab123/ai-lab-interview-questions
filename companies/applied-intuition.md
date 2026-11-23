@@ -1,6 +1,6 @@
 # Applied Intuition interview questions and loop (2026)
 
-29 engineering interview questions candidates report from Applied Intuition, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Applied Intuition on Land the Lab](https://landthelab.com/companies/applied-intuition)**.
+28 engineering interview questions candidates report from Applied Intuition, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Applied Intuition on Land the Lab](https://landthelab.com/companies/applied-intuition)**.
 
 ## The loop
 
@@ -38,7 +38,6 @@ What each round grades, its AI policy and how to prep: [Applied Intuition interv
 | [Find first and last position of an element in a sorted array](https://landthelab.com/questions/find-first-and-last-position-of-an-element-in-a-sorted-array) | Coding | Single report | Feb 2026 |
 | [Compress a vertex list into unique vertices and indices](https://landthelab.com/questions/compress-a-vertex-list-into-unique-vertices-and-indices) | Coding | Single report | Feb 2026 |
 | [Report timed-out simulations from start, ping and end events](https://landthelab.com/questions/report-timed-out-simulations-from-start-ping-and-end-events) | Coding | Single report | Dec 2025 |
-| [Analyse vehicle speed readings from a JSON feed](https://landthelab.com/questions/analyse-vehicle-speed-readings-from-a-json-feed) | Coding | Single report | Nov 2025 |
 
 ### Hiring manager
 
@@ -76,4 +75,4 @@ What each round grades, its AI policy and how to prep: [Applied Intuition interv
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

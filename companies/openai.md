@@ -1,6 +1,6 @@
 # OpenAI interview questions and loop (2026)
 
-130 engineering interview questions candidates report from OpenAI, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
+129 engineering interview questions candidates report from OpenAI, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
 
 ## The loop
 
@@ -111,7 +111,6 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 | [Design Google Calendar: recurring events, invites and free/busy](https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy) | System design | Low | Jan 2026 |
 | [Design TinyURL: a URL shortener with fast redirects](https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects) | System design | Low | Jan 2026 |
 | [Improve a chatbot's answers to questions it doesn't know](https://landthelab.com/questions/improve-a-chatbot-s-answers-to-questions-it-doesn-t-know) | System design | Single report | Dec 2025 |
-| [Design a webhook delivery system](https://landthelab.com/questions/design-a-webhook-delivery-system) | System design | Low | Nov 2025 |
 
 ### Linux
 
@@ -188,4 +187,4 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

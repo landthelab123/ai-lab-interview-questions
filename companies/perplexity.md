@@ -1,6 +1,6 @@
 # Perplexity interview questions and loop (2026)
 
-14 engineering interview questions candidates report from Perplexity, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Perplexity on Land the Lab](https://landthelab.com/companies/perplexity)**.
+13 engineering interview questions candidates report from Perplexity, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Perplexity on Land the Lab](https://landthelab.com/companies/perplexity)**.
 
 ## The loop
 
@@ -30,7 +30,6 @@ What each round grades, its AI policy and how to prep: [Perplexity interview pro
 | [Agent to-do list with task dependencies](https://landthelab.com/questions/agent-to-do-list-with-task-dependencies) | Coding | Medium | May 2026 |
 | [Design a personal finance aggregator like Mint](https://landthelab.com/questions/design-a-personal-finance-aggregator-like-mint) | System design | Single report | May 2026 |
 | [Train and improve a binary classifier with scikit-learn](https://landthelab.com/questions/train-and-improve-a-binary-classifier-with-scikit-learn) | Coding | Single report | Dec 2025 |
-| [Reservoir sampling and a check that it is uniform](https://landthelab.com/questions/reservoir-sampling-and-a-check-that-it-is-uniform) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
@@ -46,7 +45,7 @@ What each round grades, its AI policy and how to prep: [Perplexity interview pro
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Design durable execution for long-running agent queries](https://landthelab.com/questions/design-durable-execution-for-long-running-agent-queries) | System design | Low | Oct 2026 |
+| [Design durable execution for long-running agent queries](https://landthelab.com/questions/design-durable-execution-for-long-running-agent-queries) | System design | Low | Nov 2026 |
 
 ### System design
 
@@ -62,4 +61,4 @@ What each round grades, its AI policy and how to prep: [Perplexity interview pro
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

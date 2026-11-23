@@ -1,6 +1,6 @@
 # Google interview questions and loop (2026)
 
-316 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
+319 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
 
 ## The loop
 
@@ -22,10 +22,18 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 ## Questions by round
 
+### Recruiter screen
+
+| Question | Type | How often | Last asked |
+|---|---|---|---|
+| [Best time to buy and sell stock](https://landthelab.com/questions/best-time-to-buy-and-sell-stock) | Coding | Single report | Nov 2026 |
+| [Reach the bottom-right cell of a word grid by row and column jumps](https://landthelab.com/questions/reach-the-bottom-right-cell-of-a-word-grid-by-row-and-column-jumps) | Coding | Single report | Nov 2026 |
+
 ### Online assessment
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Word search with a word search II follow-up](https://landthelab.com/questions/word-search-with-a-word-search-ii-follow-up) | Coding |  | Nov 2026 |
 | [Work style and situational judgment assessment](https://landthelab.com/questions/work-style-and-situational-judgment-assessment) | Behavioral | High | Oct 2026 |
 | [Count exam results as failed, passed and passed with honors](https://landthelab.com/questions/count-exam-results-as-failed-passed-and-passed-with-honors) | Coding | Single report | Oct 2026 |
 | [Evenings needed to read a book's chapters in order](https://landthelab.com/questions/evenings-needed-to-read-a-book-s-chapters-in-order) | Coding | Single report | Oct 2026 |
@@ -43,11 +51,15 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Merge sequences into one duplicate-free order, lexicographically smallest](https://landthelab.com/questions/merge-sequences-into-one-duplicate-free-order-lexicographically-smallest) | Coding | Single report | Nov 2026 |
+| [Design a read-only lookup service for a billion identifiers](https://landthelab.com/questions/design-a-read-only-lookup-service-for-a-billion-identifiers) | System design | Single report | Nov 2026 |
+| [Leadership scenarios: an entrenched approach, weak support follow-through, a two-week demo](https://landthelab.com/questions/leadership-scenarios-an-entrenched-approach-weak-support-follow-through-a-two-we) | Behavioral | Single report | Nov 2026 |
 | [Expand placeholders from a variable store](https://landthelab.com/questions/expand-placeholders-from-a-variable-store) | Coding | Low | Nov 2026 |
 | [Group piano notes into hand positions and assign fingers](https://landthelab.com/questions/group-piano-notes-into-hand-positions-and-assign-fingers) | Coding | Single report | Nov 2026 |
 | [Count tree nodes larger than every cross-subtree pair sum and product](https://landthelab.com/questions/count-tree-nodes-larger-than-every-cross-subtree-pair-sum-and-product) | Coding | Single report | Nov 2026 |
 | [Data engineering hiring manager round: systems, scale, stakeholders, messy data](https://landthelab.com/questions/data-engineering-hiring-manager-round-systems-scale-stakeholders-messy-data) | Behavioral | Single report | Nov 2026 |
 | [Explore and clean undocumented 2D image arrays in NumPy](https://landthelab.com/questions/explore-and-clean-undocumented-2d-image-arrays-in-numpy) | Coding | Single report | Nov 2026 |
+| [Shortest distance from all buildings](https://landthelab.com/questions/shortest-distance-from-all-buildings) | Coding | Single report | Nov 2026 |
 | [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Medium | Oct 2026 |
 | [Sum of distances from every node in a tree](https://landthelab.com/questions/sum-of-distances-from-every-node-in-a-tree) | Coding | Single report | Oct 2026 |
 | [Corporate flight bookings: total seats reserved per flight](https://landthelab.com/questions/corporate-flight-bookings-total-seats-reserved-per-flight) | Coding | Single report | Oct 2026 |
@@ -159,10 +171,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Count grid paths from bottom-left to bottom-right](https://landthelab.com/questions/count-grid-paths-from-bottom-left-to-bottom-right) | Coding | Single report | Dec 2025 |
 | [Top K most active users from chat logs](https://landthelab.com/questions/top-k-most-active-users-from-chat-logs) | Coding | Single report | Dec 2025 |
 | [Add two big integers stored as digit lists](https://landthelab.com/questions/add-two-big-integers-stored-as-digit-lists) | Coding | Single report | Nov 2025 |
-| [Count single-colour squares in a character grid](https://landthelab.com/questions/count-single-colour-squares-in-a-character-grid) | Coding | Single report | Nov 2025 |
-| [Safe ranges between planets' gravity zones](https://landthelab.com/questions/safe-ranges-between-planets-gravity-zones) | Coding | Single report | Nov 2025 |
-| [Mode of a ternary search tree](https://landthelab.com/questions/mode-of-a-ternary-search-tree) | Coding | Single report | Nov 2025 |
-| [Settle group trip expenses with the fewest transfers](https://landthelab.com/questions/settle-group-trip-expenses-with-the-fewest-transfers) | Coding | Single report | Nov 2025 |
 
 ### Behavioral and leadership
 
@@ -188,6 +196,7 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Evaluate nested add and sub expressions](https://landthelab.com/questions/evaluate-nested-add-and-sub-expressions) | Coding | Low | Nov 2026 |
 | [Random pick with weight](https://landthelab.com/questions/random-pick-with-weight) | Coding | Single report | Oct 2026 |
 | [URL router with single-segment wildcards](https://landthelab.com/questions/url-router-with-single-segment-wildcards) | Coding | Single report | Oct 2026 |
 | [Reachability in a time-indexed train schedule](https://landthelab.com/questions/reachability-in-a-time-indexed-train-schedule) | Coding | Single report | Oct 2026 |
@@ -236,7 +245,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Every ordered sum of 1s and 2s that makes n](https://landthelab.com/questions/every-ordered-sum-of-1s-and-2s-that-makes-n) | Coding | Single report | Jun 2026 |
 | [Find a pattern across the leaf text of a binary tree](https://landthelab.com/questions/find-a-pattern-across-the-leaf-text-of-a-binary-tree) | Coding | Single report | Jun 2026 |
 | [Longest path of equal-valued tree nodes](https://landthelab.com/questions/longest-path-of-equal-valued-tree-nodes) | Coding | Single report | Jun 2026 |
-| [Evaluate nested add and sub expressions](https://landthelab.com/questions/evaluate-nested-add-and-sub-expressions) | Coding | Low | Jun 2026 |
 | [Boolean expression tree with leaf flips](https://landthelab.com/questions/boolean-expression-tree-with-leaf-flips) | Coding | Single report | Jun 2026 |
 | [Stream of points: remove any pair within a distance](https://landthelab.com/questions/stream-of-points-remove-any-pair-within-a-distance) | Coding | Single report | Jun 2026 |
 | [Employee shift timeline table](https://landthelab.com/questions/employee-shift-timeline-table) | Coding | Single report | Jun 2026 |
@@ -375,4 +383,4 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Apple interview questions and loop (2026)
 
-105 engineering interview questions candidates report from Apple, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
+105 engineering interview questions candidates report from Apple, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -26,6 +26,7 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Count subarrays with product less than K, then equal to K, then list them](https://landthelab.com/questions/count-subarrays-with-product-less-than-k-then-equal-to-k-then-list-them) | Coding | Single report | Nov 2026 |
 | [Food rating system: top-rated dish in each cuisine](https://landthelab.com/questions/food-rating-system-top-rated-dish-in-each-cuisine) | Coding | Single report | Oct 2026 |
 | [Validate a binary search tree](https://landthelab.com/questions/validate-a-binary-search-tree) | Coding | Single report | Oct 2026 |
 | [Is the store open? Hours with split shifts and overnight windows](https://landthelab.com/questions/is-the-store-open-hours-with-split-shifts-and-overnight-windows) | Coding | Single report | Oct 2026 |
@@ -86,7 +87,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [TF-IDF scoring for documents](https://landthelab.com/questions/tf-idf-scoring-for-documents) | Coding | Single report | Dec 2025 |
 | [Clock domain crossing synchronizers and RTL lint](https://landthelab.com/questions/clock-domain-crossing-synchronizers-and-rtl-lint) | Coding | Low | Dec 2025 |
 | [Count intervals covering a point](https://landthelab.com/questions/count-intervals-covering-a-point) | Coding | Single report | Nov 2025 |
-| [Most frequent key without max()](https://landthelab.com/questions/most-frequent-key-without-max) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
@@ -158,4 +158,4 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

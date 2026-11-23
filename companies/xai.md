@@ -2,7 +2,7 @@
 
 *Formerly xAI.*
 
-40 engineering interview questions candidates report from SpaceXAI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[SpaceXAI on Land the Lab](https://landthelab.com/companies/xai)**.
+39 engineering interview questions candidates report from SpaceXAI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[SpaceXAI on Land the Lab](https://landthelab.com/companies/xai)**.
 
 ## The loop
 
@@ -28,7 +28,6 @@ What each round grades, its AI policy and how to prep: [SpaceXAI interview proce
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Recruiter screen: motivation, background and logistics](https://landthelab.com/questions/recruiter-screen-motivation-background-and-logistics) | Behavioral | High | Jun 2026 |
-| [How would you prevent hallucinations in an LLM-based system?](https://landthelab.com/questions/how-would-you-prevent-hallucinations-in-an-llm-based-system) | AI/ML design | Single report | Nov 2025 |
 | [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral |  |  |
 
 ### Take-home
@@ -105,4 +104,4 @@ What each round grades, its AI policy and how to prep: [SpaceXAI interview proce
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

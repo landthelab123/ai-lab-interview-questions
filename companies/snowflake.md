@@ -1,6 +1,6 @@
 # Snowflake interview questions and loop (2026)
 
-80 engineering interview questions candidates report from Snowflake, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
+81 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
 
 ## The loop
 
@@ -29,6 +29,7 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a logging library with pluggable sinks: event table, cloud storage, stdout](https://landthelab.com/questions/design-a-logging-library-with-pluggable-sinks-event-table-cloud-storage-stdout) | OO design | Single report | Nov 2026 |
 | [Design TinyURL: a URL shortener with fast redirects](https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects) | System design | Single report | Oct 2026 |
 | [Nearest person-to-cake distance and greedy closest-pair matching](https://landthelab.com/questions/nearest-person-to-cake-distance-and-greedy-closest-pair-matching) | Coding | Single report | Oct 2026 |
 | [Fewest node additions and removals to make a binary tree perfect](https://landthelab.com/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect) | Coding | Single report | Oct 2026 |
@@ -69,8 +70,8 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Four in a row: check a winning move](https://landthelab.com/questions/four-in-a-row-check-a-winning-move) | Coding | Low | Nov 2026 |
 | [Limit tree height by deleting nodes](https://landthelab.com/questions/limit-tree-height-by-deleting-nodes) | Coding | Medium | Oct 2026 |
-| [Four in a row: check a winning move](https://landthelab.com/questions/four-in-a-row-check-a-winning-move) | Coding | Low | Oct 2026 |
 | [Build reporting trees from employee-manager pairs](https://landthelab.com/questions/build-reporting-trees-from-employee-manager-pairs) | Coding | Single report | Sep 2026 |
 | [Insert, delete and get random in O(1) with duplicates](https://landthelab.com/questions/insert-delete-and-get-random-in-o-1-with-duplicates) | Coding | Single report | Sep 2026 |
 | [Maximum overlap of closed intervals](https://landthelab.com/questions/maximum-overlap-of-closed-intervals) | Coding | Single report | Sep 2026 |
@@ -131,4 +132,4 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

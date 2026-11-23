@@ -1,6 +1,6 @@
 # AI lab interview questions (2026)
 
-2331 real engineering interview questions from 52 AI labs and top tech companies — OpenAI, Anthropic, Google DeepMind, SpaceXAI and more — by company and round, with how often each is asked and when it was last reported. Updated every week.
+2334 real engineering interview questions from 52 AI labs and top tech companies — OpenAI, Anthropic, Google DeepMind, SpaceXAI and more — by company and round, with how often each is asked and when it was last reported. Updated every week.
 
 Each question links to its page on **[Land the Lab](https://landthelab.com)**, with a worked answer, a rubric for L4/L5/L6 and an AI coach that grades your own attempt.
 
@@ -19,9 +19,9 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 
 | Company | Questions | Rounds in the loop | Last reported |
 |---|---|---|---|
-| [OpenAI](companies/openai.md) | 130 | 8 | Nov 2026 |
+| [OpenAI](companies/openai.md) | 129 | 8 | Nov 2026 |
 | [Anthropic](companies/anthropic.md) | 62 | 9 | Oct 2026 |
-| [SpaceXAI](companies/xai.md) | 40 | 8 | Oct 2026 |
+| [SpaceXAI](companies/xai.md) | 39 | 8 | Oct 2026 |
 | [Cursor](companies/cursor.md) | 14 | 6 | Oct 2026 |
 | [Microsoft AI](companies/microsoft-ai.md) | 8 | 4 | Oct 2026 |
 | [Mistral AI](companies/mistral-ai.md) | 8 | 5 | Sep 2026 |
@@ -32,7 +32,7 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 | Company | Questions | Rounds in the loop | Last reported |
 |---|---|---|---|
 | [Scale AI](companies/scale-ai.md) | 23 | 9 | Oct 2026 |
-| [CoreWeave](companies/coreweave.md) | 13 | 7 | Oct 2026 |
+| [CoreWeave](companies/coreweave.md) | 13 | 7 | Nov 2026 |
 | [Baseten](companies/baseten.md) | 12 | 5 | Oct 2026 |
 | [Hugging Face](companies/hugging-face.md) | 10 | 6 |  |
 | [Modal](companies/modal.md) | 8 | 3 | Sep 2026 |
@@ -68,7 +68,7 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 | [Glean](companies/glean.md) | 27 | 8 | Nov 2026 |
 | [Harvey](companies/harvey.md) | 24 | 8 | Nov 2026 |
 | [Decagon](companies/decagon.md) | 16 | 6 | Nov 2026 |
-| [Perplexity](companies/perplexity.md) | 14 | 8 | Nov 2026 |
+| [Perplexity](companies/perplexity.md) | 13 | 8 | Nov 2026 |
 | [Abridge](companies/abridge.md) | 9 | 6 | Oct 2026 |
 | [Sierra](companies/sierra.md) | 9 | 8 | Nov 2026 |
 | [Hebbia](companies/hebbia.md) | 7 | 5 | Jun 2026 |
@@ -78,7 +78,7 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 | Company | Questions | Rounds in the loop | Last reported |
 |---|---|---|---|
 | [Waymo](companies/waymo.md) | 68 | 7 | Oct 2026 |
-| [Applied Intuition](companies/applied-intuition.md) | 29 | 7 | Nov 2026 |
+| [Applied Intuition](companies/applied-intuition.md) | 28 | 7 | Nov 2026 |
 | [Nuro](companies/nuro.md) | 27 | 5 | Oct 2026 |
 | [Physical Intelligence](companies/physical-intelligence.md) | 2 | 3 | Sep 2026 |
 
@@ -86,11 +86,11 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 
 | Company | Questions | Rounds in the loop | Last reported |
 |---|---|---|---|
-| [Google](companies/google.md) | 316 | 9 | Nov 2026 |
-| [Amazon](companies/amazon.md) | 297 | 8 | Nov 2026 |
+| [Google](companies/google.md) | 319 | 9 | Nov 2026 |
+| [Amazon](companies/amazon.md) | 301 | 8 | Nov 2026 |
 | [Microsoft](companies/microsoft.md) | 218 | 6 | Nov 2026 |
-| [Meta](companies/meta.md) | 173 | 8 | Nov 2026 |
-| [Apple](companies/apple.md) | 105 | 7 | Oct 2026 |
+| [Meta](companies/meta.md) | 172 | 8 | Nov 2026 |
+| [Apple](companies/apple.md) | 105 | 7 | Nov 2026 |
 | [Nvidia](companies/nvidia.md) | 57 | 8 | Oct 2026 |
 | [Netflix](companies/netflix.md) | 43 | 7 | Oct 2026 |
 | [Tesla](companies/tesla.md) | 38 | 7 | Sep 2026 |
@@ -99,11 +99,11 @@ Free to use with a link back to [Land the Lab](https://landthelab.com).
 
 | Company | Questions | Rounds in the loop | Last reported |
 |---|---|---|---|
-| [Uber](companies/uber.md) | 118 | 7 | Oct 2026 |
-| [Snowflake](companies/snowflake.md) | 80 | 6 | Oct 2026 |
+| [Uber](companies/uber.md) | 117 | 7 | Oct 2026 |
+| [Snowflake](companies/snowflake.md) | 81 | 6 | Nov 2026 |
 | [Stripe](companies/stripe.md) | 76 | 8 | Nov 2026 |
-| [Airbnb](companies/airbnb.md) | 65 | 10 | Nov 2026 |
-| [Databricks](companies/databricks.md) | 59 | 9 | Oct 2026 |
+| [Airbnb](companies/airbnb.md) | 67 | 10 | Nov 2026 |
+| [Databricks](companies/databricks.md) | 58 | 9 | Nov 2026 |
 | [Figma](companies/figma.md) | 21 | 8 | Nov 2026 |
 | [Notion](companies/notion.md) | 13 | 8 | Jun 2026 |
 
@@ -127,4 +127,4 @@ Questions come from candidates' reports and are written up in our own words.
 - [How the data works](https://landthelab.com/about)
 - [Pricing](https://landthelab.com/pricing): free to start with 5 credits, each unlocking a question and its worked answers; plans unlock every answer
 
-Updated 2026-11-16.
+Updated 2026-11-23.

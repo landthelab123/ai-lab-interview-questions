@@ -14,7 +14,6 @@ Airbnb,airbnb,Design a duplicate listing detection system,https://landthelab.com
 Airbnb,airbnb,Design an ad click aggregation system,https://landthelab.com/questions/design-an-ad-click-aggregation-system,System design,unconfirmed,,
 Airbnb,airbnb,Design an online chess game,https://landthelab.com/questions/design-an-online-chess-game,System design,unconfirmed,,
 Airbnb,airbnb,"Design Google Calendar: recurring events, invites and free/busy",https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy,System design,unconfirmed,,
-Airbnb,airbnb,Justify articles to a fixed line width,https://landthelab.com/questions/justify-articles-to-a-fixed-line-width,Coding,unconfirmed,,
 Airbnb,airbnb,Maximum profit from unit-time tasks with deadlines,https://landthelab.com/questions/maximum-profit-from-unit-time-tasks-with-deadlines,Coding,unconfirmed,,
 Airbnb,airbnb,Median of a large unsorted array in linear time,https://landthelab.com/questions/median-of-a-large-unsorted-array-in-linear-time,Coding,unconfirmed,,
 Airbnb,airbnb,Minimum starting vertices to reach a cyclic directed graph,https://landthelab.com/questions/minimum-starting-vertices-to-reach-a-cyclic-directed-graph,Coding,unconfirmed,,
@@ -72,7 +71,10 @@ Airbnb,airbnb,"Banking system with transfers, cashback and account merges",https
 Airbnb,airbnb,Task manager with user quotas and expiring assignments,https://landthelab.com/questions/task-manager-with-user-quotas-and-expiring-assignments,Coding,oa,Low,2026-09-25
 Airbnb,airbnb,Behavioral round on company values,https://landthelab.com/questions/behavioral-round-on-company-values,Behavioral,values,High,2026-09-30
 Airbnb,airbnb,"In-memory database in levels: scans, TTL, backup and restore",https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore,Coding,oa,Single report,2026-10-02
+Airbnb,airbnb,Chained reader that streams characters across a list of sound tracks,https://landthelab.com/questions/chained-reader-that-streams-characters-across-a-list-of-sound-tracks,Coding,phone_screen,Single report,2026-10-30
+Airbnb,airbnb,Justify articles to a fixed line width,https://landthelab.com/questions/justify-articles-to-a-fixed-line-width,Coding,phone_screen,Single report,2026-10-30
 Airbnb,airbnb,"Bank ledger with activity ranking, accepted transfers and merges",https://landthelab.com/questions/bank-ledger-with-activity-ranking-accepted-transfers-and-merges,Coding,oa,Single report,2026-11-05
+Airbnb,airbnb,"Banking system with scheduled payments, account merges and balance history",https://landthelab.com/questions/banking-system-with-scheduled-payments-account-merges-and-balance-history,Coding,oa,Single report,2026-11-13
 Amazon,amazon,Best k-day run in a cyclic sprint schedule,https://landthelab.com/questions/best-k-day-run-in-a-cyclic-sprint-schedule,Coding,unconfirmed,,
 Amazon,amazon,Cake order fulfillment check,https://landthelab.com/questions/cake-order-fulfillment-check,Coding,unconfirmed,,
 Amazon,amazon,Compress an n-ary tree by promoting children,https://landthelab.com/questions/compress-an-n-ary-tree-by-promoting-children,Coding,unconfirmed,,
@@ -102,7 +104,6 @@ Amazon,amazon,"Design an ATM: card, PIN, balance, withdrawals and deposits",http
 Amazon,amazon,Design ChatGPT,https://landthelab.com/questions/design-chatgpt,System design,unconfirmed,,
 Amazon,amazon,Design tic-tac-toe: an N-by-N game with win detection,https://landthelab.com/questions/design-tic-tac-toe-an-n-by-n-game-with-win-detection,OO design,unconfirmed,,
 Amazon,amazon,Design typeahead search suggestions ranked by popularity,https://landthelab.com/questions/design-typeahead-search-suggestions-ranked-by-popularity,System design,unconfirmed,,
-Amazon,amazon,"Design YouTube: video upload, transcoding and streaming",https://landthelab.com/questions/design-youtube-video-upload-transcoding-and-streaming,System design,unconfirmed,,
 Amazon,amazon,Detect disguised abusive words in comments,https://landthelab.com/questions/detect-disguised-abusive-words-in-comments,Coding,unconfirmed,,
 Amazon,amazon,Disk block writes with limited write cycles,https://landthelab.com/questions/disk-block-writes-with-limited-write-cycles,Coding,unconfirmed,,
 Amazon,amazon,Fewest append-to-end moves to reverse a binary image,https://landthelab.com/questions/fewest-append-to-end-moves-to-reverse-a-binary-image,Coding,unconfirmed,,
@@ -135,12 +136,6 @@ Amazon,amazon,Split a string into blocks that match the prefix's letter counts,h
 Amazon,amazon,Split parcels into the most balanced shipments,https://landthelab.com/questions/split-parcels-into-the-most-balanced-shipments,Coding,unconfirmed,,
 Amazon,amazon,Take down servers in a reliability drill with minimum total requests,https://landthelab.com/questions/take-down-servers-in-a-reliability-drill-with-minimum-total-requests,Coding,unconfirmed,,
 Amazon,amazon,Two-player card game simulation,https://landthelab.com/questions/two-player-card-game-simulation,Coding,unconfirmed,,
-Amazon,amazon,Design an online Minesweeper platform,https://landthelab.com/questions/design-an-online-minesweeper-platform,System design,system_design,Single report,2025-11-17
-Amazon,amazon,Design a logo infringement detection system,https://landthelab.com/questions/design-a-logo-infringement-detection-system,AI/ML design,system_design,Single report,2025-11-18
-Amazon,amazon,Implement a decoder-only GPT model,https://landthelab.com/questions/implement-a-decoder-only-gpt-model,Coding,coding,Single report,2025-11-18
-Amazon,amazon,"LFU cache, then distribute it",https://landthelab.com/questions/lfu-cache-then-distribute-it,Coding,coding,Single report,2025-11-18
-Amazon,amazon,Container with most water,https://landthelab.com/questions/container-with-most-water,Coding,phone_screen,Single report,2025-11-22
-Amazon,amazon,Design a hash map without built-in libraries,https://landthelab.com/questions/design-a-hash-map-without-built-in-libraries,Coding,phone_screen,Single report,2025-11-22
 Amazon,amazon,Parking lot occupancy peaks from entry and exit events,https://landthelab.com/questions/parking-lot-occupancy-peaks-from-entry-and-exit-events,Coding,phone_screen,Single report,2025-12-02
 Amazon,amazon,Shortest path in a grid with obstacles,https://landthelab.com/questions/shortest-path-in-a-grid-with-obstacles,Coding,coding,Low,2025-12-08
 Amazon,amazon,Design an LLM output quality validation system,https://landthelab.com/questions/design-an-llm-output-quality-validation-system,System design,system_design,Single report,2025-12-08
@@ -183,7 +178,6 @@ Amazon,amazon,Find when failures started in a log,https://landthelab.com/questio
 Amazon,amazon,"Inheritance, polymorphism, constructors and destructors",https://landthelab.com/questions/inheritance-polymorphism-constructors-and-destructors,Coding,phone_screen,Single report,2026-01-22
 Amazon,amazon,Print the odd numbers in a list,https://landthelab.com/questions/print-the-odd-numbers-in-a-list,Coding,phone_screen,Single report,2026-01-22
 Amazon,amazon,Responsive grid of fixed-size boxes,https://landthelab.com/questions/responsive-grid-of-fixed-size-boxes,Coding,phone_screen,Single report,2026-01-22
-Amazon,amazon,Serialize and deserialize a binary tree,https://landthelab.com/questions/serialize-and-deserialize-a-binary-tree,Coding,phone_screen,Single report,2026-01-22
 Amazon,amazon,Weighted 01 and 10 subsequence pairs with wildcards,https://landthelab.com/questions/weighted-01-and-10-subsequence-pairs-with-wildcards,Coding,oa,Single report,2026-01-27
 Amazon,amazon,Word break: split a string into dictionary words,https://landthelab.com/questions/word-break-split-a-string-into-dictionary-words,Coding,coding,Low,2026-02-02
 Amazon,amazon,Design a multi-provider financial dashboard,https://landthelab.com/questions/design-a-multi-provider-financial-dashboard,System design,system_design,Single report,2026-02-02
@@ -299,14 +293,12 @@ Amazon,amazon,Sliding window maximum over an array and a stream,https://landthel
 Amazon,amazon,Train fare calculator with a weekend cap,https://landthelab.com/questions/train-fare-calculator-with-a-weekend-cap,Coding,coding,Single report,2026-08-29
 Amazon,amazon,Tell me about a time you helped a struggling teammate,https://landthelab.com/questions/tell-me-about-a-time-you-helped-a-struggling-teammate,Behavioral,values,Low,2026-08-30
 Amazon,amazon,Valid palindrome ignoring case and punctuation,https://landthelab.com/questions/valid-palindrome-ignoring-case-and-punctuation,Coding,phone_screen,Single report,2026-08-30
-Amazon,amazon,Top K frequent elements,https://landthelab.com/questions/top-k-frequent-elements,Coding,phone_screen,Medium,2026-09-02
 Amazon,amazon,Find the median from a data stream,https://landthelab.com/questions/find-the-median-from-a-data-stream,Coding,coding,Low,2026-09-02
 Amazon,amazon,Linked-list queue with deletions,https://landthelab.com/questions/linked-list-queue-with-deletions,Coding,coding,Single report,2026-09-02
 Amazon,amazon,Design a distributed job scheduler,https://landthelab.com/questions/design-a-distributed-job-scheduler,System design,system_design,Low,2026-09-03
 Amazon,amazon,Add one delivery center to minimize the worst distance,https://landthelab.com/questions/add-one-delivery-center-to-minimize-the-worst-distance,Coding,oa,Low,2026-09-04
 Amazon,amazon,Design a shopping cart (object-oriented),https://landthelab.com/questions/design-a-shopping-cart-object-oriented,OO design,coding,Low,2026-09-05
 Amazon,amazon,Decoder-only LLM architecture and how vLLM serves it,https://landthelab.com/questions/decoder-only-llm-architecture-and-how-vllm-serves-it,AI/ML design,system_design,Single report,2026-09-05
-Amazon,amazon,Design a pizza price calculator,https://landthelab.com/questions/design-a-pizza-price-calculator,OO design,coding,Single report,2026-09-05
 Amazon,amazon,Fewest edge moves to connect a graph,https://landthelab.com/questions/fewest-edge-moves-to-connect-a-graph,Coding,coding,Single report,2026-09-05
 Amazon,amazon,Simplify an arithmetic expression tree,https://landthelab.com/questions/simplify-an-arithmetic-expression-tree,Coding,coding,Single report,2026-09-05
 Amazon,amazon,Temporal key-value store with point-in-time reads and restore,https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore,Coding,phone_screen,Single report,2026-09-05
@@ -321,7 +313,6 @@ Amazon,amazon,Design a distribution-center inventory update service,https://land
 Amazon,amazon,Order dependent tasks and find what must rerun,https://landthelab.com/questions/order-dependent-tasks-and-find-what-must-rerun,Coding,coding,Single report,2026-09-14
 Amazon,amazon,Lowest common ancestor in a binary search tree,https://landthelab.com/questions/lowest-common-ancestor-in-a-binary-search-tree,Coding,phone_screen,Low,2026-09-15
 Amazon,amazon,Ones and zeroes: most strings within zero and one budgets,https://landthelab.com/questions/ones-and-zeroes-most-strings-within-zero-and-one-budgets,Coding,phone_screen,Single report,2026-09-15
-Amazon,amazon,Maximize the bitwise AND of k elements with an increment budget,https://landthelab.com/questions/maximize-the-bitwise-and-of-k-elements-with-an-increment-budget,Coding,oa,Low,2026-09-16
 Amazon,amazon,Unix find command with pluggable filters,https://landthelab.com/questions/unix-find-command-with-pluggable-filters,Coding,coding,Medium,2026-09-18
 Amazon,amazon,Merge sorted event streams into one timestamp-ordered iterator,https://landthelab.com/questions/merge-sorted-event-streams-into-one-timestamp-ordered-iterator,Coding,coding,Single report,2026-09-18
 Amazon,amazon,Project deep dive: present a project you led,https://landthelab.com/questions/project-deep-dive-present-a-project-you-led,Behavioral,values,Medium,2026-09-20
@@ -339,7 +330,6 @@ Amazon,amazon,Tell me about a time you overcame a major obstacle,https://landthe
 Amazon,amazon,Lowest common manager in an org chart,https://landthelab.com/questions/lowest-common-manager-in-an-org-chart,Coding,coding,Low,2026-10-02
 Amazon,amazon,Maximum frequency stack: pop the most frequent value,https://landthelab.com/questions/maximum-frequency-stack-pop-the-most-frequent-value,Coding,coding,Low,2026-10-02
 Amazon,amazon,Tell me about a time you improved things for a customer,https://landthelab.com/questions/tell-me-about-a-time-you-improved-things-for-a-customer,Behavioral,phone_screen,Low,2026-10-02
-Amazon,amazon,Implement an LRU cache,https://landthelab.com/questions/implement-an-lru-cache,Coding,coding,Single report,2026-10-03
 Amazon,amazon,Largest permutation after sorting one fixed-length window,https://landthelab.com/questions/largest-permutation-after-sorting-one-fixed-length-window,Coding,oa,Single report,2026-10-08
 Amazon,amazon,AI-agent security detection over streaming telemetry,https://landthelab.com/questions/ai-agent-security-detection-over-streaming-telemetry,System design,phone_screen,Single report,2026-10-09
 Amazon,amazon,Find every recipe you can make from your supplies,https://landthelab.com/questions/find-every-recipe-you-can-make-from-your-supplies,Coding,phone_screen,Single report,2026-10-09
@@ -359,6 +349,10 @@ Amazon,amazon,Count the set bits in a 32-bit unsigned integer,https://landthelab
 Amazon,amazon,Design a power-loss-safe bootloader for firmware updates,https://landthelab.com/questions/design-a-power-loss-safe-bootloader-for-firmware-updates,System design,phone_screen,Single report,2026-10-31
 Amazon,amazon,Fixed-capacity circular buffer with O(1) push and pop,https://landthelab.com/questions/fixed-capacity-circular-buffer-with-o-1-push-and-pop,Coding,coding,Single report,2026-10-31
 Amazon,amazon,Reverse a string in place,https://landthelab.com/questions/reverse-a-string-in-place,Coding,phone_screen,Single report,2026-10-31
+Amazon,amazon,Consistent hashing ring: route packets to servers with few reassignments,https://landthelab.com/questions/consistent-hashing-ring-route-packets-to-servers-with-few-reassignments,Coding,phone_screen,Single report,2026-11-04
+Amazon,amazon,Assign cookies to satisfy the most children,https://landthelab.com/questions/assign-cookies-to-satisfy-the-most-children,Coding,coding,Single report,2026-11-10
+Amazon,amazon,Design an inventory system with reservations,https://landthelab.com/questions/design-an-inventory-system-with-reservations,System design,system_design,Single report,2026-11-10
+Amazon,amazon,Maximum root-to-leaf path sum in a binary tree,https://landthelab.com/questions/maximum-root-to-leaf-path-sum-in-a-binary-tree,Coding,coding,Single report,2026-11-10
 Amazon,amazon,Behavioral stories for the Leadership Principles,https://landthelab.com/questions/behavioral-stories-for-the-leadership-principles,Behavioral,values,Very high,2026-11-11
 Amazon,amazon,How do you use AI in your work?,https://landthelab.com/questions/how-do-you-use-ai-in-your-work,Behavioral,values,Very high,2026-11-11
 Amazon,amazon,Tell me about a time you disagreed with your team,https://landthelab.com/questions/tell-me-about-a-time-you-disagreed-with-your-team,Behavioral,values,High,2026-11-11
@@ -370,6 +364,18 @@ Amazon,amazon,Tell me about a mistake you made,https://landthelab.com/questions/
 Amazon,amazon,Word search with a word search II follow-up,https://landthelab.com/questions/word-search-with-a-word-search-ii-follow-up,Coding,coding,Low,2026-11-11
 Amazon,amazon,Design a parking lot,https://landthelab.com/questions/design-a-parking-lot,OO design,phone_screen,Single report,2026-11-11
 Amazon,amazon,Ticket reservations with 10-minute holds and a per-user cap,https://landthelab.com/questions/ticket-reservations-with-10-minute-holds-and-a-per-user-cap,OO design,phone_screen,Single report,2026-11-11
+Amazon,amazon,Top K frequent elements,https://landthelab.com/questions/top-k-frequent-elements,Coding,phone_screen,Medium,2026-11-14
+Amazon,amazon,Find the second-largest distinct value in an array,https://landthelab.com/questions/find-the-second-largest-distinct-value-in-an-array,Coding,phone_screen,Single report,2026-11-14
+Amazon,amazon,Jump game: can you reach the last index?,https://landthelab.com/questions/jump-game-can-you-reach-the-last-index,Coding,phone_screen,Single report,2026-11-16
+Amazon,amazon,Static IR checks for tensor shape and layout in an ML compiler,https://landthelab.com/questions/static-ir-checks-for-tensor-shape-and-layout-in-an-ml-compiler,System design,phone_screen,Single report,2026-11-16
+Amazon,amazon,Debug a movie review app: broken rate limiting and comment word filter,https://landthelab.com/questions/debug-a-movie-review-app-broken-rate-limiting-and-comment-word-filter,Coding,oa,Single report,2026-11-17
+Amazon,amazon,Design a pizza price calculator,https://landthelab.com/questions/design-a-pizza-price-calculator,OO design,coding,Single report,2026-11-18
+Amazon,amazon,"Design YouTube: video upload, transcoding and streaming",https://landthelab.com/questions/design-youtube-video-upload-transcoding-and-streaming,System design,system_design,Single report,2026-11-18
+Amazon,amazon,Implement an LRU cache,https://landthelab.com/questions/implement-an-lru-cache,Coding,coding,Single report,2026-11-18
+Amazon,amazon,Largest all-ones square and rectangle in a binary matrix,https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix,Coding,coding,Single report,2026-11-18
+Amazon,amazon,Serialize and deserialize a binary tree,https://landthelab.com/questions/serialize-and-deserialize-a-binary-tree,Coding,phone_screen,Single report,2026-11-18
+Amazon,amazon,Maximize the bitwise AND of k elements with an increment budget,https://landthelab.com/questions/maximize-the-bitwise-and-of-k-elements-with-an-increment-budget,Coding,oa,Low,2026-11-21
+Amazon,amazon,Design a refund processing workflow,https://landthelab.com/questions/design-a-refund-processing-workflow,System design,phone_screen,Single report,2026-11-21
 Anthropic,anthropic,Build your story bank,https://landthelab.com/questions/build-your-story-bank,Behavioral,hiring_manager,,
 Anthropic,anthropic,Design an AI coding agent sandbox,https://landthelab.com/questions/design-an-ai-coding-agent-sandbox,System design,unconfirmed,,
 Anthropic,anthropic,Design review: an eval gate for model launches,https://landthelab.com/questions/design-review-an-eval-gate-for-model-launches,AI/ML design,system_design,,
@@ -435,7 +441,6 @@ Anthropic,anthropic,Concurrent same-host web crawler,https://landthelab.com/ques
 Anyscale,anyscale,Text justification: fully justify words to a fixed line width,https://landthelab.com/questions/text-justification-fully-justify-words-to-a-fixed-line-width,Coding,phone_screen,Low,2026-08-30
 Anyscale,anyscale,Redundant connection in a directed graph,https://landthelab.com/questions/redundant-connection-in-a-directed-graph,Coding,phone_screen,Single report,2026-08-30
 Anyscale,anyscale,Design a service that calls a URL with a JSON payload at a scheduled time,https://landthelab.com/questions/design-a-service-that-calls-a-url-with-a-json-payload-at-a-scheduled-time,System design,system_design,Low,2026-10-19
-Apple,apple,Most frequent key without max(),https://landthelab.com/questions/most-frequent-key-without-max,Coding,phone_screen,Single report,2025-11-16
 Apple,apple,Count intervals covering a point,https://landthelab.com/questions/count-intervals-covering-a-point,Coding,phone_screen,Single report,2025-11-27
 Apple,apple,Clock domain crossing synchronizers and RTL lint,https://landthelab.com/questions/clock-domain-crossing-synchronizers-and-rtl-lint,Coding,phone_screen,Low,2025-12-08
 Apple,apple,Design a multimodal RAG assistant,https://landthelab.com/questions/design-a-multimodal-rag-assistant,System design,phone_screen,Single report,2025-12-15
@@ -540,7 +545,7 @@ Apple,apple,Unit conversion ratio queries with modular answers,https://landthela
 Apple,apple,Is the store open? Hours with split shifts and overnight windows,https://landthelab.com/questions/is-the-store-open-hours-with-split-shifts-and-overnight-windows,Coding,phone_screen,Single report,2026-10-07
 Apple,apple,Validate a binary search tree,https://landthelab.com/questions/validate-a-binary-search-tree,Coding,phone_screen,Single report,2026-10-23
 Apple,apple,Food rating system: top-rated dish in each cuisine,https://landthelab.com/questions/food-rating-system-top-rated-dish-in-each-cuisine,Coding,phone_screen,Single report,2026-10-25
-Applied Intuition,applied-intuition,Analyse vehicle speed readings from a JSON feed,https://landthelab.com/questions/analyse-vehicle-speed-readings-from-a-json-feed,Coding,phone_screen,Single report,2025-11-16
+Apple,apple,"Count subarrays with product less than K, then equal to K, then list them",https://landthelab.com/questions/count-subarrays-with-product-less-than-k-then-equal-to-k-then-list-them,Coding,phone_screen,Single report,2026-11-11
 Applied Intuition,applied-intuition,"Report timed-out simulations from start, ping and end events",https://landthelab.com/questions/report-timed-out-simulations-from-start-ping-and-end-events,Coding,phone_screen,Single report,2025-12-08
 Applied Intuition,applied-intuition,Compress a vertex list into unique vertices and indices,https://landthelab.com/questions/compress-a-vertex-list-into-unique-vertices-and-indices,Coding,phone_screen,Single report,2026-02-11
 Applied Intuition,applied-intuition,Design a simulator that replays recorded left-turn scenarios,https://landthelab.com/questions/design-a-simulator-that-replays-recorded-left-turn-scenarios,System design,system_design,Single report,2026-02-11
@@ -608,11 +613,11 @@ CoreWeave,coreweave,Design a system that distributes work to human workers,https
 CoreWeave,coreweave,Design a website monitoring service,https://landthelab.com/questions/design-a-website-monitoring-service,System design,system_design,Single report,2026-07-02
 CoreWeave,coreweave,Represent and evaluate boolean predicate expressions,https://landthelab.com/questions/represent-and-evaluate-boolean-predicate-expressions,Coding,coding,Single report,2026-07-02
 CoreWeave,coreweave,Tree class with depth-first and breadth-first operations,https://landthelab.com/questions/tree-class-with-depth-first-and-breadth-first-operations,OO design,coding,Single report,2026-07-02
-CoreWeave,coreweave,Concurrent Python CLI that queries a local service,https://landthelab.com/questions/concurrent-python-cli-that-queries-a-local-service,Coding,phone_screen,Single report,2026-09-06
 CoreWeave,coreweave,Run a function on several threads and inspect them on Linux,https://landthelab.com/questions/run-a-function-on-several-threads-and-inspect-them-on-linux,Coding,phone_screen,Single report,2026-09-26
-CoreWeave,coreweave,Design a notification system,https://landthelab.com/questions/design-a-notification-system,System design,system_design,Single report,2026-09-29
 CoreWeave,coreweave,Why build it in-house instead of adopting an existing tool?,https://landthelab.com/questions/why-build-it-in-house-instead-of-adopting-an-existing-tool,Behavioral,hiring_manager,Single report,2026-09-29
 CoreWeave,coreweave,Design a strongly consistent store for fleet validation results,https://landthelab.com/questions/design-a-strongly-consistent-store-for-fleet-validation-results,System design,system_design,Low,2026-10-07
+CoreWeave,coreweave,Design a notification system,https://landthelab.com/questions/design-a-notification-system,System design,system_design,Single report,2026-10-07
+CoreWeave,coreweave,Concurrent Python CLI that queries a local service,https://landthelab.com/questions/concurrent-python-cli-that-queries-a-local-service,Coding,phone_screen,Single report,2026-11-12
 Cursor,cursor,Apply model edits to a file with an AST and model routing,https://landthelab.com/questions/apply-model-edits-to-a-file-with-an-ast-and-model-routing,System design,other,,
 Cursor,cursor,Debug a codebase then propose long-term fixes,https://landthelab.com/questions/debug-a-codebase-then-propose-long-term-fixes,Coding,practical,,
 Cursor,cursor,Design an AI coding agent sandbox,https://landthelab.com/questions/design-an-ai-coding-agent-sandbox,System design,unconfirmed,,
@@ -636,8 +641,6 @@ Databricks,databricks,Design an S3-like object storage system,https://landthelab
 Databricks,databricks,Design Dropbox: file sync and sharing across devices,https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices,System design,unconfirmed,,
 Databricks,databricks,Drop a Tetris piece and clear full rows,https://landthelab.com/questions/drop-a-tetris-piece-and-clear-full-rows,Coding,unconfirmed,,
 Databricks,databricks,Find bottleneck dependencies in a parallel build,https://landthelab.com/questions/find-bottleneck-dependencies-in-a-parallel-build,Coding,unconfirmed,,
-Databricks,databricks,"Maximum sum of non-adjacent houses, on a line, a circle and a tree",https://landthelab.com/questions/maximum-sum-of-non-adjacent-houses-on-a-line-a-circle-and-a-tree,Coding,coding,Single report,2025-11-18
-Databricks,databricks,Design a rate limiter,https://landthelab.com/questions/design-a-rate-limiter,System design,system_design,Single report,2025-11-20
 Databricks,databricks,Largest all-ones square and rectangle in a binary matrix,https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix,Coding,coding,Single report,2025-11-26
 Databricks,databricks,Design a digital game store backend,https://landthelab.com/questions/design-a-digital-game-store-backend,System design,system_design,Single report,2025-12-10
 Databricks,databricks,Design a dependency-aware job scheduler,https://landthelab.com/questions/design-a-dependency-aware-job-scheduler,System design,system_design,Single report,2026-01-05
@@ -659,7 +662,6 @@ Databricks,databricks,Design an LLM content safety service,https://landthelab.co
 Databricks,databricks,Hybrid run-length and bit-packing codec,https://landthelab.com/questions/hybrid-run-length-and-bit-packing-codec,Coding,coding,Medium,2026-08-13
 Databricks,databricks,Remove one point from a cover of integer intervals,https://landthelab.com/questions/remove-one-point-from-a-cover-of-integer-intervals,Coding,coding,Low,2026-08-13
 Databricks,databricks,Primary and secondary circuit breakers with failover,https://landthelab.com/questions/primary-and-secondary-circuit-breakers-with-failover,Coding,coding,Single report,2026-08-28
-Databricks,databricks,Design a hit counter,https://landthelab.com/questions/design-a-hit-counter,Coding,phone_screen,Single report,2026-09-09
 Databricks,databricks,Design retrieval for a coding agent over a code base,https://landthelab.com/questions/design-retrieval-for-a-coding-agent-over-a-code-base,System design,system_design,Single report,2026-09-10
 Databricks,databricks,Design a book price aggregator,https://landthelab.com/questions/design-a-book-price-aggregator,System design,system_design,High,2026-09-11
 Databricks,databricks,Key-value store that reports its recent request rate,https://landthelab.com/questions/key-value-store-that-reports-its-recent-request-rate,Coding,coding,High,2026-09-11
@@ -686,6 +688,8 @@ Databricks,databricks,Durable event log writer shared by thousands of threads,ht
 Databricks,databricks,Fastest single-mode commute on a city grid,https://landthelab.com/questions/fastest-single-mode-commute-on-a-city-grid,Coding,coding,High,2026-10-19
 Databricks,databricks,Design an online bookstore,https://landthelab.com/questions/design-an-online-bookstore,System design,system_design,Medium,2026-10-19
 Databricks,databricks,Path between two nodes of an implicit Fibonacci tree,https://landthelab.com/questions/path-between-two-nodes-of-an-implicit-fibonacci-tree,Coding,coding,Medium,2026-10-19
+Databricks,databricks,Design a hit counter,https://landthelab.com/questions/design-a-hit-counter,Coding,phone_screen,Single report,2026-11-11
+Databricks,databricks,Verify an AI-written feature in a large unfamiliar repository,https://landthelab.com/questions/verify-an-ai-written-feature-in-a-large-unfamiliar-repository,Coding,coding,Single report,2026-11-11
 Decagon,decagon,Design an evaluation harness for a customer-support AI agent,https://landthelab.com/questions/design-an-evaluation-harness-for-a-customer-support-ai-agent,System design,ai_system,,
 Decagon,decagon,Design a real-time AI voice agent,https://landthelab.com/questions/design-a-real-time-ai-voice-agent,System design,phone_screen,Single report,2026-02-17
 Decagon,decagon,Exclusive time of functions,https://landthelab.com/questions/exclusive-time-of-functions,Coding,phone_screen,Single report,2026-03-01
@@ -815,10 +819,6 @@ Google,google,Two cars to their destinations without collisions,https://landthel
 Google,google,Type a word on a grid keyboard with a jump limit,https://landthelab.com/questions/type-a-word-on-a-grid-keyboard-with-a-jump-limit,Coding,unconfirmed,,
 Google,google,Unix find command with pluggable filters,https://landthelab.com/questions/unix-find-command-with-pluggable-filters,Coding,unconfirmed,,
 Google,google,Valid date from three integers in any order,https://landthelab.com/questions/valid-date-from-three-integers-in-any-order,Coding,unconfirmed,,
-Google,google,Mode of a ternary search tree,https://landthelab.com/questions/mode-of-a-ternary-search-tree,Coding,phone_screen,Single report,2025-11-16
-Google,google,Settle group trip expenses with the fewest transfers,https://landthelab.com/questions/settle-group-trip-expenses-with-the-fewest-transfers,Coding,phone_screen,Single report,2025-11-16
-Google,google,Count single-colour squares in a character grid,https://landthelab.com/questions/count-single-colour-squares-in-a-character-grid,Coding,phone_screen,Single report,2025-11-22
-Google,google,Safe ranges between planets' gravity zones,https://landthelab.com/questions/safe-ranges-between-planets-gravity-zones,Coding,phone_screen,Single report,2025-11-22
 Google,google,Add two big integers stored as digit lists,https://landthelab.com/questions/add-two-big-integers-stored-as-digit-lists,Coding,phone_screen,Single report,2025-11-24
 Google,google,Count grid paths from bottom-left to bottom-right,https://landthelab.com/questions/count-grid-paths-from-bottom-left-to-bottom-right,Coding,phone_screen,Single report,2025-12-02
 Google,google,Top K most active users from chat logs,https://landthelab.com/questions/top-k-most-active-users-from-chat-logs,Coding,phone_screen,Single report,2025-12-02
@@ -955,7 +955,6 @@ Google,google,Horizontal line that splits the area of rectangles in half,https:/
 Google,google,Employee shift timeline table,https://landthelab.com/questions/employee-shift-timeline-table,Coding,coding,Single report,2026-06-07
 Google,google,Boolean expression tree with leaf flips,https://landthelab.com/questions/boolean-expression-tree-with-leaf-flips,Coding,coding,Single report,2026-06-09
 Google,google,Stream of points: remove any pair within a distance,https://landthelab.com/questions/stream-of-points-remove-any-pair-within-a-distance,Coding,coding,Single report,2026-06-09
-Google,google,Evaluate nested add and sub expressions,https://landthelab.com/questions/evaluate-nested-add-and-sub-expressions,Coding,coding,Low,2026-06-10
 Google,google,Longest path of equal-valued tree nodes,https://landthelab.com/questions/longest-path-of-equal-valued-tree-nodes,Coding,coding,Single report,2026-06-11
 Google,google,Design a video generation service on a scarce GPU pool,https://landthelab.com/questions/design-a-video-generation-service-on-a-scarce-gpu-pool,System design,phone_screen,Single report,2026-06-14
 Google,google,Threshold infection spread on a grid,https://landthelab.com/questions/threshold-infection-spread-on-a-grid,Coding,phone_screen,Single report,2026-06-14
@@ -1074,12 +1073,20 @@ Google,google,Evenings needed to read a book's chapters in order,https://landthe
 Google,google,Work style and situational judgment assessment,https://landthelab.com/questions/work-style-and-situational-judgment-assessment,Behavioral,oa,High,2026-10-28
 Google,google,Project deep dive: present a project you led,https://landthelab.com/questions/project-deep-dive-present-a-project-you-led,Behavioral,phone_screen,Medium,2026-10-29
 Google,google,Sum of distances from every node in a tree,https://landthelab.com/questions/sum-of-distances-from-every-node-in-a-tree,Coding,phone_screen,Single report,2026-10-29
+Google,google,Shortest distance from all buildings,https://landthelab.com/questions/shortest-distance-from-all-buildings,Coding,phone_screen,Single report,2026-11-06
+Google,google,Best time to buy and sell stock,https://landthelab.com/questions/best-time-to-buy-and-sell-stock,Coding,recruiter_screen,Single report,2026-11-07
 Google,google,"Data engineering hiring manager round: systems, scale, stakeholders, messy data",https://landthelab.com/questions/data-engineering-hiring-manager-round-systems-scale-stakeholders-messy-data,Behavioral,phone_screen,Single report,2026-11-07
 Google,google,Explore and clean undocumented 2D image arrays in NumPy,https://landthelab.com/questions/explore-and-clean-undocumented-2d-image-arrays-in-numpy,Coding,phone_screen,Single report,2026-11-07
+Google,google,Reach the bottom-right cell of a word grid by row and column jumps,https://landthelab.com/questions/reach-the-bottom-right-cell-of-a-word-grid-by-row-and-column-jumps,Coding,recruiter_screen,Single report,2026-11-07
 Google,google,Count tree nodes larger than every cross-subtree pair sum and product,https://landthelab.com/questions/count-tree-nodes-larger-than-every-cross-subtree-pair-sum-and-product,Coding,phone_screen,Single report,2026-11-08
 Google,google,Expand placeholders from a variable store,https://landthelab.com/questions/expand-placeholders-from-a-variable-store,Coding,phone_screen,Low,2026-11-10
 Google,google,Design a daily slowest-query report for a data warehouse,https://landthelab.com/questions/design-a-daily-slowest-query-report-for-a-data-warehouse,System design,system_design,Single report,2026-11-10
 Google,google,Group piano notes into hand positions and assign fingers,https://landthelab.com/questions/group-piano-notes-into-hand-positions-and-assign-fingers,Coding,phone_screen,Single report,2026-11-10
+Google,google,Design a read-only lookup service for a billion identifiers,https://landthelab.com/questions/design-a-read-only-lookup-service-for-a-billion-identifiers,System design,phone_screen,Single report,2026-11-14
+Google,google,"Leadership scenarios: an entrenched approach, weak support follow-through, a two-week demo",https://landthelab.com/questions/leadership-scenarios-an-entrenched-approach-weak-support-follow-through-a-two-we,Behavioral,phone_screen,Single report,2026-11-14
+Google,google,"Merge sequences into one duplicate-free order, lexicographically smallest",https://landthelab.com/questions/merge-sequences-into-one-duplicate-free-order-lexicographically-smallest,Coding,phone_screen,Single report,2026-11-15
+Google,google,Word search with a word search II follow-up,https://landthelab.com/questions/word-search-with-a-word-search-ii-follow-up,Coding,oa,,2026-11-15
+Google,google,Evaluate nested add and sub expressions,https://landthelab.com/questions/evaluate-nested-add-and-sub-expressions,Coding,coding,Low,2026-11-20
 Google DeepMind,google-deepmind,Design fault-tolerant training for a frontier model on 16k accelerators,https://landthelab.com/questions/design-fault-tolerant-training-for-a-frontier-model-on-16k-accelerators,System design,system_design,,
 Google DeepMind,google-deepmind,Shortest path through a required cell when revisits are free,https://landthelab.com/questions/shortest-path-through-a-required-cell-when-revisits-are-free,Coding,coding,Single report,2026-03-09
 Google DeepMind,google-deepmind,A model about to ship regressed on safety evals,https://landthelab.com/questions/a-model-about-to-ship-regressed-on-safety-evals,AI/ML design,coding,Single report,2026-11-03
@@ -1182,7 +1189,6 @@ Meta,meta,Multi-tap keypad: every string a press sequence can spell,https://land
 Meta,meta,Remove parentheses from a plus/minus expression,https://landthelab.com/questions/remove-parentheses-from-a-plus-minus-expression,Coding,unconfirmed,,
 Meta,meta,Shortest equal length for two boards covering every hole,https://landthelab.com/questions/shortest-equal-length-for-two-boards-covering-every-hole,Coding,unconfirmed,,
 Meta,meta,Split an array into two halves with equal sums,https://landthelab.com/questions/split-an-array-into-two-halves-with-equal-sums,Coding,unconfirmed,,
-Meta,meta,"Library database SQL: unreturned copies, top books and referral gaps",https://landthelab.com/questions/library-database-sql-unreturned-copies-top-books-and-referral-gaps,Coding,phone_screen,High,2025-11-20
 Meta,meta,Temporal key-value store with point-in-time reads and restore,https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore,Coding,coding,Low,2025-11-28
 Meta,meta,Longest palindromic substring of a string,https://landthelab.com/questions/longest-palindromic-substring-of-a-string,Coding,coding,Single report,2025-11-28
 Meta,meta,Thread-safe job registry with expiry,https://landthelab.com/questions/thread-safe-job-registry-with-expiry,Coding,coding,Single report,2025-11-28
@@ -1388,8 +1394,6 @@ Microsoft,microsoft,Set an even-parity bit in a byte's MSB,https://landthelab.co
 Microsoft,microsoft,Shortest equal length for two boards covering every hole,https://landthelab.com/questions/shortest-equal-length-for-two-boards-covering-every-hole,Coding,unconfirmed,,
 Microsoft,microsoft,Spell a word on a 5-column letter board,https://landthelab.com/questions/spell-a-word-on-a-5-column-letter-board,Coding,unconfirmed,,
 Microsoft,microsoft,Window with the most copies of a target value,https://landthelab.com/questions/window-with-the-most-copies-of-a-target-value,Coding,unconfirmed,,
-Microsoft,microsoft,Count pairs with 1/x + 1/y = 1/N,https://landthelab.com/questions/count-pairs-with-1-x-1-y-1-n,Coding,oa,Single report,2025-11-17
-Microsoft,microsoft,Most consecutive elements from an index whose sum stays below a target,https://landthelab.com/questions/most-consecutive-elements-from-an-index-whose-sum-stays-below-a-target,Coding,oa,Single report,2025-11-17
 Microsoft,microsoft,Longest substring without repeating characters,https://landthelab.com/questions/longest-substring-without-repeating-characters,Coding,phone_screen,Single report,2025-11-25
 Microsoft,microsoft,My calendar: book without double booking,https://landthelab.com/questions/my-calendar-book-without-double-booking,Coding,phone_screen,Single report,2025-11-25
 Microsoft,microsoft,Design a cloud console's main page after sign-in,https://landthelab.com/questions/design-a-cloud-console-s-main-page-after-sign-in,System design,system_design,Single report,2025-12-15
@@ -1554,6 +1558,8 @@ Microsoft,microsoft,"Eight behavioral questions: root cause, missed commitment, 
 Microsoft,microsoft,Present a UX proposal and defend an AI-built prototype,https://landthelab.com/questions/present-a-ux-proposal-and-defend-an-ai-built-prototype,Behavioral,phone_screen,Single report,2026-10-23
 Microsoft,microsoft,"Online shopping system: order states, inventory and payment, then scale it",https://landthelab.com/questions/online-shopping-system-order-states-inventory-and-payment-then-scale-it,OO design,phone_screen,Single report,2026-11-03
 Microsoft,microsoft,Bus routes: fewest buses between two stops,https://landthelab.com/questions/bus-routes-fewest-buses-between-two-stops,Coding,coding,Single report,2026-11-05
+Microsoft,microsoft,"Minimum cost to process a task range by halving, with priority tasks",https://landthelab.com/questions/minimum-cost-to-process-a-task-range-by-halving-with-priority-tasks,Coding,oa,Single report,2026-11-10
+Microsoft,microsoft,Configuration store with CRUD and priority-based overrides,https://landthelab.com/questions/configuration-store-with-crud-and-priority-based-overrides,Coding,phone_screen,Single report,2026-11-14
 Microsoft AI,microsoft-ai,Greedy and beam search decoding for a language model,https://landthelab.com/questions/greedy-and-beam-search-decoding-for-a-language-model,Coding,coding,Low,
 Microsoft AI,microsoft-ai,"In-memory database in levels: scans, TTL, backup and restore",https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore,Coding,coding,Low,
 Microsoft AI,microsoft-ai,Reconstruct a string from chained segments,https://landthelab.com/questions/reconstruct-a-string-from-chained-segments,Coding,coding,Low,
@@ -1720,7 +1726,6 @@ Nvidia,nvidia,Explain GPU performance engineering and trustworthy benchmarking,h
 Nvidia,nvidia,GPU RDMA ping-pong latency and bandwidth benchmark in Python,https://landthelab.com/questions/gpu-rdma-ping-pong-latency-and-bandwidth-benchmark-in-python,Coding,phone_screen,Single report,2026-10-16
 OpenAI,openai,Alert routing service with silences and escalation,https://landthelab.com/questions/alert-routing-service-with-silences-and-escalation,Coding,practical,,
 OpenAI,openai,Build your story bank,https://landthelab.com/questions/build-your-story-bank,Behavioral,values,,
-OpenAI,openai,Design a webhook delivery system,https://landthelab.com/questions/design-a-webhook-delivery-system,System design,system_design,Low,2025-11-19
 OpenAI,openai,In-memory SQL table with filtering and multi-key sorting,https://landthelab.com/questions/in-memory-sql-table-with-filtering-and-multi-key-sorting,Coding,coding,Low,2025-12-15
 OpenAI,openai,Improve a chatbot's answers to questions it doesn't know,https://landthelab.com/questions/improve-a-chatbot-s-answers-to-questions-it-doesn-t-know,System design,system_design,Single report,2025-12-15
 OpenAI,openai,Resolve a cd command to an absolute path,https://landthelab.com/questions/resolve-a-cd-command-to-an-absolute-path,Coding,coding,Single report,2025-12-27
@@ -1850,18 +1855,17 @@ OpenAI,openai,MNIST classifier: per-example loss bounds and adaptive calibration
 OpenAI,openai,Design the backend for a meeting bot,https://landthelab.com/questions/design-the-backend-for-a-meeting-bot,System design,system_design,Single report,2026-11-15
 Perplexity,perplexity,Apply ordered token merges to a string,https://landthelab.com/questions/apply-ordered-token-merges-to-a-string,Coding,unconfirmed,,
 Perplexity,perplexity,Design an answer engine with citations,https://landthelab.com/questions/design-an-answer-engine-with-citations,System design,ai_system,,
-Perplexity,perplexity,Reservoir sampling and a check that it is uniform,https://landthelab.com/questions/reservoir-sampling-and-a-check-that-it-is-uniform,Coding,phone_screen,Single report,2025-11-19
 Perplexity,perplexity,Train and improve a binary classifier with scikit-learn,https://landthelab.com/questions/train-and-improve-a-binary-classifier-with-scikit-learn,Coding,phone_screen,Single report,2025-12-15
 Perplexity,perplexity,Speed up a byte tokenizer and estimate token counts,https://landthelab.com/questions/speed-up-a-byte-tokenizer-and-estimate-token-counts,Coding,coding,Low,2026-01-06
 Perplexity,perplexity,Temporal key-value store with point-in-time reads and restore,https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore,Coding,coding,Single report,2026-02-23
 Perplexity,perplexity,Infinite-scroll news feed in TypeScript,https://landthelab.com/questions/infinite-scroll-news-feed-in-typescript,Coding,coding,Single report,2026-04-12
 Perplexity,perplexity,Design a personal finance aggregator like Mint,https://landthelab.com/questions/design-a-personal-finance-aggregator-like-mint,System design,phone_screen,Single report,2026-05-01
 Perplexity,perplexity,Agent to-do list with task dependencies,https://landthelab.com/questions/agent-to-do-list-with-task-dependencies,Coding,phone_screen,Medium,2026-05-29
-Perplexity,perplexity,Design durable execution for long-running agent queries,https://landthelab.com/questions/design-durable-execution-for-long-running-agent-queries,System design,system_design,Low,2026-10-14
 Perplexity,perplexity,Investigate bad data in a large clickstream export in a notebook,https://landthelab.com/questions/investigate-bad-data-in-a-large-clickstream-export-in-a-notebook,Coding,coding,Single report,2026-10-14
 Perplexity,perplexity,"Sort names by text prefix, then numeric suffix",https://landthelab.com/questions/sort-names-by-text-prefix-then-numeric-suffix,Coding,coding,Single report,2026-10-14
 Perplexity,perplexity,In-memory file system with files and folders,https://landthelab.com/questions/in-memory-file-system-with-files-and-folders,Coding,phone_screen,High,2026-10-29
 Perplexity,perplexity,"Resource reconciler: plan CREATE changes, then apply and save bindings",https://landthelab.com/questions/resource-reconciler-plan-create-changes-then-apply-and-save-bindings,Coding,phone_screen,Single report,2026-11-02
+Perplexity,perplexity,Design durable execution for long-running agent queries,https://landthelab.com/questions/design-durable-execution-for-long-running-agent-queries,System design,system_design,Low,2026-11-16
 Physical Intelligence,physical-intelligence,Bounded LRU cache in front of a database repository,https://landthelab.com/questions/bounded-lru-cache-in-front-of-a-database-repository,Coding,phone_screen,Low,2026-09-24
 Physical Intelligence,physical-intelligence,Build an embedding pipeline with a UI in 90 minutes using AI coding agents,https://landthelab.com/questions/build-an-embedding-pipeline-with-a-ui-in-90-minutes-using-ai-coding-agents,Coding,practical,Single report,2026-09-24
 Pika,pika,Mini spreadsheet with formulas and cycle detection,https://landthelab.com/questions/mini-spreadsheet-with-formulas-and-cycle-detection,Coding,phone_screen,Single report,2026-08-23
@@ -1979,13 +1983,13 @@ Snowflake,snowflake,Fewest node additions and removals to make a binary tree per
 Snowflake,snowflake,Reverse a string in place,https://landthelab.com/questions/reverse-a-string-in-place,Coding,phone_screen,Single report,2026-10-17
 Snowflake,snowflake,Stack with constant-time minimum,https://landthelab.com/questions/stack-with-constant-time-minimum,Coding,phone_screen,Single report,2026-10-17
 Snowflake,snowflake,Limit tree height by deleting nodes,https://landthelab.com/questions/limit-tree-height-by-deleting-nodes,Coding,coding,Medium,2026-10-21
-Snowflake,snowflake,Four in a row: check a winning move,https://landthelab.com/questions/four-in-a-row-check-a-winning-move,Coding,coding,Low,2026-10-21
 Snowflake,snowflake,Design TinyURL: a URL shortener with fast redirects,https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects,System design,phone_screen,Single report,2026-10-21
 Snowflake,snowflake,Nearest person-to-cake distance and greedy closest-pair matching,https://landthelab.com/questions/nearest-person-to-cake-distance-and-greedy-closest-pair-matching,Coding,phone_screen,Single report,2026-10-21
+Snowflake,snowflake,Four in a row: check a winning move,https://landthelab.com/questions/four-in-a-row-check-a-winning-move,Coding,coding,Low,2026-11-12
+Snowflake,snowflake,"Design a logging library with pluggable sinks: event table, cloud storage, stdout",https://landthelab.com/questions/design-a-logging-library-with-pluggable-sinks-event-table-cloud-storage-stdout,OO design,phone_screen,Single report,2026-11-12
 SpaceXAI,xai,Build your story bank,https://landthelab.com/questions/build-your-story-bank,Behavioral,hiring_manager,,
 SpaceXAI,xai,How do you use AI in your work?,https://landthelab.com/questions/how-do-you-use-ai-in-your-work,Behavioral,recruiter_screen,,
 SpaceXAI,xai,"Merge known bigrams in a sentence, leftmost first",https://landthelab.com/questions/merge-known-bigrams-in-a-sentence-leftmost-first,Coding,unconfirmed,,
-SpaceXAI,xai,How would you prevent hallucinations in an LLM-based system?,https://landthelab.com/questions/how-would-you-prevent-hallucinations-in-an-llm-based-system,AI/ML design,recruiter_screen,Single report,2025-11-21
 SpaceXAI,xai,Build a crash-safe key-value store that keeps every acknowledged write,https://landthelab.com/questions/build-a-crash-safe-key-value-store-that-keeps-every-acknowledged-write,Coding,practical,Single report,2026-01-04
 SpaceXAI,xai,Design a RAG system over company docs,https://landthelab.com/questions/design-a-rag-system-over-company-docs,System design,system_design,Single report,2026-01-19
 SpaceXAI,xai,Key-value store with nested transaction rollback,https://landthelab.com/questions/key-value-store-with-nested-transaction-rollback,Coding,practical,Single report,2026-01-20
@@ -2035,7 +2039,6 @@ Stripe,stripe,Account scheduler with locking and LRU selection,https://landthela
 Stripe,stripe,Design a webhook delivery system,https://landthelab.com/questions/design-a-webhook-delivery-system,System design,system_design,Single report,2025-12-22
 Stripe,stripe,Least-loaded task assignment with worker specialties,https://landthelab.com/questions/least-loaded-task-assignment-with-worker-specialties,Coding,practical,Single report,2026-01-02
 Stripe,stripe,Resolve user roles across an account hierarchy,https://landthelab.com/questions/resolve-user-roles-across-an-account-hierarchy,Coding,phone_screen,Single report,2026-01-06
-Stripe,stripe,Replay recorded API requests that carry generated IDs,https://landthelab.com/questions/replay-recorded-api-requests-that-carry-generated-ids,Coding,practical,Single report,2026-01-15
 Stripe,stripe,Filter contacts by email domain,https://landthelab.com/questions/filter-contacts-by-email-domain,Coding,practical,Single report,2026-01-16
 Stripe,stripe,Card authorization report with fraud rules,https://landthelab.com/questions/card-authorization-report-with-fraud-rules,Coding,phone_screen,Low,2026-01-17
 Stripe,stripe,Shipping cost with tiered pricing,https://landthelab.com/questions/shipping-cost-with-tiered-pricing,Coding,phone_screen,Low,2026-01-17
@@ -2064,7 +2067,6 @@ Stripe,stripe,Estimate and break down an ambiguous project,https://landthelab.co
 Stripe,stripe,Fraud rings from shared devices and cards,https://landthelab.com/questions/fraud-rings-from-shared-devices-and-cards,Coding,oa,Single report,2026-06-24
 Stripe,stripe,Payment command parser and state machine,https://landthelab.com/questions/payment-command-parser-and-state-machine,Coding,oa,Single report,2026-08-01
 Stripe,stripe,Merchant fraud risk scores from a day of transactions,https://landthelab.com/questions/merchant-fraud-risk-scores-from-a-day-of-transactions,Coding,oa,Medium,2026-08-03
-Stripe,stripe,Design a payments ledger,https://landthelab.com/questions/design-a-payments-ledger,System design,system_design,Medium,2026-08-29
 Stripe,stripe,Merchant clusters from expiring shared links,https://landthelab.com/questions/merchant-clusters-from-expiring-shared-links,Coding,oa,Single report,2026-09-06
 Stripe,stripe,Select fields and filter rows from structured records,https://landthelab.com/questions/select-fields-and-filter-rows-from-structured-records,Coding,phone_screen,Low,2026-09-09
 Stripe,stripe,Link similar user records by weighted field matches,https://landthelab.com/questions/link-similar-user-records-by-weighted-field-matches,Coding,phone_screen,Single report,2026-09-09
@@ -2074,17 +2076,14 @@ Stripe,stripe,Reconcile bank account balances across two datasets,https://landth
 Stripe,stripe,"Fraud rules that can be added, replaced and removed",https://landthelab.com/questions/fraud-rules-that-can-be-added-replaced-and-removed,Coding,practical,Low,2026-09-17
 Stripe,stripe,Hotel stay email schedule with booking changes,https://landthelab.com/questions/hotel-stay-email-schedule-with-booking-changes,Coding,practical,High,2026-09-22
 Stripe,stripe,Hiring-manager round on impact and collaboration,https://landthelab.com/questions/hiring-manager-round-on-impact-and-collaboration,Behavioral,hiring_manager,High,2026-09-24
-Stripe,stripe,Draw routes on map images fetched from an HTTP API,https://landthelab.com/questions/draw-routes-on-map-images-fetched-from-an-http-api,Coding,practical,Very high,2026-09-29
 Stripe,stripe,Design an idempotent double-entry ledger service,https://landthelab.com/questions/design-an-idempotent-double-entry-ledger-service,System design,phone_screen,Medium,2026-09-29
 Stripe,stripe,Monthly AI token billing with plan switching,https://landthelab.com/questions/monthly-ai-token-billing-with-plan-switching,Coding,oa,Medium,2026-09-29
 Stripe,stripe,Parse boolean rule expressions into a syntax tree,https://landthelab.com/questions/parse-boolean-rule-expressions-into-a-syntax-tree,Coding,practical,Medium,2026-09-29
-Stripe,stripe,Build a transaction rule engine with an AI assistant,https://landthelab.com/questions/build-a-transaction-rule-engine-with-an-ai-assistant,Coding,practical,Very high,2026-10-02
 Stripe,stripe,Design a metrics monitoring system,https://landthelab.com/questions/design-a-metrics-monitoring-system,System design,system_design,Low,2026-10-02
 Stripe,stripe,Alert trigger and resolve events from merchant error logs,https://landthelab.com/questions/alert-trigger-and-resolve-events-from-merchant-error-logs,Coding,phone_screen,Single report,2026-10-04
 Stripe,stripe,Sliding-window request rate limiter,https://landthelab.com/questions/sliding-window-request-rate-limiter,Coding,practical,Single report,2026-10-05
 Stripe,stripe,"Recruiter screen: motivation, background and logistics",https://landthelab.com/questions/recruiter-screen-motivation-background-and-logistics,Behavioral,recruiter_screen,Single report,2026-10-06
 Stripe,stripe,Design a feature flag service,https://landthelab.com/questions/design-a-feature-flag-service,System design,system_design,Low,2026-10-10
-Stripe,stripe,Route requests to the nearest healthy data center,https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center,Coding,oa,High,2026-10-13
 Stripe,stripe,Aggregate payment states from asynchronous events,https://landthelab.com/questions/aggregate-payment-states-from-asynchronous-events,Coding,oa,High,2026-10-14
 Stripe,stripe,Match payments to invoices by memo and amount,https://landthelab.com/questions/match-payments-to-invoices-by-memo-and-amount,Coding,practical,High,2026-10-14
 Stripe,stripe,Rebuild a task tree from parent-child records and print it,https://landthelab.com/questions/rebuild-a-task-tree-from-parent-child-records-and-print-it,Coding,phone_screen,Low,2026-10-14
@@ -2097,7 +2096,12 @@ Stripe,stripe,Deployment windows in a recurring week,https://landthelab.com/ques
 Stripe,stripe,Role-based access with parent-user inheritance and reverse lookup,https://landthelab.com/questions/role-based-access-with-parent-user-inheritance-and-reverse-lookup,Coding,phone_screen,Single report,2026-11-01
 Stripe,stripe,Group merchant records that share contact details,https://landthelab.com/questions/group-merchant-records-that-share-contact-details,Coding,phone_screen,Single report,2026-11-02
 Stripe,stripe,"Tabular model end to end: data checks, encoding, metrics, calibration",https://landthelab.com/questions/tabular-model-end-to-end-data-checks-encoding-metrics-calibration,AI/ML design,phone_screen,Single report,2026-11-02
+Stripe,stripe,Build a transaction rule engine with an AI assistant,https://landthelab.com/questions/build-a-transaction-rule-engine-with-an-ai-assistant,Coding,practical,Very high,2026-11-03
+Stripe,stripe,Draw routes on map images fetched from an HTTP API,https://landthelab.com/questions/draw-routes-on-map-images-fetched-from-an-http-api,Coding,practical,Very high,2026-11-03
 Stripe,stripe,"Merchant payout scheduler: fixed interval, per-merchant schedule, holds",https://landthelab.com/questions/merchant-payout-scheduler-fixed-interval-per-merchant-schedule-holds,Coding,phone_screen,Low,2026-11-04
+Stripe,stripe,Design a payments ledger,https://landthelab.com/questions/design-a-payments-ledger,System design,system_design,Medium,2026-11-08
+Stripe,stripe,Replay recorded API requests that carry generated IDs,https://landthelab.com/questions/replay-recorded-api-requests-that-carry-generated-ids,Coding,practical,Single report,2026-11-08
+Stripe,stripe,Route requests to the nearest healthy data center,https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center,Coding,oa,High,2026-11-20
 Tesla,tesla,Caesar cipher with wraparound shifts,https://landthelab.com/questions/caesar-cipher-with-wraparound-shifts,Coding,unconfirmed,,
 Tesla,tesla,Design Dropbox: file sync and sharing across devices,https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices,System design,unconfirmed,,
 Tesla,tesla,Fuel station queue with three dispensers,https://landthelab.com/questions/fuel-station-queue-with-three-dispensers,Coding,unconfirmed,,
@@ -2153,7 +2157,6 @@ Uber,uber,Folder path from a node id,https://landthelab.com/questions/folder-pat
 Uber,uber,Levels cleared from every starting point,https://landthelab.com/questions/levels-cleared-from-every-starting-point,Coding,unconfirmed,,
 Uber,uber,Longest valid bracket substring with nesting ranks,https://landthelab.com/questions/longest-valid-bracket-substring-with-nesting-ranks,Coding,unconfirmed,,
 Uber,uber,Which prefixes of 1..n appear as a contiguous block,https://landthelab.com/questions/which-prefixes-of-1-n-appear-as-a-contiguous-block,Coding,unconfirmed,,
-Uber,uber,Best currency conversion rate across exchange quotes,https://landthelab.com/questions/best-currency-conversion-rate-across-exchange-quotes,Coding,phone_screen,Low,2025-11-16
 Uber,uber,Detect a cycle in a directed graph,https://landthelab.com/questions/detect-a-cycle-in-a-directed-graph,Coding,phone_screen,Low,2025-12-08
 Uber,uber,Design a nearby restaurant recommendation system,https://landthelab.com/questions/design-a-nearby-restaurant-recommendation-system,AI/ML design,system_design,Single report,2025-12-15
 Uber,uber,Group dependent tasks into parallel levels,https://landthelab.com/questions/group-dependent-tasks-into-parallel-levels,Coding,coding,Single report,2025-12-15

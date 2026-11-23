@@ -1,6 +1,6 @@
 # Uber interview questions and loop (2026)
 
-118 engineering interview questions candidates report from Uber, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
+117 engineering interview questions candidates report from Uber, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
 
 ## The loop
 
@@ -79,7 +79,6 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 | [Design stock price alerts](https://landthelab.com/questions/design-stock-price-alerts) | System design | Single report | Dec 2025 |
 | [Cheapest flights within K stops](https://landthelab.com/questions/cheapest-flights-within-k-stops) | Coding | Single report | Dec 2025 |
 | [Detect a cycle in a directed graph](https://landthelab.com/questions/detect-a-cycle-in-a-directed-graph) | Coding | Low | Dec 2025 |
-| [Best currency conversion rate across exchange quotes](https://landthelab.com/questions/best-currency-conversion-rate-across-exchange-quotes) | Coding | Low | Nov 2025 |
 
 ### Coding
 
@@ -170,4 +169,4 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Meta interview questions and loop (2026)
 
-173 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
+172 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
 
 ## The loop
 
@@ -85,7 +85,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Course schedule: can every course be finished?](https://landthelab.com/questions/course-schedule-can-every-course-be-finished) | Coding | Single report | Dec 2025 |
 | [Timed ML screen: concept questions, then classic models from scratch](https://landthelab.com/questions/timed-ml-screen-concept-questions-then-classic-models-from-scratch) | Coding | Low | Dec 2025 |
 | [Best score from three books in different categories](https://landthelab.com/questions/best-score-from-three-books-in-different-categories) | Coding | Single report | Dec 2025 |
-| [Library database SQL: unreturned copies, top books and referral gaps](https://landthelab.com/questions/library-database-sql-unreturned-copies-top-books-and-referral-gaps) | Coding | High | Nov 2025 |
 
 ### Coding
 
@@ -231,4 +230,4 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

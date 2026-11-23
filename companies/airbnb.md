@@ -1,6 +1,6 @@
 # Airbnb interview questions and loop (2026)
 
-65 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
+67 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
 
 ## The loop
 
@@ -27,6 +27,7 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Banking system with scheduled payments, account merges and balance history](https://landthelab.com/questions/banking-system-with-scheduled-payments-account-merges-and-balance-history) | Coding | Single report | Nov 2026 |
 | [Bank ledger with activity ranking, accepted transfers and merges](https://landthelab.com/questions/bank-ledger-with-activity-ranking-accepted-transfers-and-merges) | Coding | Single report | Nov 2026 |
 | [In-memory database in levels: scans, TTL, backup and restore](https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore) | Coding | Single report | Oct 2026 |
 | [Task manager with user quotas and expiring assignments](https://landthelab.com/questions/task-manager-with-user-quotas-and-expiring-assignments) | Coding | Low | Sep 2026 |
@@ -39,6 +40,8 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Chained reader that streams characters across a list of sound tracks](https://landthelab.com/questions/chained-reader-that-streams-characters-across-a-list-of-sound-tracks) | Coding | Single report | Oct 2026 |
+| [Justify articles to a fixed line width](https://landthelab.com/questions/justify-articles-to-a-fixed-line-width) | Coding | Single report | Oct 2026 |
 | [Text box formatter: draw each sentence in an ASCII box](https://landthelab.com/questions/text-box-formatter-draw-each-sentence-in-an-ascii-box) | Coding | Medium | Sep 2026 |
 | [Parse URL query parameters with repeated and nested keys](https://landthelab.com/questions/parse-url-query-parameters-with-repeated-and-nested-keys) | Coding | Medium | Aug 2026 |
 | [Smallest number from a set of digits, with a lower bound](https://landthelab.com/questions/smallest-number-from-a-set-of-digits-with-a-lower-bound) | Coding | Medium | Aug 2026 |
@@ -123,11 +126,10 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 | [Design an ad click aggregation system](https://landthelab.com/questions/design-an-ad-click-aggregation-system) | System design |  |  |
 | [Design an online chess game](https://landthelab.com/questions/design-an-online-chess-game) | System design |  |  |
 | [Design Google Calendar: recurring events, invites and free/busy](https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy) | System design |  |  |
-| [Justify articles to a fixed line width](https://landthelab.com/questions/justify-articles-to-a-fixed-line-width) | Coding |  |  |
 | [Maximum profit from unit-time tasks with deadlines](https://landthelab.com/questions/maximum-profit-from-unit-time-tasks-with-deadlines) | Coding |  |  |
 | [Median of a large unsorted array in linear time](https://landthelab.com/questions/median-of-a-large-unsorted-array-in-linear-time) | Coding |  |  |
 | [Minimum starting vertices to reach a cyclic directed graph](https://landthelab.com/questions/minimum-starting-vertices-to-reach-a-cyclic-directed-graph) | Coding |  |  |
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Databricks interview questions and loop (2026)
 
-59 engineering interview questions candidates report from Databricks, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
+58 engineering interview questions candidates report from Databricks, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
 
 ## The loop
 
@@ -32,9 +32,9 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a hit counter](https://landthelab.com/questions/design-a-hit-counter) | Coding | Single report | Nov 2026 |
 | [Top k values per key in a MapReduce job](https://landthelab.com/questions/top-k-values-per-key-in-a-mapreduce-job) | Coding | Single report | Oct 2026 |
 | [Snapshot set with frozen insertion-order iterators](https://landthelab.com/questions/snapshot-set-with-frozen-insertion-order-iterators) | Coding | Medium | Sep 2026 |
-| [Design a hit counter](https://landthelab.com/questions/design-a-hit-counter) | Coding | Single report | Sep 2026 |
 | [Order service whose database write succeeds but queue publish fails](https://landthelab.com/questions/order-service-whose-database-write-succeeds-but-queue-publish-fails) | System design | Single report | Aug 2026 |
 | [Uniformly random spanning tree over node groups](https://landthelab.com/questions/uniformly-random-spanning-tree-over-node-groups) | Coding | Low | May 2026 |
 | [Shortest run-length encoding after deleting k characters](https://landthelab.com/questions/shortest-run-length-encoding-after-deleting-k-characters) | Coding | Single report | Feb 2026 |
@@ -43,6 +43,7 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Verify an AI-written feature in a large unfamiliar repository](https://landthelab.com/questions/verify-an-ai-written-feature-in-a-large-unfamiliar-repository) | Coding | Single report | Nov 2026 |
 | [Durable event log writer shared by thousands of threads](https://landthelab.com/questions/durable-event-log-writer-shared-by-thousands-of-threads) | Coding | High | Oct 2026 |
 | [Fastest single-mode commute on a city grid](https://landthelab.com/questions/fastest-single-mode-commute-on-a-city-grid) | Coding | High | Oct 2026 |
 | [Path between two nodes of an implicit Fibonacci tree](https://landthelab.com/questions/path-between-two-nodes-of-an-implicit-fibonacci-tree) | Coding | Medium | Oct 2026 |
@@ -64,7 +65,6 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 | [Autocomplete data fetching with debounce, retry and caching](https://landthelab.com/questions/autocomplete-data-fetching-with-debounce-retry-and-caching) | Coding | Single report | Apr 2026 |
 | [IP range to CIDR blocks](https://landthelab.com/questions/ip-range-to-cidr-blocks) | Coding | Single report | Jan 2026 |
 | [Largest all-ones square and rectangle in a binary matrix](https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix) | Coding | Single report | Nov 2025 |
-| [Maximum sum of non-adjacent houses, on a line, a circle and a tree](https://landthelab.com/questions/maximum-sum-of-non-adjacent-houses-on-a-line-a-circle-and-a-tree) | Coding | Single report | Nov 2025 |
 
 ### System design
 
@@ -87,7 +87,6 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 | [Design CRUD APIs backed by asynchronous jobs](https://landthelab.com/questions/design-crud-apis-backed-by-asynchronous-jobs) | System design | Single report | Jan 2026 |
 | [Design a dependency-aware job scheduler](https://landthelab.com/questions/design-a-dependency-aware-job-scheduler) | System design | Single report | Jan 2026 |
 | [Design a digital game store backend](https://landthelab.com/questions/design-a-digital-game-store-backend) | System design | Single report | Dec 2025 |
-| [Design a rate limiter](https://landthelab.com/questions/design-a-rate-limiter) | System design | Single report | Nov 2025 |
 
 ### Behavioral and leadership
 
@@ -113,4 +112,4 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

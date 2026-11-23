@@ -1,6 +1,6 @@
 # Amazon interview questions and loop (2026)
 
-297 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
+301 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
 
 ## The loop
 
@@ -25,13 +25,14 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Maximize the bitwise AND of k elements with an increment budget](https://landthelab.com/questions/maximize-the-bitwise-and-of-k-elements-with-an-increment-budget) | Coding | Low | Nov 2026 |
+| [Debug a movie review app: broken rate limiting and comment word filter](https://landthelab.com/questions/debug-a-movie-review-app-broken-rate-limiting-and-comment-word-filter) | Coding | Single report | Nov 2026 |
 | [Longest uptime run after repairing one window of exactly k entries](https://landthelab.com/questions/longest-uptime-run-after-repairing-one-window-of-exactly-k-entries) | Coding | Low | Oct 2026 |
 | [Design order status and courier tracking for food delivery](https://landthelab.com/questions/design-order-status-and-courier-tracking-for-food-delivery) | System design | Single report | Oct 2026 |
 | [Largest permutation after sorting one fixed-length window](https://landthelab.com/questions/largest-permutation-after-sorting-one-fixed-length-window) | Coding | Single report | Oct 2026 |
 | [Fix a bug in an unfamiliar repo with an AI assistant](https://landthelab.com/questions/fix-a-bug-in-an-unfamiliar-repo-with-an-ai-assistant) | Coding | Very high | Sep 2026 |
 | [Work style and situational judgment assessment](https://landthelab.com/questions/work-style-and-situational-judgment-assessment) | Behavioral | High | Sep 2026 |
 | [Reversi move simulation with captures in 8 directions](https://landthelab.com/questions/reversi-move-simulation-with-captures-in-8-directions) | Coding | Single report | Sep 2026 |
-| [Maximize the bitwise AND of k elements with an increment budget](https://landthelab.com/questions/maximize-the-bitwise-and-of-k-elements-with-an-increment-budget) | Coding | Low | Sep 2026 |
 | [Maximum coins from k consecutive bags](https://landthelab.com/questions/maximum-coins-from-k-consecutive-bags) | Coding | Low | Sep 2026 |
 | [Add one delivery center to minimize the worst distance](https://landthelab.com/questions/add-one-delivery-center-to-minimize-the-worst-distance) | Coding | Low | Sep 2026 |
 | [Minimum adjacent swaps to group a binary array](https://landthelab.com/questions/minimum-adjacent-swaps-to-group-a-binary-array) | Coding | Single report | Aug 2026 |
@@ -58,12 +59,19 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a refund processing workflow](https://landthelab.com/questions/design-a-refund-processing-workflow) | System design | Single report | Nov 2026 |
+| [Serialize and deserialize a binary tree](https://landthelab.com/questions/serialize-and-deserialize-a-binary-tree) | Coding | Single report | Nov 2026 |
+| [Jump game: can you reach the last index?](https://landthelab.com/questions/jump-game-can-you-reach-the-last-index) | Coding | Single report | Nov 2026 |
+| [Static IR checks for tensor shape and layout in an ML compiler](https://landthelab.com/questions/static-ir-checks-for-tensor-shape-and-layout-in-an-ml-compiler) | System design | Single report | Nov 2026 |
+| [Top K frequent elements](https://landthelab.com/questions/top-k-frequent-elements) | Coding | Medium | Nov 2026 |
+| [Find the second-largest distinct value in an array](https://landthelab.com/questions/find-the-second-largest-distinct-value-in-an-array) | Coding | Single report | Nov 2026 |
 | [Tell me about a time you dove deep to find a root cause](https://landthelab.com/questions/tell-me-about-a-time-you-dove-deep-to-find-a-root-cause) | Behavioral | High | Nov 2026 |
 | [Tell me about a time you met a tight deadline](https://landthelab.com/questions/tell-me-about-a-time-you-met-a-tight-deadline) | Behavioral | High | Nov 2026 |
 | [Tell me about a time you went beyond your responsibilities](https://landthelab.com/questions/tell-me-about-a-time-you-went-beyond-your-responsibilities) | Behavioral | High | Nov 2026 |
 | [Tell me about a time you learned something new to solve a problem](https://landthelab.com/questions/tell-me-about-a-time-you-learned-something-new-to-solve-a-problem) | Behavioral | Medium | Nov 2026 |
 | [Design a parking lot](https://landthelab.com/questions/design-a-parking-lot) | OO design | Single report | Nov 2026 |
 | [Ticket reservations with 10-minute holds and a per-user cap](https://landthelab.com/questions/ticket-reservations-with-10-minute-holds-and-a-per-user-cap) | OO design | Single report | Nov 2026 |
+| [Consistent hashing ring: route packets to servers with few reassignments](https://landthelab.com/questions/consistent-hashing-ring-route-packets-to-servers-with-few-reassignments) | Coding | Single report | Nov 2026 |
 | [Copy a linked list with random pointers](https://landthelab.com/questions/copy-a-linked-list-with-random-pointers) | Coding | Single report | Oct 2026 |
 | [Count the set bits in a 32-bit unsigned integer](https://landthelab.com/questions/count-the-set-bits-in-a-32-bit-unsigned-integer) | Coding | Single report | Oct 2026 |
 | [Design a power-loss-safe bootloader for firmware updates](https://landthelab.com/questions/design-a-power-loss-safe-bootloader-for-firmware-updates) | System design | Single report | Oct 2026 |
@@ -86,7 +94,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Tell me about a time you got critical feedback](https://landthelab.com/questions/tell-me-about-a-time-you-got-critical-feedback) | Behavioral | Low | Sep 2026 |
 | [Design a notification system](https://landthelab.com/questions/design-a-notification-system) | System design | Single report | Sep 2026 |
 | [Temporal key-value store with point-in-time reads and restore](https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore) | Coding | Single report | Sep 2026 |
-| [Top K frequent elements](https://landthelab.com/questions/top-k-frequent-elements) | Coding | Medium | Sep 2026 |
 | [Valid palindrome ignoring case and punctuation](https://landthelab.com/questions/valid-palindrome-ignoring-case-and-punctuation) | Coding | Single report | Aug 2026 |
 | [Design an AI chatbot app with streaming replies and saved chats](https://landthelab.com/questions/design-an-ai-chatbot-app-with-streaming-replies-and-saved-chats) | System design | Low | Aug 2026 |
 | [Tell me about a time you worked through ambiguity](https://landthelab.com/questions/tell-me-about-a-time-you-worked-through-ambiguity) | Behavioral | Low | Aug 2026 |
@@ -145,7 +152,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Inheritance, polymorphism, constructors and destructors](https://landthelab.com/questions/inheritance-polymorphism-constructors-and-destructors) | Coding | Single report | Jan 2026 |
 | [Print the odd numbers in a list](https://landthelab.com/questions/print-the-odd-numbers-in-a-list) | Coding | Single report | Jan 2026 |
 | [Responsive grid of fixed-size boxes](https://landthelab.com/questions/responsive-grid-of-fixed-size-boxes) | Coding | Single report | Jan 2026 |
-| [Serialize and deserialize a binary tree](https://landthelab.com/questions/serialize-and-deserialize-a-binary-tree) | Coding | Single report | Jan 2026 |
 | [Word break II: every way to split a sentence](https://landthelab.com/questions/word-break-ii-every-way-to-split-a-sentence) | Coding | Single report | Jan 2026 |
 | [Robot charging controller with exclusive stations](https://landthelab.com/questions/robot-charging-controller-with-exclusive-stations) | Coding | Single report | Jan 2026 |
 | [Fewest emergency restocks to keep inventory valid](https://landthelab.com/questions/fewest-emergency-restocks-to-keep-inventory-valid) | Coding | Single report | Jan 2026 |
@@ -157,21 +163,23 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Linear regression with hand-written gradient descent](https://landthelab.com/questions/linear-regression-with-hand-written-gradient-descent) | Coding | Single report | Dec 2025 |
 | [Word ladder: fewest one-letter changes between two words](https://landthelab.com/questions/word-ladder-fewest-one-letter-changes-between-two-words) | Coding | Single report | Dec 2025 |
 | [Parking lot occupancy peaks from entry and exit events](https://landthelab.com/questions/parking-lot-occupancy-peaks-from-entry-and-exit-events) | Coding | Single report | Dec 2025 |
-| [Container with most water](https://landthelab.com/questions/container-with-most-water) | Coding | Single report | Nov 2025 |
-| [Design a hash map without built-in libraries](https://landthelab.com/questions/design-a-hash-map-without-built-in-libraries) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a pizza price calculator](https://landthelab.com/questions/design-a-pizza-price-calculator) | OO design | Single report | Nov 2026 |
+| [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Single report | Nov 2026 |
+| [Largest all-ones square and rectangle in a binary matrix](https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix) | Coding | Single report | Nov 2026 |
 | [Word search with a word search II follow-up](https://landthelab.com/questions/word-search-with-a-word-search-ii-follow-up) | Coding | Low | Nov 2026 |
+| [Assign cookies to satisfy the most children](https://landthelab.com/questions/assign-cookies-to-satisfy-the-most-children) | Coding | Single report | Nov 2026 |
+| [Maximum root-to-leaf path sum in a binary tree](https://landthelab.com/questions/maximum-root-to-leaf-path-sum-in-a-binary-tree) | Coding | Single report | Nov 2026 |
 | [Fixed-capacity circular buffer with O(1) push and pop](https://landthelab.com/questions/fixed-capacity-circular-buffer-with-o-1-push-and-pop) | Coding | Single report | Oct 2026 |
 | [Maximum overlap of closed intervals](https://landthelab.com/questions/maximum-overlap-of-closed-intervals) | Coding | Single report | Oct 2026 |
 | [Rotting oranges: minutes until every fresh cell spoils](https://landthelab.com/questions/rotting-oranges-minutes-until-every-fresh-cell-spoils) | Coding | Single report | Oct 2026 |
 | [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Low | Oct 2026 |
 | [Decide whether two people in a family tree are related](https://landthelab.com/questions/decide-whether-two-people-in-a-family-tree-are-related) | Coding | Single report | Oct 2026 |
 | [Look up a book title typed with missing or extra spaces](https://landthelab.com/questions/look-up-a-book-title-typed-with-missing-or-extra-spaces) | Coding | Single report | Oct 2026 |
-| [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Single report | Oct 2026 |
 | [Lowest common manager in an org chart](https://landthelab.com/questions/lowest-common-manager-in-an-org-chart) | Coding | Low | Oct 2026 |
 | [Maximum frequency stack: pop the most frequent value](https://landthelab.com/questions/maximum-frequency-stack-pop-the-most-frequent-value) | Coding | Low | Oct 2026 |
 | [Unix find command with pluggable filters](https://landthelab.com/questions/unix-find-command-with-pluggable-filters) | Coding | Medium | Sep 2026 |
@@ -179,7 +187,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Order dependent tasks and find what must rerun](https://landthelab.com/questions/order-dependent-tasks-and-find-what-must-rerun) | Coding | Single report | Sep 2026 |
 | [Checkout price engine with pluggable discounts](https://landthelab.com/questions/checkout-price-engine-with-pluggable-discounts) | OO design | Single report | Sep 2026 |
 | [Design a shopping cart (object-oriented)](https://landthelab.com/questions/design-a-shopping-cart-object-oriented) | OO design | Low | Sep 2026 |
-| [Design a pizza price calculator](https://landthelab.com/questions/design-a-pizza-price-calculator) | OO design | Single report | Sep 2026 |
 | [Fewest edge moves to connect a graph](https://landthelab.com/questions/fewest-edge-moves-to-connect-a-graph) | Coding | Single report | Sep 2026 |
 | [Simplify an arithmetic expression tree](https://landthelab.com/questions/simplify-an-arithmetic-expression-tree) | Coding | Single report | Sep 2026 |
 | [Find the median from a data stream](https://landthelab.com/questions/find-the-median-from-a-data-stream) | Coding | Low | Sep 2026 |
@@ -224,13 +231,13 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Shortest path in a grid with obstacles](https://landthelab.com/questions/shortest-path-in-a-grid-with-obstacles) | Coding | Low | Dec 2025 |
 | [Divide two integers without division](https://landthelab.com/questions/divide-two-integers-without-division) | Coding | Single report | Dec 2025 |
 | [Write a PyTorch training loop](https://landthelab.com/questions/write-a-pytorch-training-loop) | Coding | Single report | Dec 2025 |
-| [Implement a decoder-only GPT model](https://landthelab.com/questions/implement-a-decoder-only-gpt-model) | Coding | Single report | Nov 2025 |
-| [LFU cache, then distribute it](https://landthelab.com/questions/lfu-cache-then-distribute-it) | Coding | Single report | Nov 2025 |
 
 ### System design
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design YouTube: video upload, transcoding and streaming](https://landthelab.com/questions/design-youtube-video-upload-transcoding-and-streaming) | System design | Single report | Nov 2026 |
+| [Design an inventory system with reservations](https://landthelab.com/questions/design-an-inventory-system-with-reservations) | System design | Single report | Nov 2026 |
 | [Design a deployment system for a large server fleet](https://landthelab.com/questions/design-a-deployment-system-for-a-large-server-fleet) | System design | Single report | Oct 2026 |
 | [Transformer and attention fundamentals](https://landthelab.com/questions/transformer-and-attention-fundamentals) | AI/ML design | High | Sep 2026 |
 | [ML fundamentals deep dive for ML roles](https://landthelab.com/questions/ml-fundamentals-deep-dive-for-ml-roles) | AI/ML design | Medium | Sep 2026 |
@@ -264,8 +271,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Design an S3-like object storage system](https://landthelab.com/questions/design-an-s3-like-object-storage-system) | System design | Single report | Dec 2025 |
 | [Floating-point formats for training and an ablation study](https://landthelab.com/questions/floating-point-formats-for-training-and-an-ablation-study) | AI/ML design | Single report | Dec 2025 |
 | [Tensor parallelism versus pipeline parallelism](https://landthelab.com/questions/tensor-parallelism-versus-pipeline-parallelism) | AI/ML design | Single report | Dec 2025 |
-| [Design a logo infringement detection system](https://landthelab.com/questions/design-a-logo-infringement-detection-system) | AI/ML design | Single report | Nov 2025 |
-| [Design an online Minesweeper platform](https://landthelab.com/questions/design-an-online-minesweeper-platform) | System design | Single report | Nov 2025 |
 
 ### Behavioral and leadership
 
@@ -314,7 +319,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Design ChatGPT](https://landthelab.com/questions/design-chatgpt) | System design |  |  |
 | [Design tic-tac-toe: an N-by-N game with win detection](https://landthelab.com/questions/design-tic-tac-toe-an-n-by-n-game-with-win-detection) | OO design |  |  |
 | [Design typeahead search suggestions ranked by popularity](https://landthelab.com/questions/design-typeahead-search-suggestions-ranked-by-popularity) | System design |  |  |
-| [Design YouTube: video upload, transcoding and streaming](https://landthelab.com/questions/design-youtube-video-upload-transcoding-and-streaming) | System design |  |  |
 | [Detect disguised abusive words in comments](https://landthelab.com/questions/detect-disguised-abusive-words-in-comments) | Coding |  |  |
 | [Disk block writes with limited write cycles](https://landthelab.com/questions/disk-block-writes-with-limited-write-cycles) | Coding |  |  |
 | [Fewest append-to-end moves to reverse a binary image](https://landthelab.com/questions/fewest-append-to-end-moves-to-reverse-a-binary-image) | Coding |  |  |
@@ -350,4 +354,4 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

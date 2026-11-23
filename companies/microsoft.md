@@ -44,6 +44,7 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Minimum cost to process a task range by halving, with priority tasks](https://landthelab.com/questions/minimum-cost-to-process-a-task-range-by-halving-with-priority-tasks) | Coding | Single report | Nov 2026 |
 | [Count subarrays whose product is a perfect square](https://landthelab.com/questions/count-subarrays-whose-product-is-a-perfect-square) | Coding | Single report | Oct 2026 |
 | [Largest team where one member overlaps everyone else](https://landthelab.com/questions/largest-team-where-one-member-overlaps-everyone-else) | Coding | Single report | Oct 2026 |
 | [House robber IV: smallest possible maximum over k non-adjacent picks](https://landthelab.com/questions/house-robber-iv-smallest-possible-maximum-over-k-non-adjacent-picks) | Coding | Low | Sep 2026 |
@@ -59,13 +60,12 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 | [Count errors in a log stream with a moving average](https://landthelab.com/questions/count-errors-in-a-log-stream-with-a-moving-average) | System design | Single report | Dec 2025 |
 | [Debug performance problems in a distributed system](https://landthelab.com/questions/debug-performance-problems-in-a-distributed-system) | System design | Single report | Dec 2025 |
 | [Design a device telemetry pipeline for real-time and batch use](https://landthelab.com/questions/design-a-device-telemetry-pipeline-for-real-time-and-batch-use) | System design | Single report | Dec 2025 |
-| [Count pairs with 1/x + 1/y = 1/N](https://landthelab.com/questions/count-pairs-with-1-x-1-y-1-n) | Coding | Single report | Nov 2025 |
-| [Most consecutive elements from an index whose sum stays below a target](https://landthelab.com/questions/most-consecutive-elements-from-an-index-whose-sum-stays-below-a-target) | Coding | Single report | Nov 2025 |
 
 ### Technical phone screen
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Configuration store with CRUD and priority-based overrides](https://landthelab.com/questions/configuration-store-with-crud-and-priority-based-overrides) | Coding | Single report | Nov 2026 |
 | [Online shopping system: order states, inventory and payment, then scale it](https://landthelab.com/questions/online-shopping-system-order-states-inventory-and-payment-then-scale-it) | OO design | Single report | Nov 2026 |
 | [Eight behavioral questions: root cause, missed commitment, feedback](https://landthelab.com/questions/eight-behavioral-questions-root-cause-missed-commitment-feedback) | Behavioral | Single report | Oct 2026 |
 | [Present a UX proposal and defend an AI-built prototype](https://landthelab.com/questions/present-a-ux-proposal-and-defend-an-ai-built-prototype) | Behavioral | Single report | Oct 2026 |
@@ -269,4 +269,4 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -31,9 +31,9 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Route requests to the nearest healthy data center](https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center) | Coding | High | Nov 2026 |
 | [Subscription billing with proration and tiered usage](https://landthelab.com/questions/subscription-billing-with-proration-and-tiered-usage) | Coding | High | Oct 2026 |
 | [Aggregate payment states from asynchronous events](https://landthelab.com/questions/aggregate-payment-states-from-asynchronous-events) | Coding | High | Oct 2026 |
-| [Route requests to the nearest healthy data center](https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center) | Coding | High | Oct 2026 |
 | [Monthly AI token billing with plan switching](https://landthelab.com/questions/monthly-ai-token-billing-with-plan-switching) | Coding | Medium | Sep 2026 |
 | [Merchant clusters from expiring shared links](https://landthelab.com/questions/merchant-clusters-from-expiring-shared-links) | Coding | Single report | Sep 2026 |
 | [Merchant fraud risk scores from a day of transactions](https://landthelab.com/questions/merchant-fraud-risk-scores-from-a-day-of-transactions) | Coding | Medium | Aug 2026 |
@@ -79,12 +79,13 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Replay recorded API requests that carry generated IDs](https://landthelab.com/questions/replay-recorded-api-requests-that-carry-generated-ids) | Coding | Single report | Nov 2026 |
+| [Build a transaction rule engine with an AI assistant](https://landthelab.com/questions/build-a-transaction-rule-engine-with-an-ai-assistant) | Coding | Very high | Nov 2026 |
+| [Draw routes on map images fetched from an HTTP API](https://landthelab.com/questions/draw-routes-on-map-images-fetched-from-an-http-api) | Coding | Very high | Nov 2026 |
 | [Deployment windows in a recurring week](https://landthelab.com/questions/deployment-windows-in-a-recurring-week) | Coding | Medium | Oct 2026 |
 | [Fix planted bugs in an open-source library from its failing tests](https://landthelab.com/questions/fix-planted-bugs-in-an-open-source-library-from-its-failing-tests) | Coding | High | Oct 2026 |
 | [Match payments to invoices by memo and amount](https://landthelab.com/questions/match-payments-to-invoices-by-memo-and-amount) | Coding | High | Oct 2026 |
 | [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Single report | Oct 2026 |
-| [Build a transaction rule engine with an AI assistant](https://landthelab.com/questions/build-a-transaction-rule-engine-with-an-ai-assistant) | Coding | Very high | Oct 2026 |
-| [Draw routes on map images fetched from an HTTP API](https://landthelab.com/questions/draw-routes-on-map-images-fetched-from-an-http-api) | Coding | Very high | Sep 2026 |
 | [Parse boolean rule expressions into a syntax tree](https://landthelab.com/questions/parse-boolean-rule-expressions-into-a-syntax-tree) | Coding | Medium | Sep 2026 |
 | [Hotel stay email schedule with booking changes](https://landthelab.com/questions/hotel-stay-email-schedule-with-booking-changes) | Coding | High | Sep 2026 |
 | [Fraud rules that can be added, replaced and removed](https://landthelab.com/questions/fraud-rules-that-can-be-added-replaced-and-removed) | Coding | Low | Sep 2026 |
@@ -95,7 +96,6 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 | [Payment ledger with partial refunds and date queries](https://landthelab.com/questions/payment-ledger-with-partial-refunds-and-date-queries) | Coding | Single report | Apr 2026 |
 | [Order manager with partial cancellations and indexed queries](https://landthelab.com/questions/order-manager-with-partial-cancellations-and-indexed-queries) | Coding | Single report | Mar 2026 |
 | [Filter contacts by email domain](https://landthelab.com/questions/filter-contacts-by-email-domain) | Coding | Single report | Jan 2026 |
-| [Replay recorded API requests that carry generated IDs](https://landthelab.com/questions/replay-recorded-api-requests-that-carry-generated-ids) | Coding | Single report | Jan 2026 |
 | [Least-loaded task assignment with worker specialties](https://landthelab.com/questions/least-loaded-task-assignment-with-worker-specialties) | Coding | Single report | Jan 2026 |
 | [Sync records from a paginated API to a downstream service](https://landthelab.com/questions/sync-records-from-a-paginated-api-to-a-downstream-service) | Coding | Single report | Dec 2025 |
 
@@ -103,9 +103,9 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a payments ledger](https://landthelab.com/questions/design-a-payments-ledger) | System design | Medium | Nov 2026 |
 | [Design a feature flag service](https://landthelab.com/questions/design-a-feature-flag-service) | System design | Low | Oct 2026 |
 | [Design a metrics monitoring system](https://landthelab.com/questions/design-a-metrics-monitoring-system) | System design | Low | Oct 2026 |
-| [Design a payments ledger](https://landthelab.com/questions/design-a-payments-ledger) | System design | Medium | Aug 2026 |
 | [Design a superhero dispatch system](https://landthelab.com/questions/design-a-superhero-dispatch-system) | System design | Low | May 2026 |
 | [Design a payment fraud detection system](https://landthelab.com/questions/design-a-payment-fraud-detection-system) | AI/ML design | Single report | May 2026 |
 | [Design a webhook delivery system](https://landthelab.com/questions/design-a-webhook-delivery-system) | System design | Single report | Dec 2025 |
@@ -139,4 +139,4 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 ---
 
-Updated 2026-11-16 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

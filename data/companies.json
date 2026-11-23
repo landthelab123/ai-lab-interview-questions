@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "source": "https://landthelab.com",
  "companies": [
   {
    "company": "Google",
    "slug": "google",
    "url": "https://landthelab.com/companies/google",
-   "questions": 316,
-   "last_reported": "2026-11-10",
+   "questions": 319,
+   "last_reported": "2026-11-20",
    "loop_summary": "A recruiter chat, an online assessment for some early-career roles, a first round of coding and behavioral interviews, then a second round, now mostly in person, of coding (plus system design and leadership from L5). Hiring committee, then team matching with a hiring-manager call.",
    "rounds": [
     {
@@ -61,8 +61,8 @@
    "company": "Amazon",
    "slug": "amazon",
    "url": "https://landthelab.com/companies/amazon",
-   "questions": 297,
-   "last_reported": "2026-11-11",
+   "questions": 301,
+   "last_reported": "2026-11-21",
    "loop_summary": "An online assessment for many early-career and SDE II roles, a recruiter call, a 60-minute coding screen with Leadership Principles questions, then four or five 55-minute interviews: coding (often object-oriented design), system design, a hiring-manager round and a Bar Raiser, with behavioral questions in every round.",
    "rounds": [
     {
@@ -112,7 +112,7 @@
    "slug": "microsoft",
    "url": "https://landthelab.com/companies/microsoft",
    "questions": 218,
-   "last_reported": "2026-11-05",
+   "last_reported": "2026-11-14",
    "loop_summary": "A short recruiter call, an online assessment or phone screen, then four 60-minute rounds (three coding with some behavioral questions, one system design) on a team schedule or a fixed Hiring Event day. Microsoft AI runs its own loop with a project deep dive and practical coding problems.",
    "rounds": [
     {
@@ -151,7 +151,7 @@
    "company": "Meta",
    "slug": "meta",
    "url": "https://landthelab.com/companies/meta",
-   "questions": 173,
+   "questions": 172,
    "last_reported": "2026-11-15",
    "loop_summary": "A recruiter call, sometimes a CodeSignal assessment, a 45-minute coding screen, then an onsite that since April 2026 runs AI-enabled: two AI-enabled coding rounds, one or two system design rounds and a behavioral round. Hiring committee and team matching follow.",
    "rounds": [
@@ -201,7 +201,7 @@
    "company": "OpenAI",
    "slug": "openai",
    "url": "https://landthelab.com/companies/openai",
-   "questions": 130,
+   "questions": 129,
    "last_reported": "2026-11-15",
    "loop_summary": "A recruiter call, then technical screens in coding (and system design for many roles), then a virtual final loop of four to six interviews: practical coding, system design, a project presentation and behavioral rounds, followed by team matching. Some onsites now add an agentic coding round, still in beta. Four to eight weeks from the recruiter call to an offer is typical; scheduling can stretch it past two months.",
    "rounds": [
@@ -251,7 +251,7 @@
    "company": "Uber",
    "slug": "uber",
    "url": "https://landthelab.com/companies/uber",
-   "questions": 118,
+   "questions": 117,
    "last_reported": "2026-10-27",
    "loop_summary": "A short recruiter call, an online assessment, a 60-minute coding screen, then four 60-minute virtual rounds: two coding (one often object-oriented design), system design (a project deep dive below senior) and a hiring-manager round.",
    "rounds": [
@@ -297,7 +297,7 @@
    "slug": "apple",
    "url": "https://landthelab.com/companies/apple",
    "questions": 105,
-   "last_reported": "2026-10-25",
+   "last_reported": "2026-11-11",
    "loop_summary": null,
    "rounds": [
     {
@@ -341,8 +341,8 @@
    "company": "Snowflake",
    "slug": "snowflake",
    "url": "https://landthelab.com/companies/snowflake",
-   "questions": 80,
-   "last_reported": "2026-10-21",
+   "questions": 81,
+   "last_reported": "2026-11-12",
    "loop_summary": "A recruiter screen that turns many candidates away, two back-to-back coding screens, then an onsite (virtual or in person) of more coding, system design and a behavioral or hiring-manager round, then a hiring-manager call.",
    "rounds": [
     {
@@ -382,7 +382,7 @@
    "slug": "stripe",
    "url": "https://landthelab.com/companies/stripe",
    "questions": 76,
-   "last_reported": "2026-11-04",
+   "last_reported": "2026-11-20",
    "loop_summary": "A recruiter call, a coding screen in a real project editor, then an onsite of four or five rounds: one or two practical coding sessions (fixing bugs, integrating an API, building on a skeleton), a payments-flavored system design, a hiring-manager conversation and a values round. References are checked closely before an offer.",
    "rounds": [
     {
@@ -476,8 +476,8 @@
    "company": "Airbnb",
    "slug": "airbnb",
    "url": "https://landthelab.com/companies/airbnb",
-   "questions": 65,
-   "last_reported": "2026-11-05",
+   "questions": 67,
+   "last_reported": "2026-11-13",
    "loop_summary": "A short recruiter call, a 45-minute coding screen and often a hiring-manager screen, then a virtual onsite of coding, code review, system design and a project deep dive. A separate core-values round follows once those pass, then team matching, which can take weeks.",
    "rounds": [
     {
@@ -591,8 +591,8 @@
    "company": "Databricks",
    "slug": "databricks",
    "url": "https://landthelab.com/companies/databricks",
-   "questions": 59,
-   "last_reported": "2026-10-19",
+   "questions": 58,
+   "last_reported": "2026-11-11",
    "loop_summary": "A recruiter call, an algorithmic coding screen and a hiring manager call, then an onsite of about five one-hour rounds that includes a concurrency round candidates find hardest, followed by references and a hiring committee. Two to six weeks from the recruiter call to an offer is typical in candidate reports.",
    "rounds": [
     {
@@ -741,7 +741,7 @@
    "company": "SpaceXAI",
    "slug": "xai",
    "url": "https://landthelab.com/companies/xai",
-   "questions": 40,
+   "questions": 39,
    "last_reported": "2026-10-15",
    "loop_summary": "Fast (often two to three weeks) and almost entirely hands-on coding: a 15-minute screen with an engineer, for some tracks a four-hour take-home, a live applied coding screen, then two or three in-person rounds of coding and design, with ownership probed by the hiring manager rather than in a separate behavioral round.",
    "rounds": [
@@ -836,7 +836,7 @@
    "company": "Applied Intuition",
    "slug": "applied-intuition",
    "url": "https://landthelab.com/companies/applied-intuition",
-   "questions": 29,
+   "questions": 28,
    "last_reported": "2026-11-10",
    "loop_summary": "A recruiter call, a CoderPad coding screen and a call with the hiring manager (in either order), then an onsite of design and coding. Since mid-2026 many onsites pair a system design with a two- to three-hour build of it using Claude, followed by a presentation of the result. Two to four weeks from the first call to an offer is typical.",
    "rounds": [
@@ -1193,56 +1193,6 @@
    ]
   },
   {
-   "company": "Perplexity",
-   "slug": "perplexity",
-   "url": "https://landthelab.com/companies/perplexity",
-   "questions": 14,
-   "last_reported": "2026-11-02",
-   "loop_summary": "A recruiter call, a demanding multi-part coding screen or assessment, then a virtual onsite of coding, search-and-AI system design, LLM product design and a founder or VP round; three to five weeks overall.",
-   "rounds": [
-    {
-     "name": "Recruiter screen",
-     "minutes": 30,
-     "format": "Call"
-    },
-    {
-     "name": "Technical screen or assessment",
-     "minutes": null,
-     "format": "Online assessment or live coding (often CoderPad); problems come in parts, each adding a requirement to your code"
-    },
-    {
-     "name": "Coding",
-     "minutes": 45,
-     "format": "Two live coding rounds"
-    },
-    {
-     "name": "System design",
-     "minutes": 60,
-     "format": "Design discussion"
-    },
-    {
-     "name": "ML / LLM design",
-     "minutes": 60,
-     "format": "Design discussion"
-    },
-    {
-     "name": "Project deep dive",
-     "minutes": null,
-     "format": "Conversation about a project you built"
-    },
-    {
-     "name": "Hiring manager or founder",
-     "minutes": 45,
-     "format": "Conversation, often with a founder or VP"
-    },
-    {
-     "name": "Unconfirmed",
-     "minutes": null,
-     "format": null
-    }
-   ]
-  },
-  {
    "company": "Cursor",
    "slug": "cursor",
    "url": "https://landthelab.com/companies/cursor",
@@ -1287,7 +1237,7 @@
    "slug": "coreweave",
    "url": "https://landthelab.com/companies/coreweave",
    "questions": 13,
-   "last_reported": "2026-10-07",
+   "last_reported": "2026-11-12",
    "loop_summary": "A recruiter call, a practical coding screen (Python or Go, often concurrency, not LeetCode-style), sometimes a hiring manager round and a second screen, then an onsite of coding, one or two system design rounds on infrastructure, behavioral and leadership rounds, and a résumé deep dive. Three to five weeks from the first call to an offer is typical; a fast-moving candidate can finish in about two or three.",
    "rounds": [
     {
@@ -1324,6 +1274,56 @@
      "name": "Résumé deep dive",
      "minutes": null,
      "format": "Walk through your past projects"
+    }
+   ]
+  },
+  {
+   "company": "Perplexity",
+   "slug": "perplexity",
+   "url": "https://landthelab.com/companies/perplexity",
+   "questions": 13,
+   "last_reported": "2026-11-16",
+   "loop_summary": "A recruiter call, a demanding multi-part coding screen or assessment, then a virtual onsite of coding, search-and-AI system design, LLM product design and a founder or VP round; three to five weeks overall.",
+   "rounds": [
+    {
+     "name": "Recruiter screen",
+     "minutes": 30,
+     "format": "Call"
+    },
+    {
+     "name": "Technical screen or assessment",
+     "minutes": null,
+     "format": "Online assessment or live coding (often CoderPad); problems come in parts, each adding a requirement to your code"
+    },
+    {
+     "name": "Coding",
+     "minutes": 45,
+     "format": "Two live coding rounds"
+    },
+    {
+     "name": "System design",
+     "minutes": 60,
+     "format": "Design discussion"
+    },
+    {
+     "name": "ML / LLM design",
+     "minutes": 60,
+     "format": "Design discussion"
+    },
+    {
+     "name": "Project deep dive",
+     "minutes": null,
+     "format": "Conversation about a project you built"
+    },
+    {
+     "name": "Hiring manager or founder",
+     "minutes": 45,
+     "format": "Conversation, often with a founder or VP"
+    },
+    {
+     "name": "Unconfirmed",
+     "minutes": null,
+     "format": null
     }
    ]
   },
