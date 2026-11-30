@@ -1,6 +1,6 @@
 # Waymo interview questions and loop (2026)
 
-68 engineering interview questions candidates report from Waymo, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Waymo on Land the Lab](https://landthelab.com/companies/waymo)**.
+66 engineering interview questions candidates report from Waymo, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Waymo on Land the Lab](https://landthelab.com/companies/waymo)**.
 
 ## The loop
 
@@ -39,8 +39,6 @@ What each round grades, its AI policy and how to prep: [Waymo interview process]
 | [Minimum knight moves on an infinite chessboard](https://landthelab.com/questions/minimum-knight-moves-on-an-infinite-chessboard) | Coding | Single report | Feb 2026 |
 | [Python fundamentals: a Fibonacci generator, a balanced BST and frozenset](https://landthelab.com/questions/python-fundamentals-a-fibonacci-generator-a-balanced-bst-and-frozenset) | Coding | Single report | Feb 2026 |
 | [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Single report | Jan 2026 |
-| [Design large-scale model inference serving with back-of-envelope sizing](https://landthelab.com/questions/design-large-scale-model-inference-serving-with-back-of-envelope-sizing) | System design | Single report | Nov 2025 |
-| [Model compression: quantization-aware training, distillation and more](https://landthelab.com/questions/model-compression-quantization-aware-training-distillation-and-more) | AI/ML design | Single report | Nov 2025 |
 
 ### Coding
 
@@ -120,4 +118,4 @@ What each round grades, its AI policy and how to prep: [Waymo interview process]
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": "https://landthelab.com",
  "companies": [
   {
    "company": "Google",
    "slug": "google",
    "url": "https://landthelab.com/companies/google",
-   "questions": 319,
+   "questions": 318,
    "last_reported": "2026-11-20",
    "loop_summary": "A recruiter chat, an online assessment for some early-career roles, a first round of coding and behavioral interviews, then a second round, now mostly in person, of coding (plus system design and leadership from L5). Hiring committee, then team matching with a hiring-manager call.",
    "rounds": [
@@ -111,7 +111,7 @@
    "company": "Microsoft",
    "slug": "microsoft",
    "url": "https://landthelab.com/companies/microsoft",
-   "questions": 218,
+   "questions": 216,
    "last_reported": "2026-11-14",
    "loop_summary": "A short recruiter call, an online assessment or phone screen, then four 60-minute rounds (three coding with some behavioral questions, one system design) on a team schedule or a fixed Hiring Event day. Microsoft AI runs its own loop with a project deep dive and practical coding problems.",
    "rounds": [
@@ -151,7 +151,7 @@
    "company": "Meta",
    "slug": "meta",
    "url": "https://landthelab.com/companies/meta",
-   "questions": 172,
+   "questions": 169,
    "last_reported": "2026-11-15",
    "loop_summary": "A recruiter call, sometimes a CodeSignal assessment, a 45-minute coding screen, then an onsite that since April 2026 runs AI-enabled: two AI-enabled coding rounds, one or two system design rounds and a behavioral round. Hiring committee and team matching follow.",
    "rounds": [
@@ -296,7 +296,7 @@
    "company": "Apple",
    "slug": "apple",
    "url": "https://landthelab.com/companies/apple",
-   "questions": 105,
+   "questions": 104,
    "last_reported": "2026-11-11",
    "loop_summary": null,
    "rounds": [
@@ -431,7 +431,7 @@
    "company": "Waymo",
    "slug": "waymo",
    "url": "https://landthelab.com/companies/waymo",
-   "questions": 68,
+   "questions": 66,
    "last_reported": "2026-10-30",
    "loop_summary": "A recruiter call, a 45-minute coding screen, then a virtual onsite of about four rounds: two coding, system design and a behavioral or hiring-manager round, often with a data fluency round. An extra round before the decision is common.",
    "rounds": [
@@ -476,7 +476,7 @@
    "company": "Airbnb",
    "slug": "airbnb",
    "url": "https://landthelab.com/companies/airbnb",
-   "questions": 67,
+   "questions": 66,
    "last_reported": "2026-11-13",
    "loop_summary": "A short recruiter call, a 45-minute coding screen and often a hiring-manager screen, then a virtual onsite of coding, code review, system design and a project deep dive. A separate core-values round follows once those pass, then team matching, which can take weeks.",
    "rounds": [
@@ -591,7 +591,7 @@
    "company": "Databricks",
    "slug": "databricks",
    "url": "https://landthelab.com/companies/databricks",
-   "questions": 58,
+   "questions": 57,
    "last_reported": "2026-11-11",
    "loop_summary": "A recruiter call, an algorithmic coding screen and a hiring manager call, then an onsite of about five one-hour rounds that includes a concurrency round candidates find hardest, followed by references and a hiring committee. Two to six weeks from the recruiter call to an offer is typical in candidate reports.",
    "rounds": [
@@ -646,7 +646,7 @@
    "company": "Nvidia",
    "slug": "nvidia",
    "url": "https://landthelab.com/companies/nvidia",
-   "questions": 57,
+   "questions": 56,
    "last_reported": "2026-10-16",
    "loop_summary": "Many team-owned loops under one name: a recruiter or hiring manager screen, one technical screen, then a virtual onsite of four to six rounds over one or two days. Rounds are usually short engineering tasks in the team's domain after a project discussion, not standard puzzle questions; prepare from the job description. Three to eight weeks from application to an offer is typical.",
    "rounds": [
@@ -1907,7 +1907,7 @@
    "slug": "lambda",
    "url": "https://landthelab.com/companies/lambda",
    "questions": 4,
-   "last_reported": "2026-10-25",
+   "last_reported": "2026-11-15",
    "loop_summary": "A recruiter call that doubles as a technical vocabulary screen on infrastructure, a coding screen, then an onsite of four one-hour rounds: coding on a small project (a key-value store on a block device), a hands-on Linux round on a live server, system design (provisioning VMs) and a team collaboration round; possibly a final talk with the CEO. Two to four weeks from the first call to an offer is typical.",
    "rounds": [
     {

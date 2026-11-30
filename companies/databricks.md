@@ -1,6 +1,6 @@
 # Databricks interview questions and loop (2026)
 
-58 engineering interview questions candidates report from Databricks, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
+57 engineering interview questions candidates report from Databricks, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
 
 ## The loop
 
@@ -64,7 +64,6 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 | [Lazy array with deferred map and indexOf](https://landthelab.com/questions/lazy-array-with-deferred-map-and-indexof) | Coding | Medium | Apr 2026 |
 | [Autocomplete data fetching with debounce, retry and caching](https://landthelab.com/questions/autocomplete-data-fetching-with-debounce-retry-and-caching) | Coding | Single report | Apr 2026 |
 | [IP range to CIDR blocks](https://landthelab.com/questions/ip-range-to-cidr-blocks) | Coding | Single report | Jan 2026 |
-| [Largest all-ones square and rectangle in a binary matrix](https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix) | Coding | Single report | Nov 2025 |
 
 ### System design
 
@@ -112,4 +111,4 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

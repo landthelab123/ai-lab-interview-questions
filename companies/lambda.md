@@ -1,6 +1,6 @@
 # Lambda interview questions and loop (2026)
 
-4 engineering interview questions candidates report from Lambda, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Lambda on Land the Lab](https://landthelab.com/companies/lambda)**.
+4 engineering interview questions candidates report from Lambda, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Lambda on Land the Lab](https://landthelab.com/companies/lambda)**.
 
 ## The loop
 
@@ -24,7 +24,7 @@ What each round grades, its AI policy and how to prep: [Lambda interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Key-value store on a block device with 8-character blocks](https://landthelab.com/questions/key-value-store-on-a-block-device-with-8-character-blocks) | Coding | Low | Oct 2026 |
+| [Key-value store on a block device with 8-character blocks](https://landthelab.com/questions/key-value-store-on-a-block-device-with-8-character-blocks) | Coding | Low | Nov 2026 |
 
 ### System design
 
@@ -36,4 +36,4 @@ What each round grades, its AI policy and how to prep: [Lambda interview process
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

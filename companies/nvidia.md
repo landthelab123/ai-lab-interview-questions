@@ -1,6 +1,6 @@
 # Nvidia interview questions and loop (2026)
 
-57 engineering interview questions candidates report from Nvidia, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
+56 engineering interview questions candidates report from Nvidia, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
 
 ## The loop
 
@@ -51,7 +51,6 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 | [Infrastructure fundamentals: VMs, containers, Kubernetes and CI/CD](https://landthelab.com/questions/infrastructure-fundamentals-vms-containers-kubernetes-and-ci-cd) | Coding | Low | Jan 2026 |
 | [Top K frequent elements](https://landthelab.com/questions/top-k-frequent-elements) | Coding | Low | Jan 2026 |
 | [Group anagrams: bucket words that share the same letters](https://landthelab.com/questions/group-anagrams-bucket-words-that-share-the-same-letters) | Coding | Single report | Dec 2025 |
-| [Simple VM manager with add, list, modify and delete](https://landthelab.com/questions/simple-vm-manager-with-add-list-modify-and-delete) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
@@ -115,4 +114,4 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

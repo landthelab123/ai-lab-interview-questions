@@ -17,7 +17,6 @@ Airbnb,airbnb,"Design Google Calendar: recurring events, invites and free/busy",
 Airbnb,airbnb,Maximum profit from unit-time tasks with deadlines,https://landthelab.com/questions/maximum-profit-from-unit-time-tasks-with-deadlines,Coding,unconfirmed,,
 Airbnb,airbnb,Median of a large unsorted array in linear time,https://landthelab.com/questions/median-of-a-large-unsorted-array-in-linear-time,Coding,unconfirmed,,
 Airbnb,airbnb,Minimum starting vertices to reach a cyclic directed graph,https://landthelab.com/questions/minimum-starting-vertices-to-reach-a-cyclic-directed-graph,Coding,unconfirmed,,
-Airbnb,airbnb,In-memory SQL table with filtering and multi-key sorting,https://landthelab.com/questions/in-memory-sql-table-with-filtering-and-multi-key-sorting,Coding,phone_screen,Single report,2025-11-25
 Airbnb,airbnb,Design a user activity query system,https://landthelab.com/questions/design-a-user-activity-query-system,System design,system_design,Single report,2025-12-15
 Airbnb,airbnb,Design Airbnb's notification system,https://landthelab.com/questions/design-airbnb-s-notification-system,System design,system_design,Low,2025-12-23
 Airbnb,airbnb,Design photo and listing quality models,https://landthelab.com/questions/design-photo-and-listing-quality-models,AI/ML design,system_design,Single report,2026-01-05
@@ -441,7 +440,6 @@ Anthropic,anthropic,Concurrent same-host web crawler,https://landthelab.com/ques
 Anyscale,anyscale,Text justification: fully justify words to a fixed line width,https://landthelab.com/questions/text-justification-fully-justify-words-to-a-fixed-line-width,Coding,phone_screen,Low,2026-08-30
 Anyscale,anyscale,Redundant connection in a directed graph,https://landthelab.com/questions/redundant-connection-in-a-directed-graph,Coding,phone_screen,Single report,2026-08-30
 Anyscale,anyscale,Design a service that calls a URL with a JSON payload at a scheduled time,https://landthelab.com/questions/design-a-service-that-calls-a-url-with-a-json-payload-at-a-scheduled-time,System design,system_design,Low,2026-10-19
-Apple,apple,Count intervals covering a point,https://landthelab.com/questions/count-intervals-covering-a-point,Coding,phone_screen,Single report,2025-11-27
 Apple,apple,Clock domain crossing synchronizers and RTL lint,https://landthelab.com/questions/clock-domain-crossing-synchronizers-and-rtl-lint,Coding,phone_screen,Low,2025-12-08
 Apple,apple,Design a multimodal RAG assistant,https://landthelab.com/questions/design-a-multimodal-rag-assistant,System design,phone_screen,Single report,2025-12-15
 Apple,apple,Generator for substring pattern matches,https://landthelab.com/questions/generator-for-substring-pattern-matches,Coding,phone_screen,Single report,2025-12-15
@@ -641,7 +639,6 @@ Databricks,databricks,Design an S3-like object storage system,https://landthelab
 Databricks,databricks,Design Dropbox: file sync and sharing across devices,https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices,System design,unconfirmed,,
 Databricks,databricks,Drop a Tetris piece and clear full rows,https://landthelab.com/questions/drop-a-tetris-piece-and-clear-full-rows,Coding,unconfirmed,,
 Databricks,databricks,Find bottleneck dependencies in a parallel build,https://landthelab.com/questions/find-bottleneck-dependencies-in-a-parallel-build,Coding,unconfirmed,,
-Databricks,databricks,Largest all-ones square and rectangle in a binary matrix,https://landthelab.com/questions/largest-all-ones-square-and-rectangle-in-a-binary-matrix,Coding,coding,Single report,2025-11-26
 Databricks,databricks,Design a digital game store backend,https://landthelab.com/questions/design-a-digital-game-store-backend,System design,system_design,Single report,2025-12-10
 Databricks,databricks,Design a dependency-aware job scheduler,https://landthelab.com/questions/design-a-dependency-aware-job-scheduler,System design,system_design,Single report,2026-01-05
 Databricks,databricks,Design CRUD APIs backed by asynchronous jobs,https://landthelab.com/questions/design-crud-apis-backed-by-asynchronous-jobs,System design,system_design,Single report,2026-01-07
@@ -819,7 +816,6 @@ Google,google,Two cars to their destinations without collisions,https://landthel
 Google,google,Type a word on a grid keyboard with a jump limit,https://landthelab.com/questions/type-a-word-on-a-grid-keyboard-with-a-jump-limit,Coding,unconfirmed,,
 Google,google,Unix find command with pluggable filters,https://landthelab.com/questions/unix-find-command-with-pluggable-filters,Coding,unconfirmed,,
 Google,google,Valid date from three integers in any order,https://landthelab.com/questions/valid-date-from-three-integers-in-any-order,Coding,unconfirmed,,
-Google,google,Add two big integers stored as digit lists,https://landthelab.com/questions/add-two-big-integers-stored-as-digit-lists,Coding,phone_screen,Single report,2025-11-24
 Google,google,Count grid paths from bottom-left to bottom-right,https://landthelab.com/questions/count-grid-paths-from-bottom-left-to-bottom-right,Coding,phone_screen,Single report,2025-12-02
 Google,google,Top K most active users from chat logs,https://landthelab.com/questions/top-k-most-active-users-from-chat-logs,Coding,phone_screen,Single report,2025-12-02
 Google,google,Many timers on top of one underlying timer,https://landthelab.com/questions/many-timers-on-top-of-one-underlying-timer,Coding,oa,Single report,2025-12-04
@@ -1135,7 +1131,7 @@ Hugging Face,hugging-face,Web-scale crawl cleaning for pretraining data,https://
 Lambda,lambda,Design a GPU scheduling platform,https://landthelab.com/questions/design-a-gpu-scheduling-platform,System design,system_design,Single report,2026-09-26
 Lambda,lambda,Design a high-throughput object store for ML datasets and checkpoints,https://landthelab.com/questions/design-a-high-throughput-object-store-for-ml-datasets-and-checkpoints,System design,system_design,Single report,2026-09-26
 Lambda,lambda,Design a Kubernetes control plane for GPU workloads with topology and health-aware draining,https://landthelab.com/questions/design-a-kubernetes-control-plane-for-gpu-workloads-with-topology-and-health-awa,System design,system_design,Single report,2026-09-26
-Lambda,lambda,Key-value store on a block device with 8-character blocks,https://landthelab.com/questions/key-value-store-on-a-block-device-with-8-character-blocks,Coding,coding,Low,2026-10-25
+Lambda,lambda,Key-value store on a block device with 8-character blocks,https://landthelab.com/questions/key-value-store-on-a-block-device-with-8-character-blocks,Coding,coding,Low,2026-11-15
 LangChain,langchain,Demo an LLM observability and evaluation tool to newcomers,https://landthelab.com/questions/demo-an-llm-observability-and-evaluation-tool-to-newcomers,System design,take_home,Single report,2026-04-01
 LangChain,langchain,Design a metrics monitoring system,https://landthelab.com/questions/design-a-metrics-monitoring-system,System design,system_design,Single report,2026-04-13
 LangChain,langchain,"Parse SQL strings into ORM objects, then serve them from an endpoint",https://landthelab.com/questions/parse-sql-strings-into-orm-objects-then-serve-them-from-an-endpoint,Coding,take_home,Single report,2026-04-13
@@ -1189,9 +1185,6 @@ Meta,meta,Multi-tap keypad: every string a press sequence can spell,https://land
 Meta,meta,Remove parentheses from a plus/minus expression,https://landthelab.com/questions/remove-parentheses-from-a-plus-minus-expression,Coding,unconfirmed,,
 Meta,meta,Shortest equal length for two boards covering every hole,https://landthelab.com/questions/shortest-equal-length-for-two-boards-covering-every-hole,Coding,unconfirmed,,
 Meta,meta,Split an array into two halves with equal sums,https://landthelab.com/questions/split-an-array-into-two-halves-with-equal-sums,Coding,unconfirmed,,
-Meta,meta,Temporal key-value store with point-in-time reads and restore,https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore,Coding,coding,Low,2025-11-28
-Meta,meta,Longest palindromic substring of a string,https://landthelab.com/questions/longest-palindromic-substring-of-a-string,Coding,coding,Single report,2025-11-28
-Meta,meta,Thread-safe job registry with expiry,https://landthelab.com/questions/thread-safe-job-registry-with-expiry,Coding,coding,Single report,2025-11-28
 Meta,meta,Car rental utilization by city (SQL),https://landthelab.com/questions/car-rental-utilization-by-city-sql,Coding,coding,Single report,2025-12-01
 Meta,meta,Data model for feed posts and shares,https://landthelab.com/questions/data-model-for-feed-posts-and-shares,System design,system_design,Single report,2025-12-01
 Meta,meta,Best score from three books in different categories,https://landthelab.com/questions/best-score-from-three-books-in-different-categories,Coding,phone_screen,Single report,2025-12-02
@@ -1394,8 +1387,6 @@ Microsoft,microsoft,Set an even-parity bit in a byte's MSB,https://landthelab.co
 Microsoft,microsoft,Shortest equal length for two boards covering every hole,https://landthelab.com/questions/shortest-equal-length-for-two-boards-covering-every-hole,Coding,unconfirmed,,
 Microsoft,microsoft,Spell a word on a 5-column letter board,https://landthelab.com/questions/spell-a-word-on-a-5-column-letter-board,Coding,unconfirmed,,
 Microsoft,microsoft,Window with the most copies of a target value,https://landthelab.com/questions/window-with-the-most-copies-of-a-target-value,Coding,unconfirmed,,
-Microsoft,microsoft,Longest substring without repeating characters,https://landthelab.com/questions/longest-substring-without-repeating-characters,Coding,phone_screen,Single report,2025-11-25
-Microsoft,microsoft,My calendar: book without double booking,https://landthelab.com/questions/my-calendar-book-without-double-booking,Coding,phone_screen,Single report,2025-11-25
 Microsoft,microsoft,Design a cloud console's main page after sign-in,https://landthelab.com/questions/design-a-cloud-console-s-main-page-after-sign-in,System design,system_design,Single report,2025-12-15
 Microsoft,microsoft,A recent innovation you delivered,https://landthelab.com/questions/a-recent-innovation-you-delivered,Behavioral,oa,Single report,2025-12-17
 Microsoft,microsoft,Count errors in a log stream with a moving average,https://landthelab.com/questions/count-errors-in-a-log-stream-with-a-moving-average,System design,oa,Single report,2025-12-17
@@ -1668,7 +1659,6 @@ Nuro,nuro,Assign robots to their nearest pickup items on a grid with obstacles,h
 Nuro,nuro,Weighted random pick with add and remove,https://landthelab.com/questions/weighted-random-pick-with-add-and-remove,Coding,phone_screen,Low,2026-10-19
 Nuro,nuro,Schedule video processing across CPU and GPU workers,https://landthelab.com/questions/schedule-video-processing-across-cpu-and-gpu-workers,System design,system_design,Single report,2026-10-19
 Nvidia,nvidia,Design an LLM inference serving platform,https://landthelab.com/questions/design-an-llm-inference-serving-platform,System design,unconfirmed,,
-Nvidia,nvidia,"Simple VM manager with add, list, modify and delete",https://landthelab.com/questions/simple-vm-manager-with-add-list-modify-and-delete,Coding,phone_screen,Single report,2025-11-28
 Nvidia,nvidia,"Write a 2-D convolution, a biased attention step and a training loop",https://landthelab.com/questions/write-a-2-d-convolution-a-biased-attention-step-and-a-training-loop,Coding,coding,Low,2025-12-10
 Nvidia,nvidia,Optimize a small-string class in C++,https://landthelab.com/questions/optimize-a-small-string-class-in-c,Coding,coding,Single report,2025-12-18
 Nvidia,nvidia,Group anagrams: bucket words that share the same letters,https://landthelab.com/questions/group-anagrams-bucket-words-that-share-the-same-letters,Coding,phone_screen,Single report,2025-12-21
@@ -2269,8 +2259,6 @@ Waymo,waymo,Average speed at a point on a road with overlapping reports,https://
 Waymo,waymo,Garage occupancy at every timestamp,https://landthelab.com/questions/garage-occupancy-at-every-timestamp,Coding,unconfirmed,,
 Waymo,waymo,Minimum workers with first-free job assignment,https://landthelab.com/questions/minimum-workers-with-first-free-job-assignment,Coding,unconfirmed,,
 Waymo,waymo,Score a tile board by connected terrain regions,https://landthelab.com/questions/score-a-tile-board-by-connected-terrain-regions,Coding,unconfirmed,,
-Waymo,waymo,Design large-scale model inference serving with back-of-envelope sizing,https://landthelab.com/questions/design-large-scale-model-inference-serving-with-back-of-envelope-sizing,System design,phone_screen,Single report,2025-11-27
-Waymo,waymo,"Model compression: quantization-aware training, distillation and more",https://landthelab.com/questions/model-compression-quantization-aware-training-distillation-and-more,AI/ML design,phone_screen,Single report,2025-11-27
 Waymo,waymo,Sliding-window request rate limiter,https://landthelab.com/questions/sliding-window-request-rate-limiter,Coding,phone_screen,Single report,2026-01-23
 Waymo,waymo,Move instructions for a robot that cannot see the maze,https://landthelab.com/questions/move-instructions-for-a-robot-that-cannot-see-the-maze,Coding,coding,Single report,2026-01-31
 Waymo,waymo,Design an online experiment,https://landthelab.com/questions/design-an-online-experiment,AI/ML design,ml_design,Single report,2026-02-06

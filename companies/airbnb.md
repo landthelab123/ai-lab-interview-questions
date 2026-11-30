@@ -1,6 +1,6 @@
 # Airbnb interview questions and loop (2026)
 
-67 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
+66 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
 
 ## The loop
 
@@ -51,7 +51,6 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 | [Score a tile board by connected terrain regions](https://landthelab.com/questions/score-a-tile-board-by-connected-terrain-regions) | Coding | Low | Mar 2026 |
 | [Pour water onto a terrain](https://landthelab.com/questions/pour-water-onto-a-terrain) | Coding | Low | Feb 2026 |
 | [Smallest number from an increase and decrease pattern](https://landthelab.com/questions/smallest-number-from-an-increase-and-decrease-pattern) | Coding | Single report | Feb 2026 |
-| [In-memory SQL table with filtering and multi-key sorting](https://landthelab.com/questions/in-memory-sql-table-with-filtering-and-multi-key-sorting) | Coding | Single report | Nov 2025 |
 
 ### Hiring manager
 
@@ -132,4 +131,4 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

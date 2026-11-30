@@ -1,6 +1,6 @@
 # Microsoft interview questions and loop (2026)
 
-218 engineering interview questions candidates report from Microsoft, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
+216 engineering interview questions candidates report from Microsoft, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
 
 ## The loop
 
@@ -107,8 +107,6 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 | [Transformers and the challenges of deploying LLMs](https://landthelab.com/questions/transformers-and-the-challenges-of-deploying-llms) | AI/ML design | Low | Dec 2025 |
 | [Binary tree level order traversal II](https://landthelab.com/questions/binary-tree-level-order-traversal-ii) | Coding | Single report | Dec 2025 |
 | [Longest palindromic subsequence of a string](https://landthelab.com/questions/longest-palindromic-subsequence-of-a-string) | Coding | Single report | Dec 2025 |
-| [Longest substring without repeating characters](https://landthelab.com/questions/longest-substring-without-repeating-characters) | Coding | Single report | Nov 2025 |
-| [My calendar: book without double booking](https://landthelab.com/questions/my-calendar-book-without-double-booking) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
@@ -269,4 +267,4 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

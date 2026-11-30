@@ -1,6 +1,6 @@
 # Google interview questions and loop (2026)
 
-319 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
+318 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
 
 ## The loop
 
@@ -170,7 +170,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [The skyline problem: outline of overlapping buildings](https://landthelab.com/questions/the-skyline-problem-outline-of-overlapping-buildings) | Coding | Single report | Dec 2025 |
 | [Count grid paths from bottom-left to bottom-right](https://landthelab.com/questions/count-grid-paths-from-bottom-left-to-bottom-right) | Coding | Single report | Dec 2025 |
 | [Top K most active users from chat logs](https://landthelab.com/questions/top-k-most-active-users-from-chat-logs) | Coding | Single report | Dec 2025 |
-| [Add two big integers stored as digit lists](https://landthelab.com/questions/add-two-big-integers-stored-as-digit-lists) | Coding | Single report | Nov 2025 |
 
 ### Behavioral and leadership
 
@@ -383,4 +382,4 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Meta interview questions and loop (2026)
 
-172 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
+169 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
 
 ## The loop
 
@@ -145,9 +145,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Shortest distance from all buildings](https://landthelab.com/questions/shortest-distance-from-all-buildings) | Coding | Single report | Dec 2025 |
 | [Check completeness of a binary tree](https://landthelab.com/questions/check-completeness-of-a-binary-tree) | Coding | Single report | Dec 2025 |
 | [Car rental utilization by city (SQL)](https://landthelab.com/questions/car-rental-utilization-by-city-sql) | Coding | Single report | Dec 2025 |
-| [Temporal key-value store with point-in-time reads and restore](https://landthelab.com/questions/temporal-key-value-store-with-point-in-time-reads-and-restore) | Coding | Low | Nov 2025 |
-| [Longest palindromic substring of a string](https://landthelab.com/questions/longest-palindromic-substring-of-a-string) | Coding | Single report | Nov 2025 |
-| [Thread-safe job registry with expiry](https://landthelab.com/questions/thread-safe-job-registry-with-expiry) | Coding | Single report | Nov 2025 |
 
 ### System design
 
@@ -230,4 +227,4 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

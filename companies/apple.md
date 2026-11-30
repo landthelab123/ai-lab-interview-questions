@@ -1,6 +1,6 @@
 # Apple interview questions and loop (2026)
 
-105 engineering interview questions candidates report from Apple, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
+104 engineering interview questions candidates report from Apple, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -86,7 +86,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [Generator for substring pattern matches](https://landthelab.com/questions/generator-for-substring-pattern-matches) | Coding | Single report | Dec 2025 |
 | [TF-IDF scoring for documents](https://landthelab.com/questions/tf-idf-scoring-for-documents) | Coding | Single report | Dec 2025 |
 | [Clock domain crossing synchronizers and RTL lint](https://landthelab.com/questions/clock-domain-crossing-synchronizers-and-rtl-lint) | Coding | Low | Dec 2025 |
-| [Count intervals covering a point](https://landthelab.com/questions/count-intervals-covering-a-point) | Coding | Single report | Nov 2025 |
 
 ### Coding
 
@@ -158,4 +157,4 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 ---
 
-Updated 2026-11-23 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
