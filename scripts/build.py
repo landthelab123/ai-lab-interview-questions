@@ -164,6 +164,7 @@ def main() -> None:
         "",
         "- [`data/questions.csv`](data/questions.csv): every question with company, type, round, frequency, last-asked date and link.",
         "- [`data/companies.json`](data/companies.json): each company's loop summary, rounds (length, format) and question count.",
+        "- The same data as a dataset, CC BY 4.0: [Hugging Face](https://huggingface.co/datasets/landthelab/ai-lab-interview-questions) · [Kaggle](https://www.kaggle.com/datasets/landthelab/ai-lab-interview-questions-2026).",
         "",
         "Free to use with a link back to [Land the Lab](https://landthelab.com).",
         "",
