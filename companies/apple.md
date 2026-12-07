@@ -1,6 +1,6 @@
 # Apple interview questions and loop (2026)
 
-104 engineering interview questions candidates report from Apple, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
+105 engineering interview questions candidates report from Apple, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -26,6 +26,7 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Low | Nov 2026 |
 | [Count subarrays with product less than K, then equal to K, then list them](https://landthelab.com/questions/count-subarrays-with-product-less-than-k-then-equal-to-k-then-list-them) | Coding | Single report | Nov 2026 |
 | [Food rating system: top-rated dish in each cuisine](https://landthelab.com/questions/food-rating-system-top-rated-dish-in-each-cuisine) | Coding | Single report | Oct 2026 |
 | [Validate a binary search tree](https://landthelab.com/questions/validate-a-binary-search-tree) | Coding | Single report | Oct 2026 |
@@ -35,7 +36,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [Write a usage example for an unfamiliar C++ class](https://landthelab.com/questions/write-a-usage-example-for-an-unfamiliar-c-class) | Coding | Single report | Sep 2026 |
 | [Cut read latency in an existing relational database design](https://landthelab.com/questions/cut-read-latency-in-an-existing-relational-database-design) | System design | Single report | Sep 2026 |
 | [Threshold infection spread on a grid](https://landthelab.com/questions/threshold-infection-spread-on-a-grid) | Coding | Single report | Sep 2026 |
-| [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Low | Sep 2026 |
 | [First successful result from parallel calls under a global timeout](https://landthelab.com/questions/first-successful-result-from-parallel-calls-under-a-global-timeout) | Coding | Single report | Sep 2026 |
 | [Authentication token manager with expiry](https://landthelab.com/questions/authentication-token-manager-with-expiry) | Coding | Single report | Sep 2026 |
 | [Number of islands: count connected land in a grid](https://landthelab.com/questions/number-of-islands-count-connected-land-in-a-grid) | Coding | Low | Aug 2026 |
@@ -91,13 +91,14 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Review a job API's submit and retry operations for production](https://landthelab.com/questions/review-a-job-api-s-submit-and-retry-operations-for-production) | Coding | Single report | Dec 2026 |
+| [Smallest valid task order from dependencies](https://landthelab.com/questions/smallest-valid-task-order-from-dependencies) | Coding | Single report | Nov 2026 |
 | [Parse HTML into an element tree and query it](https://landthelab.com/questions/parse-html-into-an-element-tree-and-query-it) | Coding | Single report | Aug 2026 |
 | [Hit counter for the last five minutes](https://landthelab.com/questions/hit-counter-for-the-last-five-minutes) | Coding | Low | Aug 2026 |
 | [Bounded blocking queue for producer and consumer threads](https://landthelab.com/questions/bounded-blocking-queue-for-producer-and-consumer-threads) | Coding | Single report | Aug 2026 |
 | [Explain how TLS secures a connection](https://landthelab.com/questions/explain-how-tls-secures-a-connection) | Coding | Single report | Aug 2026 |
 | [Implement a mutex without built-in locks](https://landthelab.com/questions/implement-a-mutex-without-built-in-locks) | Coding | Single report | Aug 2026 |
 | [Reusable cyclic barrier for a fixed number of threads](https://landthelab.com/questions/reusable-cyclic-barrier-for-a-fixed-number-of-threads) | Coding | Single report | Aug 2026 |
-| [Smallest valid task order from dependencies](https://landthelab.com/questions/smallest-valid-task-order-from-dependencies) | Coding | Single report | Aug 2026 |
 | [Design a hotel booking system (object-oriented)](https://landthelab.com/questions/design-a-hotel-booking-system-object-oriented) | OO design | Single report | Jun 2026 |
 | [Minimal unique word abbreviations](https://landthelab.com/questions/minimal-unique-word-abbreviations) | Coding | Single report | Jun 2026 |
 | [Queue using two stacks](https://landthelab.com/questions/queue-using-two-stacks) | Coding | Single report | Jun 2026 |
@@ -157,4 +158,4 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

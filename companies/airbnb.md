@@ -1,6 +1,6 @@
 # Airbnb interview questions and loop (2026)
 
-66 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
+68 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
 
 ## The loop
 
@@ -28,10 +28,10 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Banking system with scheduled payments, account merges and balance history](https://landthelab.com/questions/banking-system-with-scheduled-payments-account-merges-and-balance-history) | Coding | Single report | Nov 2026 |
+| [Banking system with transfers, cashback and account merges](https://landthelab.com/questions/banking-system-with-transfers-cashback-and-account-merges) | Coding | Medium | Nov 2026 |
 | [Bank ledger with activity ranking, accepted transfers and merges](https://landthelab.com/questions/bank-ledger-with-activity-ranking-accepted-transfers-and-merges) | Coding | Single report | Nov 2026 |
 | [In-memory database in levels: scans, TTL, backup and restore](https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore) | Coding | Single report | Oct 2026 |
 | [Task manager with user quotas and expiring assignments](https://landthelab.com/questions/task-manager-with-user-quotas-and-expiring-assignments) | Coding | Low | Sep 2026 |
-| [Banking system with transfers, cashback and account merges](https://landthelab.com/questions/banking-system-with-transfers-cashback-and-account-merges) | Coding | Medium | Sep 2026 |
 | [Cloud storage with user quotas and backups](https://landthelab.com/questions/cloud-storage-with-user-quotas-and-backups) | Coding | Medium | Sep 2026 |
 | [Shift grants with promotions that start next entry](https://landthelab.com/questions/shift-grants-with-promotions-that-start-next-entry) | Coding | Low | Aug 2026 |
 | [Recipe manager with ingredient search](https://landthelab.com/questions/recipe-manager-with-ingredient-search) | Coding | Single report | Jul 2026 |
@@ -40,6 +40,8 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Merge sequences into one duplicate-free order, lexicographically smallest](https://landthelab.com/questions/merge-sequences-into-one-duplicate-free-order-lexicographically-smallest) | Coding | Single report | Nov 2026 |
+| [String compression and decompression](https://landthelab.com/questions/string-compression-and-decompression) | Coding | Single report | Nov 2026 |
 | [Chained reader that streams characters across a list of sound tracks](https://landthelab.com/questions/chained-reader-that-streams-characters-across-a-list-of-sound-tracks) | Coding | Single report | Oct 2026 |
 | [Justify articles to a fixed line width](https://landthelab.com/questions/justify-articles-to-a-fixed-line-width) | Coding | Single report | Oct 2026 |
 | [Text box formatter: draw each sentence in an ASCII box](https://landthelab.com/questions/text-box-formatter-draw-each-sentence-in-an-ascii-box) | Coding | Medium | Sep 2026 |
@@ -131,4 +133,4 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

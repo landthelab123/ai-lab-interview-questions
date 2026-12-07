@@ -56,9 +56,9 @@ What each round grades, its AI policy and how to prep: [Figma interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design an evaluation platform for a design-editing AI agent](https://landthelab.com/questions/design-an-evaluation-platform-for-a-design-editing-ai-agent) | System design | Single report | Nov 2026 |
 | [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Oct 2026 |
 | [Design Google Docs: real-time collaborative editing](https://landthelab.com/questions/design-google-docs-real-time-collaborative-editing) | System design | High | Oct 2026 |
-| [Design an evaluation platform for a design-editing AI agent](https://landthelab.com/questions/design-an-evaluation-platform-for-a-design-editing-ai-agent) | System design | Single report | Sep 2026 |
 | [Design real-time comments on a design canvas](https://landthelab.com/questions/design-real-time-comments-on-a-design-canvas) | System design | Medium | Aug 2026 |
 | [Design a top-K popular items system](https://landthelab.com/questions/design-a-top-k-popular-items-system) | System design | Medium | Aug 2026 |
 | [Design permission-aware search over design files](https://landthelab.com/questions/design-permission-aware-search-over-design-files) | System design | Single report | Aug 2026 |
@@ -74,4 +74,4 @@ What each round grades, its AI policy and how to prep: [Figma interview process]
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

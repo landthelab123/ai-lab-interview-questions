@@ -1,6 +1,6 @@
 # Meta interview questions and loop (2026)
 
-169 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
+172 engineering interview questions candidates report from Meta, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
 
 ## The loop
 
@@ -36,11 +36,16 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Implement multi-head self-attention from scratch](https://landthelab.com/questions/implement-multi-head-self-attention-from-scratch) | AI/ML design | Low | Nov 2026 |
+| [Dot product of run-length encoded vectors](https://landthelab.com/questions/dot-product-of-run-length-encoded-vectors) | Coding | Single report | Nov 2026 |
+| [Convert a sorted linked list to a height-balanced BST](https://landthelab.com/questions/convert-a-sorted-linked-list-to-a-height-balanced-bst) | Coding | Single report | Nov 2026 |
 | [Task manager: filter, deduplicate, sort, then order subtasks around parents](https://landthelab.com/questions/task-manager-filter-deduplicate-sort-then-order-subtasks-around-parents) | Coding | Single report | Nov 2026 |
+| [Dictionary lookup that tolerates one mismatched character](https://landthelab.com/questions/dictionary-lookup-that-tolerates-one-mismatched-character) | Coding | Single report | Nov 2026 |
+| [Explain your research to a first-year undergraduate](https://landthelab.com/questions/explain-your-research-to-a-first-year-undergraduate) | Behavioral | Single report | Nov 2026 |
+| [Why logits differ between batched and one-at-a-time inference](https://landthelab.com/questions/why-logits-differ-between-batched-and-one-at-a-time-inference) | AI/ML design | Single report | Nov 2026 |
 | [Schedule recipe steps across three chefs to finish an order fastest](https://landthelab.com/questions/schedule-recipe-steps-across-three-chefs-to-finish-an-order-fastest) | Coding | Single report | Nov 2026 |
 | [Shortest path through a digit grid with diagonal moves](https://landthelab.com/questions/shortest-path-through-a-digit-grid-with-diagonal-moves) | Coding | Low | Sep 2026 |
 | [Design an LLM chatbot with RL-trained answers](https://landthelab.com/questions/design-an-llm-chatbot-with-rl-trained-answers) | System design | Low | Sep 2026 |
-| [Implement multi-head self-attention from scratch](https://landthelab.com/questions/implement-multi-head-self-attention-from-scratch) | AI/ML design | Low | Sep 2026 |
 | [Implement k-means clustering from scratch](https://landthelab.com/questions/implement-k-means-clustering-from-scratch) | Coding | Single report | Sep 2026 |
 | [Valid word abbreviation: match a word against an abbreviation](https://landthelab.com/questions/valid-word-abbreviation-match-a-word-against-an-abbreviation) | Coding | Low | Sep 2026 |
 | [Troubleshoot a crashed or unresponsive Linux server](https://landthelab.com/questions/troubleshoot-a-crashed-or-unresponsive-linux-server) | Coding | Medium | Sep 2026 |
@@ -84,12 +89,13 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Merge intervals: combine every overlapping range](https://landthelab.com/questions/merge-intervals-combine-every-overlapping-range) | Coding | Low | Jan 2026 |
 | [Course schedule: can every course be finished?](https://landthelab.com/questions/course-schedule-can-every-course-be-finished) | Coding | Single report | Dec 2025 |
 | [Timed ML screen: concept questions, then classic models from scratch](https://landthelab.com/questions/timed-ml-screen-concept-questions-then-classic-models-from-scratch) | Coding | Low | Dec 2025 |
-| [Best score from three books in different categories](https://landthelab.com/questions/best-score-from-three-books-in-different-categories) | Coding | Single report | Dec 2025 |
 
 ### Coding
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Shortest substring with N distinct characters](https://landthelab.com/questions/shortest-substring-with-n-distinct-characters) | Coding | Single report | Nov 2026 |
+| [Friend recommendation by mutual friends](https://landthelab.com/questions/friend-recommendation-by-mutual-friends) | Coding | Medium | Nov 2026 |
 | [Choose words with no shared letters to cover the most letters](https://landthelab.com/questions/choose-words-with-no-shared-letters-to-cover-the-most-letters) | Coding | High | Nov 2026 |
 | [Binary tree vertical order traversal](https://landthelab.com/questions/binary-tree-vertical-order-traversal) | Coding | High | Sep 2026 |
 | [Range sum of a binary search tree](https://landthelab.com/questions/range-sum-of-a-binary-search-tree) | Coding | Low | Sep 2026 |
@@ -97,7 +103,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Two sum: indices of the pair that adds up to a target](https://landthelab.com/questions/two-sum-indices-of-the-pair-that-adds-up-to-a-target) | Coding | Low | Sep 2026 |
 | [Grid maze solver with keys, doors and bombs, AI-assisted](https://landthelab.com/questions/grid-maze-solver-with-keys-doors-and-bombs-ai-assisted) | Coding | Very high | Sep 2026 |
 | [Card game: pick cards that sum to 15](https://landthelab.com/questions/card-game-pick-cards-that-sum-to-15) | Coding | Medium | Sep 2026 |
-| [Friend recommendation by mutual friends](https://landthelab.com/questions/friend-recommendation-by-mutual-friends) | Coding | Medium | Sep 2026 |
 | [Group dependent tasks into parallel levels](https://landthelab.com/questions/group-dependent-tasks-into-parallel-levels) | Coding | Single report | Aug 2026 |
 | [Find a local minimum or peak with binary search](https://landthelab.com/questions/find-a-local-minimum-or-peak-with-binary-search) | Coding | Medium | Aug 2026 |
 | [Subarray sum equals k](https://landthelab.com/questions/subarray-sum-equals-k) | Coding | Medium | Aug 2026 |
@@ -144,7 +149,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Making a large island](https://landthelab.com/questions/making-a-large-island) | Coding | Single report | Dec 2025 |
 | [Shortest distance from all buildings](https://landthelab.com/questions/shortest-distance-from-all-buildings) | Coding | Single report | Dec 2025 |
 | [Check completeness of a binary tree](https://landthelab.com/questions/check-completeness-of-a-binary-tree) | Coding | Single report | Dec 2025 |
-| [Car rental utilization by city (SQL)](https://landthelab.com/questions/car-rental-utilization-by-city-sql) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -179,15 +183,14 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Design a content moderation system](https://landthelab.com/questions/design-a-content-moderation-system) | System design | Single report | Feb 2026 |
 | [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Dec 2025 |
 | [Explain ACID and transaction isolation levels](https://landthelab.com/questions/explain-acid-and-transaction-isolation-levels) | System design | Single report | Dec 2025 |
-| [Data model for feed posts and shares](https://landthelab.com/questions/data-model-for-feed-posts-and-shares) | System design | Single report | Dec 2025 |
 
 ### Data fluency
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [ML fundamentals deep dive for ML roles](https://landthelab.com/questions/ml-fundamentals-deep-dive-for-ml-roles) | AI/ML design | Single report | Nov 2026 |
 | [Design a harmful content detection system](https://landthelab.com/questions/design-a-harmful-content-detection-system) | AI/ML design | Medium | Aug 2026 |
 | [Design a large-scale recommendation system end to end](https://landthelab.com/questions/design-a-large-scale-recommendation-system-end-to-end) | AI/ML design | Medium | Jul 2026 |
-| [ML fundamentals deep dive for ML roles](https://landthelab.com/questions/ml-fundamentals-deep-dive-for-ml-roles) | AI/ML design | Single report | Jun 2026 |
 | [Design a nearby places recommendation system](https://landthelab.com/questions/design-a-nearby-places-recommendation-system) | AI/ML design | Low | Mar 2026 |
 | [Design an image copyright-violation detection system](https://landthelab.com/questions/design-an-image-copyright-violation-detection-system) | AI/ML design | Single report | Feb 2026 |
 | [Design a notification ranking system](https://landthelab.com/questions/design-a-notification-ranking-system) | AI/ML design | Single report | Jan 2026 |
@@ -198,8 +201,8 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Behavioral round on ambiguity, conflict and your proudest project](https://landthelab.com/questions/behavioral-round-on-ambiguity-conflict-and-your-proudest-project) | Behavioral | Very high | Sep 2026 |
-| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral | High | Jun 2026 |
+| [Behavioral round on ambiguity, conflict and your proudest project](https://landthelab.com/questions/behavioral-round-on-ambiguity-conflict-and-your-proudest-project) | Behavioral | Very high | Nov 2026 |
+| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral | High | Nov 2026 |
 
 ### Unconfirmed
 
@@ -227,4 +230,4 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Stripe interview questions and loop (2026)
 
-76 engineering interview questions candidates report from Stripe, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Stripe on Land the Lab](https://landthelab.com/companies/stripe)**.
+78 engineering interview questions candidates report from Stripe, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Stripe on Land the Lab](https://landthelab.com/companies/stripe)**.
 
 ## The loop
 
@@ -32,6 +32,7 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Route requests to the nearest healthy data center](https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center) | Coding | High | Nov 2026 |
+| [Payment partner routing: round-robin, bank availability, percentage splits](https://landthelab.com/questions/payment-partner-routing-round-robin-bank-availability-percentage-splits) | Coding | Single report | Nov 2026 |
 | [Subscription billing with proration and tiered usage](https://landthelab.com/questions/subscription-billing-with-proration-and-tiered-usage) | Coding | High | Oct 2026 |
 | [Aggregate payment states from asynchronous events](https://landthelab.com/questions/aggregate-payment-states-from-asynchronous-events) | Coding | High | Oct 2026 |
 | [Monthly AI token billing with plan switching](https://landthelab.com/questions/monthly-ai-token-billing-with-plan-switching) | Coding | Medium | Sep 2026 |
@@ -49,6 +50,8 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Link similar user records by weighted field matches](https://landthelab.com/questions/link-similar-user-records-by-weighted-field-matches) | Coding | Single report | Nov 2026 |
+| [Merchant payout reserve: capped rate, then per-source policies](https://landthelab.com/questions/merchant-payout-reserve-capped-rate-then-per-source-policies) | Coding | Single report | Nov 2026 |
 | [Merchant payout scheduler: fixed interval, per-merchant schedule, holds](https://landthelab.com/questions/merchant-payout-scheduler-fixed-interval-per-merchant-schedule-holds) | Coding | Low | Nov 2026 |
 | [Group merchant records that share contact details](https://landthelab.com/questions/group-merchant-records-that-share-contact-details) | Coding | Single report | Nov 2026 |
 | [Tabular model end to end: data checks, encoding, metrics, calibration](https://landthelab.com/questions/tabular-model-end-to-end-data-checks-encoding-metrics-calibration) | AI/ML design | Single report | Nov 2026 |
@@ -61,7 +64,6 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 | [Design an idempotent double-entry ledger service](https://landthelab.com/questions/design-an-idempotent-double-entry-ledger-service) | System design | Medium | Sep 2026 |
 | [Reconcile bank account balances across two datasets](https://landthelab.com/questions/reconcile-bank-account-balances-across-two-datasets) | Coding | Low | Sep 2026 |
 | [Select fields and filter rows from structured records](https://landthelab.com/questions/select-fields-and-filter-rows-from-structured-records) | Coding | Low | Sep 2026 |
-| [Link similar user records by weighted field matches](https://landthelab.com/questions/link-similar-user-records-by-weighted-field-matches) | Coding | Single report | Sep 2026 |
 | [Free 30-minute time slots](https://landthelab.com/questions/free-30-minute-time-slots) | Coding | Single report | Apr 2026 |
 | [Multitask regression with targets on different scales](https://landthelab.com/questions/multitask-regression-with-targets-on-different-scales) | AI/ML design | Single report | Apr 2026 |
 | [Factory network cost with stage-to-stage transport](https://landthelab.com/questions/factory-network-cost-with-stage-to-stage-transport) | Coding | Single report | Apr 2026 |
@@ -79,11 +81,11 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Fix planted bugs in an open-source library from its failing tests](https://landthelab.com/questions/fix-planted-bugs-in-an-open-source-library-from-its-failing-tests) | Coding | High | Nov 2026 |
 | [Replay recorded API requests that carry generated IDs](https://landthelab.com/questions/replay-recorded-api-requests-that-carry-generated-ids) | Coding | Single report | Nov 2026 |
 | [Build a transaction rule engine with an AI assistant](https://landthelab.com/questions/build-a-transaction-rule-engine-with-an-ai-assistant) | Coding | Very high | Nov 2026 |
 | [Draw routes on map images fetched from an HTTP API](https://landthelab.com/questions/draw-routes-on-map-images-fetched-from-an-http-api) | Coding | Very high | Nov 2026 |
 | [Deployment windows in a recurring week](https://landthelab.com/questions/deployment-windows-in-a-recurring-week) | Coding | Medium | Oct 2026 |
-| [Fix planted bugs in an open-source library from its failing tests](https://landthelab.com/questions/fix-planted-bugs-in-an-open-source-library-from-its-failing-tests) | Coding | High | Oct 2026 |
 | [Match payments to invoices by memo and amount](https://landthelab.com/questions/match-payments-to-invoices-by-memo-and-amount) | Coding | High | Oct 2026 |
 | [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Single report | Oct 2026 |
 | [Parse boolean rule expressions into a syntax tree](https://landthelab.com/questions/parse-boolean-rule-expressions-into-a-syntax-tree) | Coding | Medium | Sep 2026 |
@@ -97,12 +99,12 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 | [Order manager with partial cancellations and indexed queries](https://landthelab.com/questions/order-manager-with-partial-cancellations-and-indexed-queries) | Coding | Single report | Mar 2026 |
 | [Filter contacts by email domain](https://landthelab.com/questions/filter-contacts-by-email-domain) | Coding | Single report | Jan 2026 |
 | [Least-loaded task assignment with worker specialties](https://landthelab.com/questions/least-loaded-task-assignment-with-worker-specialties) | Coding | Single report | Jan 2026 |
-| [Sync records from a paginated API to a downstream service](https://landthelab.com/questions/sync-records-from-a-paginated-api-to-a-downstream-service) | Coding | Single report | Dec 2025 |
 
 ### System design
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design promotion codes for a checkout page](https://landthelab.com/questions/design-promotion-codes-for-a-checkout-page) | System design | Single report | Nov 2026 |
 | [Design a payments ledger](https://landthelab.com/questions/design-a-payments-ledger) | System design | Medium | Nov 2026 |
 | [Design a feature flag service](https://landthelab.com/questions/design-a-feature-flag-service) | System design | Low | Oct 2026 |
 | [Design a metrics monitoring system](https://landthelab.com/questions/design-a-metrics-monitoring-system) | System design | Low | Oct 2026 |
@@ -139,4 +141,4 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

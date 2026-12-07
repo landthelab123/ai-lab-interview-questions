@@ -1,6 +1,6 @@
 # Microsoft interview questions and loop (2026)
 
-216 engineering interview questions candidates report from Microsoft, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
+219 engineering interview questions candidates report from Microsoft, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
 
 ## The loop
 
@@ -44,10 +44,11 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [House robber IV: smallest possible maximum over k non-adjacent picks](https://landthelab.com/questions/house-robber-iv-smallest-possible-maximum-over-k-non-adjacent-picks) | Coding | Low | Nov 2026 |
+| [Max-score jumps with primes ending in 3](https://landthelab.com/questions/max-score-jumps-with-primes-ending-in-3) | Coding | Single report | Nov 2026 |
 | [Minimum cost to process a task range by halving, with priority tasks](https://landthelab.com/questions/minimum-cost-to-process-a-task-range-by-halving-with-priority-tasks) | Coding | Single report | Nov 2026 |
 | [Count subarrays whose product is a perfect square](https://landthelab.com/questions/count-subarrays-whose-product-is-a-perfect-square) | Coding | Single report | Oct 2026 |
 | [Largest team where one member overlaps everyone else](https://landthelab.com/questions/largest-team-where-one-member-overlaps-everyone-else) | Coding | Single report | Oct 2026 |
-| [House robber IV: smallest possible maximum over k non-adjacent picks](https://landthelab.com/questions/house-robber-iv-smallest-possible-maximum-over-k-non-adjacent-picks) | Coding | Low | Sep 2026 |
 | [Most frequent substring under length and distinct-letter limits](https://landthelab.com/questions/most-frequent-substring-under-length-and-distinct-letter-limits) | Coding | Low | Sep 2026 |
 | [Count binary substrings with grouped equal zeros and ones](https://landthelab.com/questions/count-binary-substrings-with-grouped-equal-zeros-and-ones) | Coding | Single report | Aug 2026 |
 | [Delete and earn: most points when taking a value deletes its neighbors](https://landthelab.com/questions/delete-and-earn-most-points-when-taking-a-value-deletes-its-neighbors) | Coding | Single report | Aug 2026 |
@@ -65,6 +66,8 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Repair deterministic A/B experiment assignment across replicas and ramps](https://landthelab.com/questions/repair-deterministic-a-b-experiment-assignment-across-replicas-and-ramps) | Coding | Single report | Dec 2026 |
+| [Word break II: every way to split a sentence](https://landthelab.com/questions/word-break-ii-every-way-to-split-a-sentence) | Coding | Single report | Dec 2026 |
 | [Configuration store with CRUD and priority-based overrides](https://landthelab.com/questions/configuration-store-with-crud-and-priority-based-overrides) | Coding | Single report | Nov 2026 |
 | [Online shopping system: order states, inventory and payment, then scale it](https://landthelab.com/questions/online-shopping-system-order-states-inventory-and-payment-then-scale-it) | OO design | Single report | Nov 2026 |
 | [Eight behavioral questions: root cause, missed commitment, feedback](https://landthelab.com/questions/eight-behavioral-questions-root-cause-missed-commitment-feedback) | Behavioral | Single report | Oct 2026 |
@@ -267,4 +270,4 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

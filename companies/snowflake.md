@@ -1,6 +1,6 @@
 # Snowflake interview questions and loop (2026)
 
-81 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
+80 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
 
 ## The loop
 
@@ -29,12 +29,12 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Stack with constant-time minimum](https://landthelab.com/questions/stack-with-constant-time-minimum) | Coding | Single report | Nov 2026 |
 | [Design a logging library with pluggable sinks: event table, cloud storage, stdout](https://landthelab.com/questions/design-a-logging-library-with-pluggable-sinks-event-table-cloud-storage-stdout) | OO design | Single report | Nov 2026 |
 | [Design TinyURL: a URL shortener with fast redirects](https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects) | System design | Single report | Oct 2026 |
 | [Nearest person-to-cake distance and greedy closest-pair matching](https://landthelab.com/questions/nearest-person-to-cake-distance-and-greedy-closest-pair-matching) | Coding | Single report | Oct 2026 |
 | [Fewest node additions and removals to make a binary tree perfect](https://landthelab.com/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect) | Coding | Single report | Oct 2026 |
 | [Reverse a string in place](https://landthelab.com/questions/reverse-a-string-in-place) | Coding | Single report | Oct 2026 |
-| [Stack with constant-time minimum](https://landthelab.com/questions/stack-with-constant-time-minimum) | Coding | Single report | Oct 2026 |
 | [Encode and decode strings with length prefixes and count codes](https://landthelab.com/questions/encode-and-decode-strings-with-length-prefixes-and-count-codes) | Coding | Low | Sep 2026 |
 | [Effective privileges in a role hierarchy with allow and disallow lists](https://landthelab.com/questions/effective-privileges-in-a-role-hierarchy-with-allow-and-disallow-lists) | Coding | Medium | Sep 2026 |
 | [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Single report | Sep 2026 |
@@ -101,7 +101,6 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 | [Design a quota service](https://landthelab.com/questions/design-a-quota-service) | System design | Single report | Feb 2026 |
 | [Design an access management system](https://landthelab.com/questions/design-an-access-management-system) | System design | Single report | Jan 2026 |
 | [Design an S3-like object storage system](https://landthelab.com/questions/design-an-s3-like-object-storage-system) | System design | Single report | Dec 2025 |
-| [Design a metrics monitoring system](https://landthelab.com/questions/design-a-metrics-monitoring-system) | System design | Single report | Dec 2025 |
 
 ### Hiring manager
 
@@ -132,4 +131,4 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

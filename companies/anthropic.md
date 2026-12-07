@@ -1,6 +1,6 @@
 # Anthropic interview questions and loop (2026)
 
-62 engineering interview questions candidates report from Anthropic, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Anthropic on Land the Lab](https://landthelab.com/companies/anthropic)**.
+64 engineering interview questions candidates report from Anthropic, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Anthropic on Land the Lab](https://landthelab.com/companies/anthropic)**.
 
 ## The loop
 
@@ -26,13 +26,14 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral | Single report | Nov 2026 |
 | [Recruiter screen on why Anthropic](https://landthelab.com/questions/recruiter-screen-on-why-anthropic) | Behavioral | Very high | Oct 2026 |
-| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral |  |  |
 
 ### Online assessment
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Walk through a complex project, then find its first bottleneck at 1000x traffic](https://landthelab.com/questions/walk-through-a-complex-project-then-find-its-first-bottleneck-at-1000x-traffic) | System design | Single report | Nov 2026 |
 | [Task manager with TTL expiry and time-travel snapshots](https://landthelab.com/questions/task-manager-with-ttl-expiry-and-time-travel-snapshots) | Coding | Low | Aug 2026 |
 | [In-memory database in levels: scans, TTL, backup and restore](https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore) | Coding | Medium | Jul 2026 |
 | [Shift grants with promotions that start next entry](https://landthelab.com/questions/shift-grants-with-promotions-that-start-next-entry) | Coding | Low | Jul 2026 |
@@ -60,6 +61,7 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Review a series of pull requests](https://landthelab.com/questions/review-a-series-of-pull-requests) | Coding | Single report | Nov 2026 |
 | [Concurrent same-host web crawler](https://landthelab.com/questions/concurrent-same-host-web-crawler) | Coding | High | Oct 2026 |
 | [Fix a function-cache key function, then make it durable](https://landthelab.com/questions/fix-a-function-cache-key-function-then-make-it-durable) | Coding | High | Oct 2026 |
 | [Banking system with transfers, cashback and account merges](https://landthelab.com/questions/banking-system-with-transfers-cashback-and-account-merges) | Coding | Medium | Oct 2026 |
@@ -71,7 +73,6 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 | [Tokenize text by greedy longest dictionary match](https://landthelab.com/questions/tokenize-text-by-greedy-longest-dictionary-match) | Coding | Medium | Sep 2026 |
 | [Repair a looping bootloader program](https://landthelab.com/questions/repair-a-looping-bootloader-program) | Coding | Low | Sep 2026 |
 | [Multi-step task with an LLM tool-use loop](https://landthelab.com/questions/multi-step-task-with-an-llm-tool-use-loop) | Coding | High | Sep 2026 |
-| [Review a series of pull requests](https://landthelab.com/questions/review-a-series-of-pull-requests) | Coding | Single report | Aug 2026 |
 | [Cloud storage with user quotas and backups](https://landthelab.com/questions/cloud-storage-with-user-quotas-and-backups) | Coding | Single report | Aug 2026 |
 | [Debug an Extremely Randomized Trees implementation](https://landthelab.com/questions/debug-an-extremely-randomized-trees-implementation) | Coding | Single report | Aug 2026 |
 | [Request scheduler for an LLM inference engine](https://landthelab.com/questions/request-scheduler-for-an-llm-inference-engine) | Coding | Single report | Aug 2026 |
@@ -88,9 +89,9 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design an AI prompt playground](https://landthelab.com/questions/design-an-ai-prompt-playground) | System design | High | Nov 2026 |
 | [One-on-one chat system with presence and offline queue](https://landthelab.com/questions/one-on-one-chat-system-with-presence-and-offline-queue) | System design | High | Oct 2026 |
 | [Design an LLM inference API that batches requests on GPUs](https://landthelab.com/questions/design-an-llm-inference-api-that-batches-requests-on-gpus) | System design | Very high | Oct 2026 |
-| [Design an AI prompt playground](https://landthelab.com/questions/design-an-ai-prompt-playground) | System design | High | Oct 2026 |
 | [Design a distributed AI model downloader](https://landthelab.com/questions/design-a-distributed-ai-model-downloader) | System design | High | Oct 2026 |
 | [Design a telemetry pipeline that reconciles inconsistent metric names](https://landthelab.com/questions/design-a-telemetry-pipeline-that-reconciles-inconsistent-metric-names) | System design | Low | Sep 2026 |
 | [Design review: a batched GPU inference API](https://landthelab.com/questions/design-review-a-batched-gpu-inference-api) | System design | Low | Sep 2026 |
@@ -115,6 +116,7 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 |---|---|---|---|
 | [How do you prioritize when you have too much work?](https://landthelab.com/questions/how-do-you-prioritize-when-you-have-too-much-work) | Behavioral | Single report | Oct 2026 |
 | [Anthropic culture round: build your point of view on AI safety](https://landthelab.com/questions/anthropic-culture-round-build-your-point-of-view-on-ai-safety) | Behavioral | Very high | Sep 2026 |
+| [Would you put the mission ahead of the value of your equity?](https://landthelab.com/questions/would-you-put-the-mission-ahead-of-the-value-of-your-equity) | Behavioral | Medium | Aug 2026 |
 
 ### Tech talk
 
@@ -131,4 +133,4 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

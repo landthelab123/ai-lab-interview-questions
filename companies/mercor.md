@@ -1,6 +1,6 @@
 # Mercor interview questions and loop (2026)
 
-28 engineering interview questions candidates report from Mercor, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Mercor on Land the Lab](https://landthelab.com/companies/mercor)**.
+29 engineering interview questions candidates report from Mercor, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Mercor on Land the Lab](https://landthelab.com/companies/mercor)**.
 
 ## The loop
 
@@ -22,6 +22,7 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Infrastructure fundamentals: networking, Kubernetes and streaming](https://landthelab.com/questions/infrastructure-fundamentals-networking-kubernetes-and-streaming) | System design | Single report | Nov 2026 |
 | [Sorting complexity: beat O(n²), then design the worst correct sort](https://landthelab.com/questions/sorting-complexity-beat-o-n2-then-design-the-worst-correct-sort) | Coding | Medium | Oct 2026 |
 | [Check and insert among a million user IDs](https://landthelab.com/questions/check-and-insert-among-a-million-user-ids) | System design | Single report | Oct 2026 |
 | [Probability that every coffee from one shop beats the other's](https://landthelab.com/questions/probability-that-every-coffee-from-one-shop-beats-the-other-s) | Coding | Single report | Oct 2026 |
@@ -38,7 +39,6 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 | [Evaluate noisy data for LLM post-training](https://landthelab.com/questions/evaluate-noisy-data-for-llm-post-training) | AI/ML design | Single report | May 2026 |
 | [Design a news feed](https://landthelab.com/questions/design-a-news-feed) | System design | Single report | May 2026 |
 | [Build an eval harness for local models served by Ollama](https://landthelab.com/questions/build-an-eval-harness-for-local-models-served-by-ollama) | System design | Single report | Mar 2026 |
-| [Infrastructure fundamentals: networking, Kubernetes and streaming](https://landthelab.com/questions/infrastructure-fundamentals-networking-kubernetes-and-streaming) | System design | Single report | Jan 2026 |
 
 ### Coding
 
@@ -54,6 +54,7 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Nov 2026 |
 | [Design a payment system](https://landthelab.com/questions/design-a-payment-system) | System design | Single report | Oct 2026 |
 | [Design a workflow orchestration system](https://landthelab.com/questions/design-a-workflow-orchestration-system) | System design | Low | Oct 2026 |
 | [Design ChatGPT](https://landthelab.com/questions/design-chatgpt) | System design | Medium | Sep 2026 |
@@ -68,4 +69,4 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

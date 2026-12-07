@@ -1,6 +1,6 @@
 # Sierra interview questions and loop (2026)
 
-9 engineering interview questions candidates report from Sierra, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Sierra on Land the Lab](https://landthelab.com/companies/sierra)**.
+8 engineering interview questions candidates report from Sierra, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Sierra on Land the Lab](https://landthelab.com/companies/sierra)**.
 
 ## The loop
 
@@ -25,9 +25,8 @@ What each round grades, its AI policy and how to prep: [Sierra interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Agent conversation memory: paginated fetch, token budget, eviction](https://landthelab.com/questions/agent-conversation-memory-paginated-fetch-token-budget-eviction) | Coding | Medium | Oct 2026 |
+| [Agent conversation memory: paginated fetch, token budget, eviction](https://landthelab.com/questions/agent-conversation-memory-paginated-fetch-token-budget-eviction) | Coding | Medium | Nov 2026 |
 | [Split Markdown into chunks that keep their headers](https://landthelab.com/questions/split-markdown-into-chunks-that-keep-their-headers) | Coding | Single report | May 2026 |
-| [Mini spreadsheet with formulas and cycle detection](https://landthelab.com/questions/mini-spreadsheet-with-formulas-and-cycle-detection) | Coding | Low | Dec 2025 |
 
 ### Linux
 
@@ -57,4 +56,4 @@ What each round grades, its AI policy and how to prep: [Sierra interview process
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

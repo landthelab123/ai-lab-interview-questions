@@ -1,6 +1,6 @@
 # Cursor interview questions and loop (2026)
 
-14 engineering interview questions candidates report from Cursor, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Cursor on Land the Lab](https://landthelab.com/companies/cursor)**.
+15 engineering interview questions candidates report from Cursor, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Cursor on Land the Lab](https://landthelab.com/companies/cursor)**.
 
 ## The loop
 
@@ -33,10 +33,12 @@ What each round grades, its AI policy and how to prep: [Cursor interview process
 | [Design a durable cron job scheduler](https://landthelab.com/questions/design-a-durable-cron-job-scheduler) | System design | Single report | Oct 2026 |
 | [Repository Merkle tree hashing and change detection](https://landthelab.com/questions/repository-merkle-tree-hashing-and-change-detection) | Coding | High | Sep 2026 |
 | [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Single report | Sep 2026 |
+| [Speculative decoding for faster generation](https://landthelab.com/questions/speculative-decoding-for-faster-generation) | Coding | Single report | Sep 2026 |
 | [Design a CI/CD system](https://landthelab.com/questions/design-a-ci-cd-system) | System design | Single report | Aug 2026 |
 | [Pluggable hierarchical rate limiter](https://landthelab.com/questions/pluggable-hierarchical-rate-limiter) | Coding | Single report | Jul 2026 |
 | [Streaming Markdown code parser](https://landthelab.com/questions/streaming-markdown-code-parser) | Coding | Single report | Jul 2026 |
 | [Transactional in-memory key-value database](https://landthelab.com/questions/transactional-in-memory-key-value-database) | Coding | Single report | Jul 2026 |
+| [API rate limiter over a request log with pluggable rules](https://landthelab.com/questions/api-rate-limiter-over-a-request-log-with-pluggable-rules) | Coding | Single report | Jan 2026 |
 
 ### Linux
 
@@ -56,8 +58,7 @@ What each round grades, its AI policy and how to prep: [Cursor interview process
 |---|---|---|---|
 | [Design an AI coding agent sandbox](https://landthelab.com/questions/design-an-ai-coding-agent-sandbox) | System design |  |  |
 | [Key-value database with concurrent transaction ids](https://landthelab.com/questions/key-value-database-with-concurrent-transaction-ids) | Coding |  |  |
-| [Speculative decoding for faster generation](https://landthelab.com/questions/speculative-decoding-for-faster-generation) | Coding |  |  |
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

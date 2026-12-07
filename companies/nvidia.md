@@ -1,6 +1,6 @@
 # Nvidia interview questions and loop (2026)
 
-56 engineering interview questions candidates report from Nvidia, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
+62 engineering interview questions candidates report from Nvidia, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
 
 ## The loop
 
@@ -25,13 +25,17 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [C++ layer graph API: code review, an FFN block, layer scheduling](https://landthelab.com/questions/c-layer-graph-api-code-review-an-ffn-block-layer-scheduling) | Coding | Single report | Nov 2026 |
+| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral | Single report | Nov 2026 |
+| [Sliding-window attention in C++ with a KV cache you design](https://landthelab.com/questions/sliding-window-attention-in-c-with-a-kv-cache-you-design) | Coding | Single report | Nov 2026 |
+| [Explain the Tensor Memory Accelerator on Hopper GPUs](https://landthelab.com/questions/explain-the-tensor-memory-accelerator-on-hopper-gpus) | Coding | Single report | Nov 2026 |
+| [Paged KV cache in C++: implement access, then optimize it](https://landthelab.com/questions/paged-kv-cache-in-c-implement-access-then-optimize-it) | Coding | Single report | Nov 2026 |
 | [Aligned malloc and matching free in C](https://landthelab.com/questions/aligned-malloc-and-matching-free-in-c) | Coding | Single report | Oct 2026 |
 | [Explain GPU performance engineering and trustworthy benchmarking](https://landthelab.com/questions/explain-gpu-performance-engineering-and-trustworthy-benchmarking) | Coding | Single report | Oct 2026 |
 | [GPU RDMA ping-pong latency and bandwidth benchmark in Python](https://landthelab.com/questions/gpu-rdma-ping-pong-latency-and-bandwidth-benchmark-in-python) | Coding | Single report | Oct 2026 |
 | [Fetch paginated records and filter them by rules and a historical average](https://landthelab.com/questions/fetch-paginated-records-and-filter-them-by-rules-and-a-historical-average) | Coding | Single report | Oct 2026 |
 | [Server health-check log report: duplicates and malformed records](https://landthelab.com/questions/server-health-check-log-report-duplicates-and-malformed-records) | Coding | Single report | Oct 2026 |
 | [Hash-partition an array on the GPU and return partition offsets](https://landthelab.com/questions/hash-partition-an-array-on-the-gpu-and-return-partition-offsets) | Coding | Single report | Oct 2026 |
-| [How do you use AI in your work?](https://landthelab.com/questions/how-do-you-use-ai-in-your-work) | Behavioral | Single report | Sep 2026 |
 | [Quantize a float tensor to int8](https://landthelab.com/questions/quantize-a-float-tensor-to-int8) | Coding | Single report | Sep 2026 |
 | [Count distinct strings with your own hash table, then on a GPU](https://landthelab.com/questions/count-distinct-strings-with-your-own-hash-table-then-on-a-gpu) | Coding | Single report | Jul 2026 |
 | [Fixed-capacity circular buffer with O(1) push and pop](https://landthelab.com/questions/fixed-capacity-circular-buffer-with-o-1-push-and-pop) | Coding | Single report | Jul 2026 |
@@ -80,6 +84,7 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Predict the speedup from porting a CPU application to GPU](https://landthelab.com/questions/predict-the-speedup-from-porting-a-cpu-application-to-gpu) | AI/ML design | Single report | Nov 2026 |
 | [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Oct 2026 |
 | [Design a distributed key-value store](https://landthelab.com/questions/design-a-distributed-key-value-store) | System design | Single report | Oct 2026 |
 | [Design a package installer with dependencies](https://landthelab.com/questions/design-a-package-installer-with-dependencies) | System design | Single report | Oct 2026 |
@@ -94,7 +99,7 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Low | Sep 2026 |
+| [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Low | Nov 2026 |
 | [GPU and inference performance fundamentals](https://landthelab.com/questions/gpu-and-inference-performance-fundamentals) | AI/ML design | Medium | Aug 2026 |
 | [Data platform and pipeline operations deep dive](https://landthelab.com/questions/data-platform-and-pipeline-operations-deep-dive) | System design | Single report | Jul 2026 |
 | [Deep learning fundamentals: optimization, drift and calibration](https://landthelab.com/questions/deep-learning-fundamentals-optimization-drift-and-calibration) | AI/ML design | Low | Feb 2026 |
@@ -103,6 +108,7 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Behavioral: hardest project, hard communication, your next role](https://landthelab.com/questions/behavioral-hardest-project-hard-communication-your-next-role) | Behavioral | Single report | Nov 2026 |
 | [Director discussion: Java versus Python and trusting AI-written code](https://landthelab.com/questions/director-discussion-java-versus-python-and-trusting-ai-written-code) | Behavioral | Low | Oct 2026 |
 | [Build your story bank](https://landthelab.com/questions/build-your-story-bank) | Behavioral | Low | Jul 2026 |
 
@@ -114,4 +120,4 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

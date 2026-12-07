@@ -1,6 +1,6 @@
 # Netflix interview questions and loop (2026)
 
-43 engineering interview questions candidates report from Netflix, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Netflix on Land the Lab](https://landthelab.com/companies/netflix)**.
+44 engineering interview questions candidates report from Netflix, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Netflix on Land the Lab](https://landthelab.com/companies/netflix)**.
 
 ## The loop
 
@@ -30,7 +30,7 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Key-value cache with per-entry TTL](https://landthelab.com/questions/key-value-cache-with-per-entry-ttl) | Coding | High | Oct 2026 |
+| [Key-value cache with per-entry TTL](https://landthelab.com/questions/key-value-cache-with-per-entry-ttl) | Coding | High | Nov 2026 |
 | [Transformer and attention fundamentals](https://landthelab.com/questions/transformer-and-attention-fundamentals) | AI/ML design | Low | Sep 2026 |
 | [Review a feature pipeline pull request, then serve features by freshness](https://landthelab.com/questions/review-a-feature-pipeline-pull-request-then-serve-features-by-freshness) | AI/ML design | Single report | Sep 2026 |
 | [Rotating title picker for a home-page billboard](https://landthelab.com/questions/rotating-title-picker-for-a-home-page-billboard) | Coding | Medium | Sep 2026 |
@@ -52,7 +52,7 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Weighted cache that evicts the heaviest entries](https://landthelab.com/questions/weighted-cache-that-evicts-the-heaviest-entries) | Coding | High | Sep 2026 |
+| [Weighted cache that evicts the heaviest entries](https://landthelab.com/questions/weighted-cache-that-evicts-the-heaviest-entries) | Coding | High | Nov 2026 |
 | [Multiply two sparse matrices](https://landthelab.com/questions/multiply-two-sparse-matrices) | Coding | Single report | Sep 2026 |
 | [Print each tree node's level and whether it is balanced](https://landthelab.com/questions/print-each-tree-node-s-level-and-whether-it-is-balanced) | Coding | Medium | Aug 2026 |
 | [Group dependent tasks into parallel levels](https://landthelab.com/questions/group-dependent-tasks-into-parallel-levels) | Coding | High | Jun 2026 |
@@ -65,9 +65,9 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design an ad frequency capping service](https://landthelab.com/questions/design-an-ad-frequency-capping-service) | System design | High | Nov 2026 |
 | [ML fundamentals deep dive for ML roles](https://landthelab.com/questions/ml-fundamentals-deep-dive-for-ml-roles) | AI/ML design | Low | Oct 2026 |
 | [Design a GPU scheduling platform](https://landthelab.com/questions/design-a-gpu-scheduling-platform) | System design | Low | Sep 2026 |
-| [Design an ad frequency capping service](https://landthelab.com/questions/design-an-ad-frequency-capping-service) | System design | High | Aug 2026 |
 | [Model the data for an ad campaign management system](https://landthelab.com/questions/model-the-data-for-an-ad-campaign-management-system) | System design | High | Aug 2026 |
 | [Design an ad pacing system](https://landthelab.com/questions/design-an-ad-pacing-system) | System design | Single report | Apr 2026 |
 | [Design an ML platform portal](https://landthelab.com/questions/design-an-ml-platform-portal) | AI/ML design | Single report | Feb 2026 |
@@ -78,6 +78,7 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Cross-team dependencies and conflicts over scope](https://landthelab.com/questions/cross-team-dependencies-and-conflicts-over-scope) | Behavioral | Single report | Nov 2026 |
 | [Behavioral round on company values](https://landthelab.com/questions/behavioral-round-on-company-values) | Behavioral | High | Sep 2026 |
 
 ### Unconfirmed
@@ -95,4 +96,4 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

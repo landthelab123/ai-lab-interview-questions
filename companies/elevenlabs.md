@@ -1,6 +1,6 @@
 # ElevenLabs interview questions and loop (2026)
 
-9 engineering interview questions candidates report from ElevenLabs, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[ElevenLabs on Land the Lab](https://landthelab.com/companies/elevenlabs)**.
+8 engineering interview questions candidates report from ElevenLabs, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[ElevenLabs on Land the Lab](https://landthelab.com/companies/elevenlabs)**.
 
 ## The loop
 
@@ -40,8 +40,7 @@ What each round grades, its AI policy and how to prep: [ElevenLabs interview pro
 |---|---|---|---|
 | [Design a real-time AI voice agent](https://landthelab.com/questions/design-a-real-time-ai-voice-agent) | System design | Single report | Nov 2026 |
 | [Design an online store with an AI shopping agent](https://landthelab.com/questions/design-an-online-store-with-an-ai-shopping-agent) | System design | Single report | Aug 2026 |
-| [Design a collaborative review tool for AI-dubbed video](https://landthelab.com/questions/design-a-collaborative-review-tool-for-ai-dubbed-video) | System design | Single report | Dec 2025 |
 
 ---
 
-Updated 2026-11-30 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
