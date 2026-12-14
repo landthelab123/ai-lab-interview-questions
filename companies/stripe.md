@@ -31,6 +31,7 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Fill a BIN range with card brand intervals](https://landthelab.com/questions/fill-a-bin-range-with-card-brand-intervals) | Coding | Low | Nov 2026 |
 | [Route requests to the nearest healthy data center](https://landthelab.com/questions/route-requests-to-the-nearest-healthy-data-center) | Coding | High | Nov 2026 |
 | [Payment partner routing: round-robin, bank availability, percentage splits](https://landthelab.com/questions/payment-partner-routing-round-robin-bank-availability-percentage-splits) | Coding | Single report | Nov 2026 |
 | [Subscription billing with proration and tiered usage](https://landthelab.com/questions/subscription-billing-with-proration-and-tiered-usage) | Coding | High | Oct 2026 |
@@ -75,7 +76,6 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 | [Shipping cost with tiered pricing](https://landthelab.com/questions/shipping-cost-with-tiered-pricing) | Coding | Low | Jan 2026 |
 | [Validate fixed-field records from a message file](https://landthelab.com/questions/validate-fixed-field-records-from-a-message-file) | Coding | Single report | Jan 2026 |
 | [Resolve user roles across an account hierarchy](https://landthelab.com/questions/resolve-user-roles-across-an-account-hierarchy) | Coding | Single report | Jan 2026 |
-| [Account scheduler with locking and LRU selection](https://landthelab.com/questions/account-scheduler-with-locking-and-lru-selection) | Coding | Single report | Dec 2025 |
 
 ### Linux
 
@@ -104,9 +104,9 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a feature flag service](https://landthelab.com/questions/design-a-feature-flag-service) | System design | Low | Nov 2026 |
 | [Design promotion codes for a checkout page](https://landthelab.com/questions/design-promotion-codes-for-a-checkout-page) | System design | Single report | Nov 2026 |
 | [Design a payments ledger](https://landthelab.com/questions/design-a-payments-ledger) | System design | Medium | Nov 2026 |
-| [Design a feature flag service](https://landthelab.com/questions/design-a-feature-flag-service) | System design | Low | Oct 2026 |
 | [Design a metrics monitoring system](https://landthelab.com/questions/design-a-metrics-monitoring-system) | System design | Low | Oct 2026 |
 | [Design a superhero dispatch system](https://landthelab.com/questions/design-a-superhero-dispatch-system) | System design | Low | May 2026 |
 | [Design a payment fraud detection system](https://landthelab.com/questions/design-a-payment-fraud-detection-system) | AI/ML design | Single report | May 2026 |
@@ -141,4 +141,4 @@ What each round grades, its AI policy and how to prep: [Stripe interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

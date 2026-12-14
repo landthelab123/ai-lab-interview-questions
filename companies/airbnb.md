@@ -1,6 +1,6 @@
 # Airbnb interview questions and loop (2026)
 
-68 engineering interview questions candidates report from Airbnb, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
+69 engineering interview questions candidates report from Airbnb, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
 
 ## The loop
 
@@ -27,13 +27,13 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Shift grants with promotions that start next entry](https://landthelab.com/questions/shift-grants-with-promotions-that-start-next-entry) | Coding | Low | Dec 2026 |
+| [Bank ledger with activity ranking, accepted transfers and merges](https://landthelab.com/questions/bank-ledger-with-activity-ranking-accepted-transfers-and-merges) | Coding | Single report | Nov 2026 |
 | [Banking system with scheduled payments, account merges and balance history](https://landthelab.com/questions/banking-system-with-scheduled-payments-account-merges-and-balance-history) | Coding | Single report | Nov 2026 |
 | [Banking system with transfers, cashback and account merges](https://landthelab.com/questions/banking-system-with-transfers-cashback-and-account-merges) | Coding | Medium | Nov 2026 |
-| [Bank ledger with activity ranking, accepted transfers and merges](https://landthelab.com/questions/bank-ledger-with-activity-ranking-accepted-transfers-and-merges) | Coding | Single report | Nov 2026 |
 | [In-memory database in levels: scans, TTL, backup and restore](https://landthelab.com/questions/in-memory-database-in-levels-scans-ttl-backup-and-restore) | Coding | Single report | Oct 2026 |
 | [Task manager with user quotas and expiring assignments](https://landthelab.com/questions/task-manager-with-user-quotas-and-expiring-assignments) | Coding | Low | Sep 2026 |
 | [Cloud storage with user quotas and backups](https://landthelab.com/questions/cloud-storage-with-user-quotas-and-backups) | Coding | Medium | Sep 2026 |
-| [Shift grants with promotions that start next entry](https://landthelab.com/questions/shift-grants-with-promotions-that-start-next-entry) | Coding | Low | Aug 2026 |
 | [Recipe manager with ingredient search](https://landthelab.com/questions/recipe-manager-with-ingredient-search) | Coding | Single report | Jul 2026 |
 
 ### Technical phone screen
@@ -64,6 +64,7 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Every cheapest way to order from a combo menu](https://landthelab.com/questions/every-cheapest-way-to-order-from-a-combo-menu) | Coding | Low | Nov 2026 |
 | [Highlight categorized phrases in a review](https://landthelab.com/questions/highlight-categorized-phrases-in-a-review) | Coding | Medium | Sep 2026 |
 | [Find super hosts from listing and review rules](https://landthelab.com/questions/find-super-hosts-from-listing-and-review-rules) | Coding | Single report | Sep 2026 |
 | [Median house price in each city](https://landthelab.com/questions/median-house-price-in-each-city) | Coding | Single report | Sep 2026 |
@@ -74,7 +75,6 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 | [Fill an order from the oldest inventory batches first](https://landthelab.com/questions/fill-an-order-from-the-oldest-inventory-batches-first) | Coding | Single report | Aug 2026 |
 | [Fill a layover with the fewest bookings](https://landthelab.com/questions/fill-a-layover-with-the-fewest-bookings) | Coding | Low | Jun 2026 |
 | [Group booking across properties in one neighborhood](https://landthelab.com/questions/group-booking-across-properties-in-one-neighborhood) | Coding | Single report | May 2026 |
-| [Every cheapest way to order from a combo menu](https://landthelab.com/questions/every-cheapest-way-to-order-from-a-combo-menu) | Coding | Low | May 2026 |
 | [Deduplicate account sign-ups by email and phone](https://landthelab.com/questions/deduplicate-account-sign-ups-by-email-and-phone) | Coding | Low | Apr 2026 |
 | [Refund allocation across prioritized payment methods](https://landthelab.com/questions/refund-allocation-across-prioritized-payment-methods) | Coding | Low | Apr 2026 |
 | [Count ways to write N as a sum of consecutive positive integers](https://landthelab.com/questions/count-ways-to-write-n-as-a-sum-of-consecutive-positive-integers) | Coding | Single report | Apr 2026 |
@@ -90,7 +90,8 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Design a personalized search ranking system](https://landthelab.com/questions/design-a-personalized-search-ranking-system) | AI/ML design | Single report | Sep 2026 |
+| [Design a lifetime value model for home-rental listings](https://landthelab.com/questions/design-a-lifetime-value-model-for-home-rental-listings) | AI/ML design | Single report | Nov 2026 |
+| [Design a personalized search ranking system](https://landthelab.com/questions/design-a-personalized-search-ranking-system) | AI/ML design | Single report | Nov 2026 |
 | [Model cumulative booking metrics and first and last booking times](https://landthelab.com/questions/model-cumulative-booking-metrics-and-first-and-last-booking-times) | System design | Single report | Sep 2026 |
 | [Turn company policies into step-by-step support instructions](https://landthelab.com/questions/turn-company-policies-into-step-by-step-support-instructions) | System design | Single report | Sep 2026 |
 | [Design a reliable job scheduler](https://landthelab.com/questions/design-a-reliable-job-scheduler) | System design | Low | Aug 2026 |
@@ -133,4 +134,4 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

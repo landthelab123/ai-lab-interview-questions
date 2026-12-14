@@ -1,6 +1,6 @@
 # OpenAI interview questions and loop (2026)
 
-129 engineering interview questions candidates report from OpenAI, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
+132 engineering interview questions candidates report from OpenAI, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
 
 ## The loop
 
@@ -34,15 +34,18 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Entropy from logits, stable and then streaming](https://landthelab.com/questions/entropy-from-logits-stable-and-then-streaming) | Coding | Medium | Nov 2026 |
+| [Design cloud editor VMs that resume a 120 GB workspace in 5 seconds](https://landthelab.com/questions/design-cloud-editor-vms-that-resume-a-120-gb-workspace-in-5-seconds) | System design | Single report | Dec 2026 |
+| [Send notifications under daily per-user and per-promotion caps](https://landthelab.com/questions/send-notifications-under-daily-per-user-and-per-promotion-caps) | Coding | Single report | Dec 2026 |
+| [Graph store: typed edges with properties, then auto reverse edges](https://landthelab.com/questions/graph-store-typed-edges-with-properties-then-auto-reverse-edges) | Coding | Single report | Nov 2026 |
+| [Threshold infection spread on a grid](https://landthelab.com/questions/threshold-infection-spread-on-a-grid) | Coding | Very high | Nov 2026 |
 | [Design a real-time multiplayer typing race](https://landthelab.com/questions/design-a-real-time-multiplayer-typing-race) | System design | Single report | Nov 2026 |
+| [Rectangle board with remove-at-cell, batch remove and undo](https://landthelab.com/questions/rectangle-board-with-remove-at-cell-batch-remove-and-undo) | Coding | Single report | Nov 2026 |
+| [Entropy from logits, stable and then streaming](https://landthelab.com/questions/entropy-from-logits-stable-and-then-streaming) | Coding | Medium | Nov 2026 |
 | [MNIST classifier: per-example loss bounds and adaptive calibration error](https://landthelab.com/questions/mnist-classifier-per-example-loss-bounds-and-adaptive-calibration-error) | AI/ML design | Single report | Nov 2026 |
 | [Locate a point light source from photon hits on a line by MLE](https://landthelab.com/questions/locate-a-point-light-source-from-photon-hits-on-a-line-by-mle) | AI/ML design | Single report | Oct 2026 |
-| [Rectangle board with remove-at-cell, batch remove and undo](https://landthelab.com/questions/rectangle-board-with-remove-at-cell-batch-remove-and-undo) | Coding | Single report | Oct 2026 |
 | [Find noisy annotators and retrain a classifier without them](https://landthelab.com/questions/find-noisy-annotators-and-retrain-a-classifier-without-them) | Coding | High | Oct 2026 |
 | [Three-card poker: classify hands and pick the winner](https://landthelab.com/questions/three-card-poker-classify-hands-and-pick-the-winner) | Coding | Low | Oct 2026 |
 | [Deal five-card poker hands and pick the winners](https://landthelab.com/questions/deal-five-card-poker-hands-and-pick-the-winners) | Coding | Low | Oct 2026 |
-| [Threshold infection spread on a grid](https://landthelab.com/questions/threshold-infection-spread-on-a-grid) | Coding | Very high | Oct 2026 |
 | [Follow one-way links to the endpoint or the last node before a loop](https://landthelab.com/questions/follow-one-way-links-to-the-endpoint-or-the-last-node-before-a-loop) | Coding | Single report | Oct 2026 |
 | [Memory allocator with malloc, free and coalescing](https://landthelab.com/questions/memory-allocator-with-malloc-free-and-coalescing) | Coding | High | Oct 2026 |
 | [Validate chess moves from the starting position](https://landthelab.com/questions/validate-chess-moves-from-the-starting-position) | Coding | Low | Oct 2026 |
@@ -82,9 +85,9 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a digital game store like Steam](https://landthelab.com/questions/design-a-digital-game-store-like-steam) | System design | Low | Nov 2026 |
 | [Design the backend for a meeting bot](https://landthelab.com/questions/design-the-backend-for-a-meeting-bot) | System design | Single report | Nov 2026 |
 | [Design a distributed power grid control system](https://landthelab.com/questions/design-a-distributed-power-grid-control-system) | System design | High | Nov 2026 |
-| [Design a digital game store like Steam](https://landthelab.com/questions/design-a-digital-game-store-like-steam) | System design | Low | Oct 2026 |
 | [Design a system to cut power use across smart devices with live usage](https://landthelab.com/questions/design-a-system-to-cut-power-use-across-smart-devices-with-live-usage) | System design | Single report | Oct 2026 |
 | [Design an image sharing service that stores each file once](https://landthelab.com/questions/design-an-image-sharing-service-that-stores-each-file-once) | System design | Low | Oct 2026 |
 | [Design an AI chatbot app with streaming replies and saved chats](https://landthelab.com/questions/design-an-ai-chatbot-app-with-streaming-replies-and-saved-chats) | System design | Low | Oct 2026 |
@@ -187,4 +190,4 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

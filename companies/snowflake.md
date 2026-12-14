@@ -1,6 +1,6 @@
 # Snowflake interview questions and loop (2026)
 
-80 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
+90 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
 
 ## The loop
 
@@ -29,11 +29,13 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Minimum distance between two nodes in an N-ary tree](https://landthelab.com/questions/minimum-distance-between-two-nodes-in-an-n-ary-tree) | Coding | Low | Nov 2026 |
+| [Fewest node additions and removals to make a binary tree perfect](https://landthelab.com/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect) | Coding | Single report | Nov 2026 |
+| [Nearest person-to-cake distance and greedy closest-pair matching](https://landthelab.com/questions/nearest-person-to-cake-distance-and-greedy-closest-pair-matching) | Coding | Single report | Nov 2026 |
+| [Pick the most profitable repeated query](https://landthelab.com/questions/pick-the-most-profitable-repeated-query) | Coding | Single report | Nov 2026 |
 | [Stack with constant-time minimum](https://landthelab.com/questions/stack-with-constant-time-minimum) | Coding | Single report | Nov 2026 |
 | [Design a logging library with pluggable sinks: event table, cloud storage, stdout](https://landthelab.com/questions/design-a-logging-library-with-pluggable-sinks-event-table-cloud-storage-stdout) | OO design | Single report | Nov 2026 |
 | [Design TinyURL: a URL shortener with fast redirects](https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects) | System design | Single report | Oct 2026 |
-| [Nearest person-to-cake distance and greedy closest-pair matching](https://landthelab.com/questions/nearest-person-to-cake-distance-and-greedy-closest-pair-matching) | Coding | Single report | Oct 2026 |
-| [Fewest node additions and removals to make a binary tree perfect](https://landthelab.com/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect) | Coding | Single report | Oct 2026 |
 | [Reverse a string in place](https://landthelab.com/questions/reverse-a-string-in-place) | Coding | Single report | Oct 2026 |
 | [Encode and decode strings with length prefixes and count codes](https://landthelab.com/questions/encode-and-decode-strings-with-length-prefixes-and-count-codes) | Coding | Low | Sep 2026 |
 | [Effective privileges in a role hierarchy with allow and disallow lists](https://landthelab.com/questions/effective-privileges-in-a-role-hierarchy-with-allow-and-disallow-lists) | Coding | Medium | Sep 2026 |
@@ -59,9 +61,7 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 | [Three-color map coloring of bordering locations](https://landthelab.com/questions/three-color-map-coloring-of-bordering-locations) | Coding | Single report | Jun 2026 |
 | [Insert documents and check them against boolean predicates](https://landthelab.com/questions/insert-documents-and-check-them-against-boolean-predicates) | Coding | Single report | Apr 2026 |
 | [Fewest coins when change can be given back](https://landthelab.com/questions/fewest-coins-when-change-can-be-given-back) | Coding | Single report | Mar 2026 |
-| [Minimum distance between two nodes in an N-ary tree](https://landthelab.com/questions/minimum-distance-between-two-nodes-in-an-n-ary-tree) | Coding | Low | Feb 2026 |
 | [Shortest path between two cells in a grid](https://landthelab.com/questions/shortest-path-between-two-cells-in-a-grid) | Coding | Single report | Feb 2026 |
-| [Pick the most profitable repeated query](https://landthelab.com/questions/pick-the-most-profitable-repeated-query) | Coding | Single report | Jan 2026 |
 | [Implement an event emitter](https://landthelab.com/questions/implement-an-event-emitter) | Coding | Single report | Jan 2026 |
 | [React class components, lifecycle methods and hooks](https://landthelab.com/questions/react-class-components-lifecycle-methods-and-hooks) | Coding | Single report | Jan 2026 |
 | [Validate a tic-tac-toe board state](https://landthelab.com/questions/validate-a-tic-tac-toe-board-state) | Coding | Single report | Dec 2025 |
@@ -70,13 +70,21 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [In-memory file system with files and folders](https://landthelab.com/questions/in-memory-file-system-with-files-and-folders) | Coding | Low | Nov 2026 |
+| [Count the water cells of lakes fully enclosed by land](https://landthelab.com/questions/count-the-water-cells-of-lakes-fully-enclosed-by-land) | Coding | Single report | Nov 2026 |
+| [Fewest machines for overlapping queries that each need several](https://landthelab.com/questions/fewest-machines-for-overlapping-queries-that-each-need-several) | Coding | Single report | Nov 2026 |
+| [ID allocator with get and release: free list, bitset, bit tree](https://landthelab.com/questions/id-allocator-with-get-and-release-free-list-bitset-bit-tree) | Coding | Single report | Nov 2026 |
+| [Most stones removed with same row or column](https://landthelab.com/questions/most-stones-removed-with-same-row-or-column) | Coding | Single report | Nov 2026 |
+| [Schedule CI builds and test suites on W workers to finish sooner](https://landthelab.com/questions/schedule-ci-builds-and-test-suites-on-w-workers-to-finish-sooner) | Coding | Single report | Nov 2026 |
+| [Timestamped record store on a hand-written binary search tree](https://landthelab.com/questions/timestamped-record-store-on-a-hand-written-binary-search-tree) | Coding | Single report | Nov 2026 |
+| [TTL key-value store that lists every entry live at a timestamp](https://landthelab.com/questions/ttl-key-value-store-that-lists-every-entry-live-at-a-timestamp) | Coding | Single report | Nov 2026 |
+| [Word dictionary with ? wildcards on a trie, duplicates and delete](https://landthelab.com/questions/word-dictionary-with-wildcards-on-a-trie-duplicates-and-delete) | Coding | Single report | Nov 2026 |
 | [Four in a row: check a winning move](https://landthelab.com/questions/four-in-a-row-check-a-winning-move) | Coding | Low | Nov 2026 |
 | [Limit tree height by deleting nodes](https://landthelab.com/questions/limit-tree-height-by-deleting-nodes) | Coding | Medium | Oct 2026 |
 | [Build reporting trees from employee-manager pairs](https://landthelab.com/questions/build-reporting-trees-from-employee-manager-pairs) | Coding | Single report | Sep 2026 |
 | [Insert, delete and get random in O(1) with duplicates](https://landthelab.com/questions/insert-delete-and-get-random-in-o-1-with-duplicates) | Coding | Single report | Sep 2026 |
 | [Maximum overlap of closed intervals](https://landthelab.com/questions/maximum-overlap-of-closed-intervals) | Coding | Single report | Sep 2026 |
 | [Build and test a rate limiter with an AI assistant](https://landthelab.com/questions/build-and-test-a-rate-limiter-with-an-ai-assistant) | Coding | Single report | Sep 2026 |
-| [In-memory file system with files and folders](https://landthelab.com/questions/in-memory-file-system-with-files-and-folders) | Coding | Low | Aug 2026 |
 | [Group dependent tasks into parallel levels](https://landthelab.com/questions/group-dependent-tasks-into-parallel-levels) | Coding | High | Aug 2026 |
 | [Rate limiter with multiple sliding-window rules](https://landthelab.com/questions/rate-limiter-with-multiple-sliding-window-rules) | Coding | Low | Aug 2026 |
 | [Distance from every desk to its nearest bathroom](https://landthelab.com/questions/distance-from-every-desk-to-its-nearest-bathroom) | Coding | High | Jul 2026 |
@@ -92,6 +100,8 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a sorted key-value store with range scans and time travel](https://landthelab.com/questions/design-a-sorted-key-value-store-with-range-scans-and-time-travel) | System design | Single report | Nov 2026 |
+| [Design an in-memory message queue, then a multi-tenant cloud one](https://landthelab.com/questions/design-an-in-memory-message-queue-then-a-multi-tenant-cloud-one) | System design | Single report | Nov 2026 |
 | [Design a distributed web crawler](https://landthelab.com/questions/design-a-distributed-web-crawler) | System design | Single report | Oct 2026 |
 | [Components of an LLM agent's memory](https://landthelab.com/questions/components-of-an-llm-agent-s-memory) | AI/ML design | Single report | Sep 2026 |
 | [Design a pipeline that distills reusable agent skills](https://landthelab.com/questions/design-a-pipeline-that-distills-reusable-agent-skills) | System design | Single report | Sep 2026 |
@@ -131,4 +141,4 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

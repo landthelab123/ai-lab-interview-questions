@@ -4,7 +4,7 @@
 
 ## The loop
 
-A recruiter or hiring manager call, a coding assessment or live coding screen, then an onsite. The CEO has said engineering candidates build their own end-to-end coding agent in six to eight hours. Most dated reports come from Windsurf (Codeium) pipelines before the 2025 acquisition.
+A recruiter or hiring manager call, a coding assessment or live coding screen, then an onsite. The CEO has said engineering candidates build their own end-to-end coding agent in six to eight hours. Most dated reports come from Windsurf (Codeium) pipelines before the 2025 acquisition. Prep guides put two to six weeks from application to an offer; Cognition publishes no timeline.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -36,4 +36,4 @@ What each round grades, its AI policy and how to prep: [Cognition interview proc
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

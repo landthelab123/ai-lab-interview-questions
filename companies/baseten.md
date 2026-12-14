@@ -1,6 +1,6 @@
 # Baseten interview questions and loop (2026)
 
-12 engineering interview questions candidates report from Baseten, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Baseten on Land the Lab](https://landthelab.com/companies/baseten)**.
+13 engineering interview questions candidates report from Baseten, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Baseten on Land the Lab](https://landthelab.com/companies/baseten)**.
 
 ## The loop
 
@@ -22,6 +22,7 @@ What each round grades, its AI policy and how to prep: [Baseten interview proces
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Route queries between a small and a large LLM to hit 90% accuracy](https://landthelab.com/questions/route-queries-between-a-small-and-a-large-llm-to-hit-90-accuracy) | System design | Single report | Nov 2026 |
 | [Build a crash-safe key-value store that keeps every acknowledged write](https://landthelab.com/questions/build-a-crash-safe-key-value-store-that-keeps-every-acknowledged-write) | Coding | Single report | Aug 2026 |
 | [Run blocking API calls in parallel with a thread pool](https://landthelab.com/questions/run-blocking-api-calls-in-parallel-with-a-thread-pool) | Coding | Single report | Aug 2026 |
 | [Design an LLM inference API that batches requests on GPUs](https://landthelab.com/questions/design-an-llm-inference-api-that-batches-requests-on-gpus) | System design | Single report | Jul 2026 |
@@ -47,4 +48,4 @@ What each round grades, its AI policy and how to prep: [Baseten interview proces
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

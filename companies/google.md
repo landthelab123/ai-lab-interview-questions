@@ -1,6 +1,6 @@
 # Google interview questions and loop (2026)
 
-316 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
+309 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
 
 ## The loop
 
@@ -43,20 +43,20 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Largest subset of two-digit numbers sharing a digit](https://landthelab.com/questions/largest-subset-of-two-digit-numbers-sharing-a-digit) | Coding | Single report | Feb 2026 |
 | [Most coins collected by tokens that jump three cells](https://landthelab.com/questions/most-coins-collected-by-tokens-that-jump-three-cells) | Coding | Single report | Feb 2026 |
 | [Order feature activations by their dependencies](https://landthelab.com/questions/order-feature-activations-by-their-dependencies) | Coding | Single report | Jan 2026 |
-| [Largest group of two-digit numbers that share digits](https://landthelab.com/questions/largest-group-of-two-digit-numbers-that-share-digits) | Coding | Low | Dec 2025 |
 
 ### Technical phone screen
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Group piano notes into hand positions and assign fingers](https://landthelab.com/questions/group-piano-notes-into-hand-positions-and-assign-fingers) | Coding | Single report | Nov 2026 |
 | [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Medium | Nov 2026 |
 | [Mean IoU of matched bounding boxes with unordered corners](https://landthelab.com/questions/mean-iou-of-matched-bounding-boxes-with-unordered-corners) | Coding | Single report | Nov 2026 |
 | [Range sum query 2D (immutable)](https://landthelab.com/questions/range-sum-query-2d-immutable) | Coding | Single report | Nov 2026 |
+| [Right-truncatable primes: test one number, list all up to a limit](https://landthelab.com/questions/right-truncatable-primes-test-one-number-list-all-up-to-a-limit) | Coding | Single report | Nov 2026 |
 | [Merge sequences into one duplicate-free order, lexicographically smallest](https://landthelab.com/questions/merge-sequences-into-one-duplicate-free-order-lexicographically-smallest) | Coding | Single report | Nov 2026 |
 | [Design a read-only lookup service for a billion identifiers](https://landthelab.com/questions/design-a-read-only-lookup-service-for-a-billion-identifiers) | System design | Single report | Nov 2026 |
 | [Leadership scenarios: an entrenched approach, weak support follow-through, a two-week demo](https://landthelab.com/questions/leadership-scenarios-an-entrenched-approach-weak-support-follow-through-a-two-we) | Behavioral | Single report | Nov 2026 |
 | [Expand placeholders from a variable store](https://landthelab.com/questions/expand-placeholders-from-a-variable-store) | Coding | Low | Nov 2026 |
-| [Group piano notes into hand positions and assign fingers](https://landthelab.com/questions/group-piano-notes-into-hand-positions-and-assign-fingers) | Coding | Single report | Nov 2026 |
 | [Count tree nodes larger than every cross-subtree pair sum and product](https://landthelab.com/questions/count-tree-nodes-larger-than-every-cross-subtree-pair-sum-and-product) | Coding | Single report | Nov 2026 |
 | [Data engineering hiring manager round: systems, scale, stakeholders, messy data](https://landthelab.com/questions/data-engineering-hiring-manager-round-systems-scale-stakeholders-messy-data) | Behavioral | Single report | Nov 2026 |
 | [Explore and clean undocumented 2D image arrays in NumPy](https://landthelab.com/questions/explore-and-clean-undocumented-2d-image-arrays-in-numpy) | Coding | Single report | Nov 2026 |
@@ -163,11 +163,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Design a feed recommendation system](https://landthelab.com/questions/design-a-feed-recommendation-system) | AI/ML design | Low | Dec 2025 |
 | [Concurrent same-host web crawler](https://landthelab.com/questions/concurrent-same-host-web-crawler) | Coding | Single report | Dec 2025 |
 | [Implement a transformer block with SwiGLU](https://landthelab.com/questions/implement-a-transformer-block-with-swiglu) | Coding | Single report | Dec 2025 |
-| [Design the ML system for self-driving perception](https://landthelab.com/questions/design-the-ml-system-for-self-driving-perception) | AI/ML design | Single report | Dec 2025 |
-| [GRPO-style reinforcement learning for diffusion models](https://landthelab.com/questions/grpo-style-reinforcement-learning-for-diffusion-models) | AI/ML design | Single report | Dec 2025 |
-| [Maximum value in a file too big for memory](https://landthelab.com/questions/maximum-value-in-a-file-too-big-for-memory) | Coding | Single report | Dec 2025 |
-| [Shuffle an array with a random-integer function](https://landthelab.com/questions/shuffle-an-array-with-a-random-integer-function) | Coding | Single report | Dec 2025 |
-| [The skyline problem: outline of overlapping buildings](https://landthelab.com/questions/the-skyline-problem-outline-of-overlapping-buildings) | Coding | Single report | Dec 2025 |
 
 ### Behavioral and leadership
 
@@ -193,6 +188,7 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Largest files and largest top-level folders under a directory](https://landthelab.com/questions/largest-files-and-largest-top-level-folders-under-a-directory) | Coding | Single report | Nov 2026 |
 | [Fewest road reversals in a directed network](https://landthelab.com/questions/fewest-road-reversals-in-a-directed-network) | Coding | Single report | Nov 2026 |
 | [Evaluate nested add and sub expressions](https://landthelab.com/questions/evaluate-nested-add-and-sub-expressions) | Coding | Low | Nov 2026 |
 | [Restaurant waitlist that seats the best-fitting party](https://landthelab.com/questions/restaurant-waitlist-that-seats-the-best-fitting-party) | Coding | Low | Nov 2026 |
@@ -285,9 +281,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [All subsets of a list with duplicates](https://landthelab.com/questions/all-subsets-of-a-list-with-duplicates) | Coding | Single report | Jan 2026 |
 | [Shortest delivery route that avoids dangerous stops](https://landthelab.com/questions/shortest-delivery-route-that-avoids-dangerous-stops) | Coding | Single report | Dec 2025 |
 | [Top K similar movies from a similarity graph](https://landthelab.com/questions/top-k-similar-movies-from-a-similarity-graph) | Coding | Single report | Dec 2025 |
-| [Running median of a stream](https://landthelab.com/questions/running-median-of-a-stream) | Coding | Low | Dec 2025 |
-| [Three sum: unique value triples](https://landthelab.com/questions/three-sum-unique-value-triples) | Coding | Single report | Dec 2025 |
-| [Two sum with the lexicographically smallest index pair](https://landthelab.com/questions/two-sum-with-the-lexicographically-smallest-index-pair) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -380,4 +373,4 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

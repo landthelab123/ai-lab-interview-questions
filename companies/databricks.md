@@ -1,6 +1,6 @@
 # Databricks interview questions and loop (2026)
 
-57 engineering interview questions candidates report from Databricks, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
+57 engineering interview questions candidates report from Databricks, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Databricks on Land the Lab](https://landthelab.com/companies/databricks)**.
 
 ## The loop
 
@@ -43,14 +43,16 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Fastest single-mode commute on a city grid](https://landthelab.com/questions/fastest-single-mode-commute-on-a-city-grid) | Coding | High | Dec 2026 |
+| [Durable event log writer shared by thousands of threads](https://landthelab.com/questions/durable-event-log-writer-shared-by-thousands-of-threads) | Coding | High | Nov 2026 |
+| [Ordered IP firewall with CIDR rules](https://landthelab.com/questions/ordered-ip-firewall-with-cidr-rules) | Coding | High | Nov 2026 |
+| [Lazy array with deferred map and indexOf](https://landthelab.com/questions/lazy-array-with-deferred-map-and-indexof) | Coding | Medium | Nov 2026 |
+| [Minimum knight moves on an infinite chessboard](https://landthelab.com/questions/minimum-knight-moves-on-an-infinite-chessboard) | Coding | Single report | Nov 2026 |
 | [Verify an AI-written feature in a large unfamiliar repository](https://landthelab.com/questions/verify-an-ai-written-feature-in-a-large-unfamiliar-repository) | Coding | Single report | Nov 2026 |
-| [Durable event log writer shared by thousands of threads](https://landthelab.com/questions/durable-event-log-writer-shared-by-thousands-of-threads) | Coding | High | Oct 2026 |
-| [Fastest single-mode commute on a city grid](https://landthelab.com/questions/fastest-single-mode-commute-on-a-city-grid) | Coding | High | Oct 2026 |
 | [Path between two nodes of an implicit Fibonacci tree](https://landthelab.com/questions/path-between-two-nodes-of-an-implicit-fibonacci-tree) | Coding | Medium | Oct 2026 |
 | [Generalized tic-tac-toe with k in a row](https://landthelab.com/questions/generalized-tic-tac-toe-with-k-in-a-row) | Coding | High | Oct 2026 |
 | [Customer revenue with referral credit and bottom-k query](https://landthelab.com/questions/customer-revenue-with-referral-credit-and-bottom-k-query) | Coding | Medium | Sep 2026 |
 | [Key-value store that reports its recent request rate](https://landthelab.com/questions/key-value-store-that-reports-its-recent-request-rate) | Coding | High | Sep 2026 |
-| [Ordered IP firewall with CIDR rules](https://landthelab.com/questions/ordered-ip-firewall-with-cidr-rules) | Coding | High | Sep 2026 |
 | [Minimum-cost encryption of a directory tree](https://landthelab.com/questions/minimum-cost-encryption-of-a-directory-tree) | Coding | Medium | Sep 2026 |
 | [First position of any anagram of a pattern in a string](https://landthelab.com/questions/first-position-of-any-anagram-of-a-pattern-in-a-string) | Coding | Low | Sep 2026 |
 | [Linear regression with hand-written gradient descent](https://landthelab.com/questions/linear-regression-with-hand-written-gradient-descent) | Coding | Low | Sep 2026 |
@@ -61,7 +63,6 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 | [Thread-safe key-value store with atomic batch writes](https://landthelab.com/questions/thread-safe-key-value-store-with-atomic-batch-writes) | OO design | Low | Jul 2026 |
 | [Blocking cache where reads wait for a missing key](https://landthelab.com/questions/blocking-cache-where-reads-wait-for-a-missing-key) | Coding | Single report | Jul 2026 |
 | [Build a target string from the fewest substrings of a source](https://landthelab.com/questions/build-a-target-string-from-the-fewest-substrings-of-a-source) | Coding | Single report | May 2026 |
-| [Lazy array with deferred map and indexOf](https://landthelab.com/questions/lazy-array-with-deferred-map-and-indexof) | Coding | Medium | Apr 2026 |
 | [Autocomplete data fetching with debounce, retry and caching](https://landthelab.com/questions/autocomplete-data-fetching-with-debounce-retry-and-caching) | Coding | Single report | Apr 2026 |
 | [IP range to CIDR blocks](https://landthelab.com/questions/ip-range-to-cidr-blocks) | Coding | Single report | Jan 2026 |
 
@@ -69,10 +70,10 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a book price aggregator](https://landthelab.com/questions/design-a-book-price-aggregator) | System design | High | Dec 2026 |
 | [Design an online bookstore](https://landthelab.com/questions/design-an-online-bookstore) | System design | Medium | Oct 2026 |
 | [Design a Slack-like chat system](https://landthelab.com/questions/design-a-slack-like-chat-system) | System design | Medium | Sep 2026 |
 | [Design typeahead search suggestions ranked by popularity](https://landthelab.com/questions/design-typeahead-search-suggestions-ranked-by-popularity) | System design | Single report | Sep 2026 |
-| [Design a book price aggregator](https://landthelab.com/questions/design-a-book-price-aggregator) | System design | High | Sep 2026 |
 | [Design a single-node in-memory cache with a write-ahead log](https://landthelab.com/questions/design-a-single-node-in-memory-cache-with-a-write-ahead-log) | System design | Medium | Sep 2026 |
 | [Design a harmful content detection system](https://landthelab.com/questions/design-a-harmful-content-detection-system) | AI/ML design | Low | Sep 2026 |
 | [Retrieve tables and notebooks for a data-aware coding agent](https://landthelab.com/questions/retrieve-tables-and-notebooks-for-a-data-aware-coding-agent) | System design | Low | Sep 2026 |
@@ -85,15 +86,14 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 | [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Apr 2026 |
 | [Design CRUD APIs backed by asynchronous jobs](https://landthelab.com/questions/design-crud-apis-backed-by-asynchronous-jobs) | System design | Single report | Jan 2026 |
 | [Design a dependency-aware job scheduler](https://landthelab.com/questions/design-a-dependency-aware-job-scheduler) | System design | Single report | Jan 2026 |
-| [Design a digital game store backend](https://landthelab.com/questions/design-a-digital-game-store-backend) | System design | Single report | Dec 2025 |
 
 ### Behavioral and leadership
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Single report | Nov 2026 |
 | [You join a team drowning in on-call fires: what do you do?](https://landthelab.com/questions/you-join-a-team-drowning-in-on-call-fires-what-do-you-do) | Behavioral | Single report | Oct 2026 |
 | [Build your story bank](https://landthelab.com/questions/build-your-story-bank) | Behavioral | Medium | Sep 2026 |
-| [Project deep dive: present a project you led](https://landthelab.com/questions/project-deep-dive-present-a-project-you-led) | Behavioral | Single report | May 2026 |
 
 ### Unconfirmed
 
@@ -111,4 +111,4 @@ What each round grades, its AI policy and how to prep: [Databricks interview pro
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

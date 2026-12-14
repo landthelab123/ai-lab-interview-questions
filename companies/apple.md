@@ -26,6 +26,7 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Unit converter that chains facts and rejects impossible conversions](https://landthelab.com/questions/unit-converter-that-chains-facts-and-rejects-impossible-conversions) | Coding | Single report | Dec 2026 |
 | [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Low | Nov 2026 |
 | [Count subarrays with product less than K, then equal to K, then list them](https://landthelab.com/questions/count-subarrays-with-product-less-than-k-then-equal-to-k-then-list-them) | Coding | Single report | Nov 2026 |
 | [Food rating system: top-rated dish in each cuisine](https://landthelab.com/questions/food-rating-system-top-rated-dish-in-each-cuisine) | Coding | Single report | Oct 2026 |
@@ -85,7 +86,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [Design a multimodal RAG assistant](https://landthelab.com/questions/design-a-multimodal-rag-assistant) | System design | Single report | Dec 2025 |
 | [Generator for substring pattern matches](https://landthelab.com/questions/generator-for-substring-pattern-matches) | Coding | Single report | Dec 2025 |
 | [TF-IDF scoring for documents](https://landthelab.com/questions/tf-idf-scoring-for-documents) | Coding | Single report | Dec 2025 |
-| [Clock domain crossing synchronizers and RTL lint](https://landthelab.com/questions/clock-domain-crossing-synchronizers-and-rtl-lint) | Coding | Low | Dec 2025 |
 
 ### Coding
 
@@ -158,4 +158,4 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -40,4 +40,4 @@ What each round grades, its AI policy and how to prep: [Abridge interview proces
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Nvidia interview questions and loop (2026)
 
-62 engineering interview questions candidates report from Nvidia, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
+61 engineering interview questions candidates report from Nvidia, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Nvidia on Land the Lab](https://landthelab.com/companies/nvidia)**.
 
 ## The loop
 
@@ -72,7 +72,6 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 | [Build, validate and prune a computation graph](https://landthelab.com/questions/build-validate-and-prune-a-computation-graph) | Coding | Single report | Feb 2026 |
 | [Short systems utility tasks: spikes, logs and brackets](https://landthelab.com/questions/short-systems-utility-tasks-spikes-logs-and-brackets) | Coding | Single report | Feb 2026 |
 | [Optimize a small-string class in C++](https://landthelab.com/questions/optimize-a-small-string-class-in-c) | Coding | Single report | Dec 2025 |
-| [Write a 2-D convolution, a biased attention step and a training loop](https://landthelab.com/questions/write-a-2-d-convolution-a-biased-attention-step-and-a-training-loop) | Coding | Low | Dec 2025 |
 
 ### Linux
 
@@ -120,4 +119,4 @@ What each round grades, its AI policy and how to prep: [Nvidia interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

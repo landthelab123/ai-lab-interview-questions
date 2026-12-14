@@ -1,6 +1,6 @@
 # Harvey interview questions and loop (2026)
 
-27 engineering interview questions candidates report from Harvey, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Harvey on Land the Lab](https://landthelab.com/companies/harvey)**.
+28 engineering interview questions candidates report from Harvey, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Harvey on Land the Lab](https://landthelab.com/companies/harvey)**.
 
 ## The loop
 
@@ -53,6 +53,7 @@ What each round grades, its AI policy and how to prep: [Harvey interview process
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Design Dropbox: file sync and sharing across devices](https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices) | System design | Single report | Nov 2026 |
+| [Design an LLM gateway that never throttles high-priority products](https://landthelab.com/questions/design-an-llm-gateway-that-never-throttles-high-priority-products) | System design | Single report | Nov 2026 |
 | [Document store with drive sync and org ACLs](https://landthelab.com/questions/document-store-with-drive-sync-and-org-acls) | System design | High | Nov 2026 |
 | [Design a backend that asks one LLM question of 100,000 documents](https://landthelab.com/questions/design-a-backend-that-asks-one-llm-question-of-100-000-documents) | System design | Single report | Oct 2026 |
 | [Rule-driven file review agent](https://landthelab.com/questions/rule-driven-file-review-agent) | System design | Low | Oct 2026 |
@@ -85,4 +86,4 @@ What each round grades, its AI policy and how to prep: [Harvey interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

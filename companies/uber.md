@@ -1,6 +1,6 @@
 # Uber interview questions and loop (2026)
 
-117 engineering interview questions candidates report from Uber, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
+120 engineering interview questions candidates report from Uber, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
 
 ## The loop
 
@@ -78,12 +78,14 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 | [Implement multi-head self-attention from scratch](https://landthelab.com/questions/implement-multi-head-self-attention-from-scratch) | AI/ML design | Single report | Jan 2026 |
 | [Design stock price alerts](https://landthelab.com/questions/design-stock-price-alerts) | System design | Single report | Dec 2025 |
 | [Cheapest flights within K stops](https://landthelab.com/questions/cheapest-flights-within-k-stops) | Coding | Single report | Dec 2025 |
-| [Detect a cycle in a directed graph](https://landthelab.com/questions/detect-a-cycle-in-a-directed-graph) | Coding | Low | Dec 2025 |
 
 ### Coding
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Count travelers per three-stop sequence: in memory, then at scale](https://landthelab.com/questions/count-travelers-per-three-stop-sequence-in-memory-then-at-scale) | Coding | Single report | Nov 2026 |
+| [Random 3x9 bingo card: sampler, valid layout, uniform layouts](https://landthelab.com/questions/random-3x9-bingo-card-sampler-valid-layout-uniform-layouts) | Coding | Single report | Nov 2026 |
+| [Longest subarray with absolute difference within a limit](https://landthelab.com/questions/longest-subarray-with-absolute-difference-within-a-limit) | Coding | Low | Nov 2026 |
 | [Design a parking lot](https://landthelab.com/questions/design-a-parking-lot) | OO design | Medium | Oct 2026 |
 | [Number of islands as land is added](https://landthelab.com/questions/number-of-islands-as-land-is-added) | Coding | Low | Sep 2026 |
 | [Number of islands: count connected land in a grid](https://landthelab.com/questions/number-of-islands-count-connected-land-in-a-grid) | Coding | Low | Sep 2026 |
@@ -103,7 +105,6 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 | [Implement an LRU cache](https://landthelab.com/questions/implement-an-lru-cache) | Coding | Single report | Jun 2026 |
 | [Word search in a straight line](https://landthelab.com/questions/word-search-in-a-straight-line) | Coding | Medium | May 2026 |
 | [Fix a bug in an unfamiliar repo with an AI assistant](https://landthelab.com/questions/fix-a-bug-in-an-unfamiliar-repo-with-an-ai-assistant) | Coding | Low | May 2026 |
-| [Longest subarray with absolute difference within a limit](https://landthelab.com/questions/longest-subarray-with-absolute-difference-within-a-limit) | Coding | Low | May 2026 |
 | [First unique number in a stream](https://landthelab.com/questions/first-unique-number-in-a-stream) | Coding | Single report | May 2026 |
 | [Live top-k best-selling books leaderboard](https://landthelab.com/questions/live-top-k-best-selling-books-leaderboard) | Coding | Low | May 2026 |
 | [Customer revenue with referral credit and bottom-k query](https://landthelab.com/questions/customer-revenue-with-referral-credit-and-bottom-k-query) | Coding | Single report | Apr 2026 |
@@ -126,6 +127,7 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design real-time ETA prediction](https://landthelab.com/questions/design-real-time-eta-prediction) | AI/ML design | Single report | Nov 2026 |
 | [Validate and retry schema drift in a multi-step LLM JSON pipeline](https://landthelab.com/questions/validate-and-retry-schema-drift-in-a-multi-step-llm-json-pipeline) | System design | Single report | Oct 2026 |
 | [Design the data flow behind a food delivery restaurant list](https://landthelab.com/questions/design-the-data-flow-behind-a-food-delivery-restaurant-list) | System design | Single report | Sep 2026 |
 | [Design a distributed file system for large structured datasets](https://landthelab.com/questions/design-a-distributed-file-system-for-large-structured-datasets) | System design | Single report | Sep 2026 |
@@ -151,7 +153,8 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Hiring-manager round on impact and collaboration](https://landthelab.com/questions/hiring-manager-round-on-impact-and-collaboration) | Behavioral | Very high | Sep 2026 |
+| [Hiring-manager round on impact and collaboration](https://landthelab.com/questions/hiring-manager-round-on-impact-and-collaboration) | Behavioral | Very high | Nov 2026 |
+| [Walk through a project where you improved efficiency and quality](https://landthelab.com/questions/walk-through-a-project-where-you-improved-efficiency-and-quality) | Behavioral | Single report | Nov 2026 |
 
 ### Unconfirmed
 
@@ -169,4 +172,4 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

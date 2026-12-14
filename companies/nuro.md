@@ -1,6 +1,6 @@
 # Nuro interview questions and loop (2026)
 
-27 engineering interview questions candidates report from Nuro, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Nuro on Land the Lab](https://landthelab.com/companies/nuro)**.
+29 engineering interview questions candidates report from Nuro, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Nuro on Land the Lab](https://landthelab.com/companies/nuro)**.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -18,6 +18,8 @@ What each round grades, its AI policy and how to prep: [Nuro interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Average and mode of the last N numbers in a stream](https://landthelab.com/questions/average-and-mode-of-the-last-n-numbers-in-a-stream) | Coding | Single report | Nov 2026 |
+| [Design a job scheduler](https://landthelab.com/questions/design-a-job-scheduler) | System design | Single report | Nov 2026 |
 | [Weighted random pick with add and remove](https://landthelab.com/questions/weighted-random-pick-with-add-and-remove) | Coding | Low | Oct 2026 |
 | [Assign robots to their nearest pickup items on a grid with obstacles](https://landthelab.com/questions/assign-robots-to-their-nearest-pickup-items-on-a-grid-with-obstacles) | Coding | Single report | Oct 2026 |
 | [Merge k timestamp-sorted record streams in C++ with your own tests](https://landthelab.com/questions/merge-k-timestamp-sorted-record-streams-in-c-with-your-own-tests) | Coding | Single report | Oct 2026 |
@@ -48,9 +50,9 @@ What each round grades, its AI policy and how to prep: [Nuro interview process](
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Aggregate and query vehicle telemetry](https://landthelab.com/questions/aggregate-and-query-vehicle-telemetry) | System design | Low | Nov 2026 |
 | [Schedule video processing across CPU and GPU workers](https://landthelab.com/questions/schedule-video-processing-across-cpu-and-gpu-workers) | System design | Single report | Oct 2026 |
 | [Design a workflow orchestration system](https://landthelab.com/questions/design-a-workflow-orchestration-system) | System design | Single report | Oct 2026 |
-| [Aggregate and query vehicle telemetry](https://landthelab.com/questions/aggregate-and-query-vehicle-telemetry) | System design | Low | Sep 2026 |
 | [Fast search over large autonomous-vehicle logs](https://landthelab.com/questions/fast-search-over-large-autonomous-vehicle-logs) | System design | Low | Sep 2026 |
 | [Design an autonomous-vehicle simulator](https://landthelab.com/questions/design-an-autonomous-vehicle-simulator) | System design | Single report | Aug 2026 |
 
@@ -68,4 +70,4 @@ What each round grades, its AI policy and how to prep: [Nuro interview process](
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

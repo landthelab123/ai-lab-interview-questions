@@ -1,6 +1,6 @@
 # Amazon interview questions and loop (2026)
 
-327 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
+322 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
 
 ## The loop
 
@@ -183,6 +183,8 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Low | Nov 2026 |
+| [Set whose elements expire: implement, analyze and test](https://landthelab.com/questions/set-whose-elements-expire-implement-analyze-and-test) | Coding | Single report | Nov 2026 |
 | [Best time to buy and sell stock](https://landthelab.com/questions/best-time-to-buy-and-sell-stock) | Coding | Single report | Nov 2026 |
 | [Two-priority message buffer with size-based eviction and drain](https://landthelab.com/questions/two-priority-message-buffer-with-size-based-eviction-and-drain) | Coding | Single report | Nov 2026 |
 | [Design a pizza price calculator](https://landthelab.com/questions/design-a-pizza-price-calculator) | OO design | Single report | Nov 2026 |
@@ -192,7 +194,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Task scheduler with a cooldown between identical tasks](https://landthelab.com/questions/task-scheduler-with-a-cooldown-between-identical-tasks) | Coding | Single report | Nov 2026 |
 | [Flood fill: recolor a connected region of an image](https://landthelab.com/questions/flood-fill-recolor-a-connected-region-of-an-image) | Coding | Single report | Nov 2026 |
 | [Merge k sorted lists](https://landthelab.com/questions/merge-k-sorted-lists) | Coding | Single report | Nov 2026 |
-| [Sliding-window request rate limiter](https://landthelab.com/questions/sliding-window-request-rate-limiter) | Coding | Low | Nov 2026 |
 | [Word search with a word search II follow-up](https://landthelab.com/questions/word-search-with-a-word-search-ii-follow-up) | Coding | Low | Nov 2026 |
 | [Assign cookies to satisfy the most children](https://landthelab.com/questions/assign-cookies-to-satisfy-the-most-children) | Coding | Single report | Nov 2026 |
 | [Maximum root-to-leaf path sum in a binary tree](https://landthelab.com/questions/maximum-root-to-leaf-path-sum-in-a-binary-tree) | Coding | Single report | Nov 2026 |
@@ -249,15 +250,13 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Design Amazon Kindle (object-oriented)](https://landthelab.com/questions/design-amazon-kindle-object-oriented) | OO design | Single report | Jan 2026 |
 | [Vertical order traversal of a binary tree](https://landthelab.com/questions/vertical-order-traversal-of-a-binary-tree) | Coding | Single report | Jan 2026 |
 | [Implement k-means clustering from scratch](https://landthelab.com/questions/implement-k-means-clustering-from-scratch) | Coding | Single report | Dec 2025 |
-| [Shortest path in a grid with obstacles](https://landthelab.com/questions/shortest-path-in-a-grid-with-obstacles) | Coding | Low | Dec 2025 |
-| [Divide two integers without division](https://landthelab.com/questions/divide-two-integers-without-division) | Coding | Single report | Dec 2025 |
-| [Write a PyTorch training loop](https://landthelab.com/questions/write-a-pytorch-training-loop) | Coding | Single report | Dec 2025 |
 
 ### System design
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
 | [Design Dropbox: file sync and sharing across devices](https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices) | System design | Single report | Nov 2026 |
+| [Design the customers-also-bought list on a product page](https://landthelab.com/questions/design-the-customers-also-bought-list-on-a-product-page) | System design | Single report | Nov 2026 |
 | [Design real-time game statistics with Redis and its failure handling](https://landthelab.com/questions/design-real-time-game-statistics-with-redis-and-its-failure-handling) | System design | Single report | Nov 2026 |
 | [Design YouTube: video upload, transcoding and streaming](https://landthelab.com/questions/design-youtube-video-upload-transcoding-and-streaming) | System design | Single report | Nov 2026 |
 | [Design an ad click aggregation system](https://landthelab.com/questions/design-an-ad-click-aggregation-system) | System design | Single report | Nov 2026 |
@@ -291,10 +290,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Design an LLM chatbot: training data, rewards and deployment](https://landthelab.com/questions/design-an-llm-chatbot-training-data-rewards-and-deployment) | System design | Single report | Jan 2026 |
 | [GRPO in NumPy: group-relative advantages, process and shaped rewards](https://landthelab.com/questions/grpo-in-numpy-group-relative-advantages-process-and-shaped-rewards) | AI/ML design | Single report | Jan 2026 |
 | [Multi-head attention with a KV cache and grouped-query attention](https://landthelab.com/questions/multi-head-attention-with-a-kv-cache-and-grouped-query-attention) | AI/ML design | Single report | Jan 2026 |
-| [Design an LLM output quality validation system](https://landthelab.com/questions/design-an-llm-output-quality-validation-system) | System design | Single report | Dec 2025 |
-| [Design an S3-like object storage system](https://landthelab.com/questions/design-an-s3-like-object-storage-system) | System design | Single report | Dec 2025 |
-| [Floating-point formats for training and an ablation study](https://landthelab.com/questions/floating-point-formats-for-training-and-an-ablation-study) | AI/ML design | Single report | Dec 2025 |
-| [Tensor parallelism versus pipeline parallelism](https://landthelab.com/questions/tensor-parallelism-versus-pipeline-parallelism) | AI/ML design | Single report | Dec 2025 |
 
 ### Behavioral and leadership
 
@@ -380,4 +375,4 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

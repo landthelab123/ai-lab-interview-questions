@@ -1,6 +1,6 @@
 # Anthropic interview questions and loop (2026)
 
-64 engineering interview questions candidates report from Anthropic, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Anthropic on Land the Lab](https://landthelab.com/companies/anthropic)**.
+64 engineering interview questions candidates report from Anthropic, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Anthropic on Land the Lab](https://landthelab.com/companies/anthropic)**.
 
 ## The loop
 
@@ -61,6 +61,7 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Image job service: one FIFO worker, then a thread pool with cancel](https://landthelab.com/questions/image-job-service-one-fifo-worker-then-a-thread-pool-with-cancel) | Coding | Single report | Dec 2026 |
 | [Review a series of pull requests](https://landthelab.com/questions/review-a-series-of-pull-requests) | Coding | Single report | Nov 2026 |
 | [Concurrent same-host web crawler](https://landthelab.com/questions/concurrent-same-host-web-crawler) | Coding | High | Oct 2026 |
 | [Fix a function-cache key function, then make it durable](https://landthelab.com/questions/fix-a-function-cache-key-function-then-make-it-durable) | Coding | High | Oct 2026 |
@@ -81,7 +82,6 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 | [Threshold infection spread on a grid](https://landthelab.com/questions/threshold-infection-spread-on-a-grid) | Coding | Single report | Jul 2026 |
 | [Weighted data batcher with deterministic resume](https://landthelab.com/questions/weighted-data-batcher-with-deterministic-resume) | Coding | Medium | May 2026 |
 | [Thread-safe task queue on a linked list](https://landthelab.com/questions/thread-safe-task-queue-on-a-linked-list) | Coding | Medium | Feb 2026 |
-| [Kernel-optimization take-home scored by speedup](https://landthelab.com/questions/kernel-optimization-take-home-scored-by-speedup) | Coding | Low | Dec 2025 |
 | [Group prompts into templates under concurrent ingestion](https://landthelab.com/questions/group-prompts-into-templates-under-concurrent-ingestion) | Coding |  |  |
 | [Minimum workers with first-free job assignment](https://landthelab.com/questions/minimum-workers-with-first-free-job-assignment) | Coding |  |  |
 
@@ -133,4 +133,4 @@ What each round grades, its AI policy and how to prep: [Anthropic interview proc
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

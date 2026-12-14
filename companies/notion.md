@@ -1,6 +1,6 @@
 # Notion interview questions and loop (2026)
 
-13 engineering interview questions candidates report from Notion, most recently in Jun 2026. Worked answers, a rubric per level and a prep plan: **[Notion on Land the Lab](https://landthelab.com/companies/notion)**.
+14 engineering interview questions candidates report from Notion, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Notion on Land the Lab](https://landthelab.com/companies/notion)**.
 
 ## The loop
 
@@ -34,7 +34,8 @@ What each round grades, its AI policy and how to prep: [Notion interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Nested todo list with subtasks](https://landthelab.com/questions/nested-todo-list-with-subtasks) | Coding | Medium | Jun 2026 |
+| [Nested todo list with subtasks](https://landthelab.com/questions/nested-todo-list-with-subtasks) | Coding | Medium | Dec 2026 |
+| [Fix failing tests in a TypeScript app whose APIs name ids differently](https://landthelab.com/questions/fix-failing-tests-in-a-typescript-app-whose-apis-name-ids-differently) | Coding | Single report | Dec 2026 |
 | [Top K error strings in a time window](https://landthelab.com/questions/top-k-error-strings-in-a-time-window) | Coding | Single report | Jun 2026 |
 | [Todo list system design in code](https://landthelab.com/questions/todo-list-system-design-in-code) | Coding | Single report | Jun 2026 |
 | [DAG utility with add, validate and query](https://landthelab.com/questions/dag-utility-with-add-validate-and-query) | Coding | Single report | Apr 2026 |
@@ -44,7 +45,7 @@ What each round grades, its AI policy and how to prep: [Notion interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
-| [Design Google Calendar: recurring events, invites and free/busy](https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy) | System design | Single report | Jun 2026 |
+| [Design Google Calendar: recurring events, invites and free/busy](https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy) | System design | Single report | Dec 2026 |
 | [Design an event analytics platform](https://landthelab.com/questions/design-an-event-analytics-platform) | System design | Single report | Apr 2026 |
 
 ### Hiring manager
@@ -61,4 +62,4 @@ What each round grades, its AI policy and how to prep: [Notion interview process
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

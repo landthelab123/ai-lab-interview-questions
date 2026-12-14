@@ -1,6 +1,6 @@
 # Mercor interview questions and loop (2026)
 
-29 engineering interview questions candidates report from Mercor, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Mercor on Land the Lab](https://landthelab.com/companies/mercor)**.
+30 engineering interview questions candidates report from Mercor, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Mercor on Land the Lab](https://landthelab.com/companies/mercor)**.
 
 ## The loop
 
@@ -54,9 +54,9 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Design a workflow orchestration system](https://landthelab.com/questions/design-a-workflow-orchestration-system) | System design | Low | Dec 2026 |
 | [Design a distributed job scheduler](https://landthelab.com/questions/design-a-distributed-job-scheduler) | System design | Single report | Nov 2026 |
 | [Design a payment system](https://landthelab.com/questions/design-a-payment-system) | System design | Single report | Oct 2026 |
-| [Design a workflow orchestration system](https://landthelab.com/questions/design-a-workflow-orchestration-system) | System design | Low | Oct 2026 |
 | [Design ChatGPT](https://landthelab.com/questions/design-chatgpt) | System design | Medium | Sep 2026 |
 | [Design a ticket booking system](https://landthelab.com/questions/design-a-ticket-booking-system) | System design | Single report | Jul 2026 |
 
@@ -64,9 +64,10 @@ What each round grades, its AI policy and how to prep: [Mercor interview process
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [Raise recall and fix the ranking of a working search engine](https://landthelab.com/questions/raise-recall-and-fix-the-ranking-of-a-working-search-engine) | AI/ML design | Single report | Dec 2026 |
 | [Review a compact GPT-style transformer implementation](https://landthelab.com/questions/review-a-compact-gpt-style-transformer-implementation) | AI/ML design | Single report | Jul 2026 |
 | [Design candidate search for a talent marketplace](https://landthelab.com/questions/design-candidate-search-for-a-talent-marketplace) | AI/ML design | Low | May 2026 |
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

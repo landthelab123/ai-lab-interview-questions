@@ -1,6 +1,6 @@
 # Waymo interview questions and loop (2026)
 
-66 engineering interview questions candidates report from Waymo, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Waymo on Land the Lab](https://landthelab.com/companies/waymo)**.
+68 engineering interview questions candidates report from Waymo, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Waymo on Land the Lab](https://landthelab.com/companies/waymo)**.
 
 ## The loop
 
@@ -24,6 +24,8 @@ What each round grades, its AI policy and how to prep: [Waymo interview process]
 
 | Question | Type | How often | Last asked |
 |---|---|---|---|
+| [NumPy from scratch: stable softmax, multi-head attention, a conv layer](https://landthelab.com/questions/numpy-from-scratch-stable-softmax-multi-head-attention-a-conv-layer) | Coding | Single report | Dec 2026 |
+| [Give each drone a stay or drop command so none end up adjacent](https://landthelab.com/questions/give-each-drone-a-stay-or-drop-command-so-none-end-up-adjacent) | Coding | Single report | Nov 2026 |
 | [Task scheduler with a cooldown between identical tasks](https://landthelab.com/questions/task-scheduler-with-a-cooldown-between-identical-tasks) | Coding | Single report | Oct 2026 |
 | [Island areas and water boundaries](https://landthelab.com/questions/island-areas-and-water-boundaries) | Coding | Single report | Sep 2026 |
 | [Is a vehicle ready to go after its maintenance events?](https://landthelab.com/questions/is-a-vehicle-ready-to-go-after-its-maintenance-events) | Coding | Single report | Sep 2026 |
@@ -118,4 +120,4 @@ What each round grades, its AI policy and how to prep: [Waymo interview process]
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

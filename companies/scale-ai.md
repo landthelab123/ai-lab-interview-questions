@@ -1,6 +1,6 @@
 # Scale AI interview questions and loop (2026)
 
-23 engineering interview questions candidates report from Scale AI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Scale AI on Land the Lab](https://landthelab.com/companies/scale-ai)**.
+20 engineering interview questions candidates report from Scale AI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Scale AI on Land the Lab](https://landthelab.com/companies/scale-ai)**.
 
 ## The loop
 
@@ -35,9 +35,6 @@ What each round grades, its AI policy and how to prep: [Scale AI interview proce
 | [Update a grid of firing neurons](https://landthelab.com/questions/update-a-grid-of-firing-neurons) | Coding | Single report | Feb 2026 |
 | [Implement multi-head attention and LLM sampling](https://landthelab.com/questions/implement-multi-head-attention-and-llm-sampling) | Coding | Single report | Feb 2026 |
 | [Party hours and quiet gaps by neighborhood and city](https://landthelab.com/questions/party-hours-and-quiet-gaps-by-neighborhood-and-city) | Coding | Low | Dec 2025 |
-| [Angle between clock hands](https://landthelab.com/questions/angle-between-clock-hands) | Coding | Single report | Dec 2025 |
-| [Load balancer with worker states, a priority queue and autoscaling](https://landthelab.com/questions/load-balancer-with-worker-states-a-priority-queue-and-autoscaling) | Coding | Single report | Dec 2025 |
-| [Lowest common ancestor in an N-ary tree](https://landthelab.com/questions/lowest-common-ancestor-in-an-n-ary-tree) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -67,4 +64,4 @@ What each round grades, its AI policy and how to prep: [Scale AI interview proce
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

@@ -1,6 +1,6 @@
 # Netflix interview questions and loop (2026)
 
-44 engineering interview questions candidates report from Netflix, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Netflix on Land the Lab](https://landthelab.com/companies/netflix)**.
+43 engineering interview questions candidates report from Netflix, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Netflix on Land the Lab](https://landthelab.com/companies/netflix)**.
 
 ## The loop
 
@@ -72,7 +72,6 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 | [Design an ad pacing system](https://landthelab.com/questions/design-an-ad-pacing-system) | System design | Single report | Apr 2026 |
 | [Design an ML platform portal](https://landthelab.com/questions/design-an-ml-platform-portal) | AI/ML design | Single report | Feb 2026 |
 | [Build a recommender, then a chatbot on top of it](https://landthelab.com/questions/build-a-recommender-then-a-chatbot-on-top-of-it) | System design | Single report | Jan 2026 |
-| [Design an ad click aggregation system](https://landthelab.com/questions/design-an-ad-click-aggregation-system) | System design | Single report | Dec 2025 |
 
 ### Hiring manager
 
@@ -96,4 +95,4 @@ What each round grades, its AI policy and how to prep: [Netflix interview proces
 
 ---
 
-Updated 2026-12-07 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
