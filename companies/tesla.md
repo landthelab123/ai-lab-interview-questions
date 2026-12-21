@@ -1,6 +1,6 @@
 # Tesla interview questions and loop (2026)
 
-38 engineering interview questions candidates report from Tesla, most recently in Sep 2026. Worked answers, a rubric per level and a prep plan: **[Tesla on Land the Lab](https://landthelab.com/companies/tesla)**.
+37 engineering interview questions candidates report from Tesla, most recently in Sep 2026. Worked answers, a rubric per level and a prep plan: **[Tesla on Land the Lab](https://landthelab.com/companies/tesla)**.
 
 ## The loop
 
@@ -43,7 +43,6 @@ What each round grades, its AI policy and how to prep: [Tesla interview process]
 | [Reinforcement learning for driving: PPO vs GRPO and a speed-limit reward](https://landthelab.com/questions/reinforcement-learning-for-driving-ppo-vs-grpo-and-a-speed-limit-reward) | AI/ML design | Single report | Feb 2026 |
 | [Remaining path length at every waypoint of a batch of trajectories](https://landthelab.com/questions/remaining-path-length-at-every-waypoint-of-a-batch-of-trajectories) | Coding | Single report | Feb 2026 |
 | [Single-threaded scheduler for one-shot, delayed and periodic tasks](https://landthelab.com/questions/single-threaded-scheduler-for-one-shot-delayed-and-periodic-tasks) | Coding | Single report | Jan 2026 |
-| [2D convolution forward pass in NumPy, with parameter counts](https://landthelab.com/questions/2d-convolution-forward-pass-in-numpy-with-parameter-counts) | Coding | Low | Dec 2025 |
 
 ### Coding
 
@@ -90,4 +89,4 @@ What each round grades, its AI policy and how to prep: [Tesla interview process]
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

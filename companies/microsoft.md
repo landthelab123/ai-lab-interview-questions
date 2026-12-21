@@ -1,6 +1,6 @@
 # Microsoft interview questions and loop (2026)
 
-219 engineering interview questions candidates report from Microsoft, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
+214 engineering interview questions candidates report from Microsoft, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Microsoft on Land the Lab](https://landthelab.com/companies/microsoft)**.
 
 ## The loop
 
@@ -57,10 +57,6 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 | [Balanced prefixes in a permutation](https://landthelab.com/questions/balanced-prefixes-in-a-permutation) | Coding | Low | Mar 2026 |
 | [Product of array except self](https://landthelab.com/questions/product-of-array-except-self) | Coding | Single report | Feb 2026 |
 | [Shortest cycle through each node](https://landthelab.com/questions/shortest-cycle-through-each-node) | Coding | Single report | Feb 2026 |
-| [A recent innovation you delivered](https://landthelab.com/questions/a-recent-innovation-you-delivered) | Behavioral | Single report | Dec 2025 |
-| [Count errors in a log stream with a moving average](https://landthelab.com/questions/count-errors-in-a-log-stream-with-a-moving-average) | System design | Single report | Dec 2025 |
-| [Debug performance problems in a distributed system](https://landthelab.com/questions/debug-performance-problems-in-a-distributed-system) | System design | Single report | Dec 2025 |
-| [Design a device telemetry pipeline for real-time and batch use](https://landthelab.com/questions/design-a-device-telemetry-pipeline-for-real-time-and-batch-use) | System design | Single report | Dec 2025 |
 
 ### Technical phone screen
 
@@ -209,7 +205,6 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 | [Infer a user's intent from their typing in real time](https://landthelab.com/questions/infer-a-user-s-intent-from-their-typing-in-real-time) | AI/ML design | Single report | Jan 2026 |
 | [Make LLM output match a word processor's formatting](https://landthelab.com/questions/make-llm-output-match-a-word-processor-s-formatting) | System design | Single report | Jan 2026 |
 | [Reward-model RLHF versus direct preference optimization](https://landthelab.com/questions/reward-model-rlhf-versus-direct-preference-optimization) | AI/ML design | Single report | Jan 2026 |
-| [Design a cloud console's main page after sign-in](https://landthelab.com/questions/design-a-cloud-console-s-main-page-after-sign-in) | System design | Single report | Dec 2025 |
 
 ### Unconfirmed
 
@@ -270,4 +265,4 @@ What each round grades, its AI policy and how to prep: [Microsoft interview proc
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

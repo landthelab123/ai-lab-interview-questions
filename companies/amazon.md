@@ -1,6 +1,6 @@
 # Amazon interview questions and loop (2026)
 
-322 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
+319 engineering interview questions candidates report from Amazon, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Amazon on Land the Lab](https://landthelab.com/companies/amazon)**.
 
 ## The loop
 
@@ -176,8 +176,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Weighted random value generator](https://landthelab.com/questions/weighted-random-value-generator) | Coding | Single report | Jan 2026 |
 | [Design a package installer with dependencies](https://landthelab.com/questions/design-a-package-installer-with-dependencies) | System design | Single report | Jan 2026 |
 | [Top k lottery winners by spending](https://landthelab.com/questions/top-k-lottery-winners-by-spending) | Coding | Single report | Jan 2026 |
-| [Linear regression with hand-written gradient descent](https://landthelab.com/questions/linear-regression-with-hand-written-gradient-descent) | Coding | Single report | Dec 2025 |
-| [Word ladder: fewest one-letter changes between two words](https://landthelab.com/questions/word-ladder-fewest-one-letter-changes-between-two-words) | Coding | Single report | Dec 2025 |
 
 ### Coding
 
@@ -249,7 +247,6 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 | [Implement memcpy with misaligned addresses](https://landthelab.com/questions/implement-memcpy-with-misaligned-addresses) | Coding | Single report | Jan 2026 |
 | [Design Amazon Kindle (object-oriented)](https://landthelab.com/questions/design-amazon-kindle-object-oriented) | OO design | Single report | Jan 2026 |
 | [Vertical order traversal of a binary tree](https://landthelab.com/questions/vertical-order-traversal-of-a-binary-tree) | Coding | Single report | Jan 2026 |
-| [Implement k-means clustering from scratch](https://landthelab.com/questions/implement-k-means-clustering-from-scratch) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -375,4 +372,4 @@ What each round grades, its AI policy and how to prep: [Amazon interview process
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

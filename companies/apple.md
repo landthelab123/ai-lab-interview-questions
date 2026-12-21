@@ -1,6 +1,6 @@
 # Apple interview questions and loop (2026)
 
-105 engineering interview questions candidates report from Apple, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
+99 engineering interview questions candidates report from Apple, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Apple on Land the Lab](https://landthelab.com/companies/apple)**.
 
 | # | Round | Length | Format |
 |---|---|---|---|
@@ -83,9 +83,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [Runnable versus Callable and a thread-safe singleton](https://landthelab.com/questions/runnable-versus-callable-and-a-thread-safe-singleton) | Coding | Single report | Jan 2026 |
 | [Classify a stream of tokens with embeddings](https://landthelab.com/questions/classify-a-stream-of-tokens-with-embeddings) | AI/ML design | Single report | Jan 2026 |
 | [Find K pairs with the smallest sums](https://landthelab.com/questions/find-k-pairs-with-the-smallest-sums) | Coding | Single report | Dec 2025 |
-| [Design a multimodal RAG assistant](https://landthelab.com/questions/design-a-multimodal-rag-assistant) | System design | Single report | Dec 2025 |
-| [Generator for substring pattern matches](https://landthelab.com/questions/generator-for-substring-pattern-matches) | Coding | Single report | Dec 2025 |
-| [TF-IDF scoring for documents](https://landthelab.com/questions/tf-idf-scoring-for-documents) | Coding | Single report | Dec 2025 |
 
 ### Coding
 
@@ -130,7 +127,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 | [Design a CI/CD system](https://landthelab.com/questions/design-a-ci-cd-system) | System design | Single report | Feb 2026 |
 | [Design an ad click aggregation system](https://landthelab.com/questions/design-an-ad-click-aggregation-system) | System design | Low | Jan 2026 |
 | [Design Dropbox: file sync and sharing across devices](https://landthelab.com/questions/design-dropbox-file-sync-and-sharing-across-devices) | System design | Single report | Jan 2026 |
-| [Design news search and feeds without ML](https://landthelab.com/questions/design-news-search-and-feeds-without-ml) | System design | Single report | Dec 2025 |
 
 ### System design
 
@@ -144,8 +140,6 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 |---|---|---|---|
 | [Analyze the failures of a vision model](https://landthelab.com/questions/analyze-the-failures-of-a-vision-model) | AI/ML design | Single report | Mar 2026 |
 | [Write and speed up an image filter for on-device use](https://landthelab.com/questions/write-and-speed-up-an-image-filter-for-on-device-use) | AI/ML design | Single report | Mar 2026 |
-| [Classification model lifecycle and click-through prediction](https://landthelab.com/questions/classification-model-lifecycle-and-click-through-prediction) | AI/ML design | Single report | Dec 2025 |
-| [Design app store search](https://landthelab.com/questions/design-app-store-search) | AI/ML design | Single report | Dec 2025 |
 
 ### Behavioral and leadership
 
@@ -158,4 +152,4 @@ What each round grades, its AI policy and how to prep: [Apple interview process]
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

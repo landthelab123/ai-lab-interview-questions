@@ -1,6 +1,6 @@
 # Google interview questions and loop (2026)
 
-309 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
+306 engineering interview questions candidates report from Google, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Google on Land the Lab](https://landthelab.com/companies/google)**.
 
 ## The loop
 
@@ -279,8 +279,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Dot product of run-length encoded vectors](https://landthelab.com/questions/dot-product-of-run-length-encoded-vectors) | Coding | Single report | Jan 2026 |
 | [Design a poker game](https://landthelab.com/questions/design-a-poker-game) | OO design | Single report | Jan 2026 |
 | [All subsets of a list with duplicates](https://landthelab.com/questions/all-subsets-of-a-list-with-duplicates) | Coding | Single report | Jan 2026 |
-| [Shortest delivery route that avoids dangerous stops](https://landthelab.com/questions/shortest-delivery-route-that-avoids-dangerous-stops) | Coding | Single report | Dec 2025 |
-| [Top K similar movies from a similarity graph](https://landthelab.com/questions/top-k-similar-movies-from-a-similarity-graph) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -307,7 +305,6 @@ What each round grades, its AI policy and how to prep: [Google interview process
 | [Design a distributed rate limiter](https://landthelab.com/questions/design-a-distributed-rate-limiter) | System design | Low | Jan 2026 |
 | [Design a notification system](https://landthelab.com/questions/design-a-notification-system) | System design | Low | Jan 2026 |
 | [Design near-duplicate video detection at scale](https://landthelab.com/questions/design-near-duplicate-video-detection-at-scale) | System design | Single report | Jan 2026 |
-| [Design a top-K popular items system](https://landthelab.com/questions/design-a-top-k-popular-items-system) | System design | Single report | Dec 2025 |
 
 ### Tech talk
 
@@ -373,4 +370,4 @@ What each round grades, its AI policy and how to prep: [Google interview process
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

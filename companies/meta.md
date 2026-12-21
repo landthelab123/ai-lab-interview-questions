@@ -1,6 +1,6 @@
 # Meta interview questions and loop (2026)
 
-171 engineering interview questions candidates report from Meta, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
+162 engineering interview questions candidates report from Meta, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Meta on Land the Lab](https://landthelab.com/companies/meta)**.
 
 ## The loop
 
@@ -90,7 +90,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Moving average from a data stream](https://landthelab.com/questions/moving-average-from-a-data-stream) | Coding | Medium | Jan 2026 |
 | [Copy a linked list with random pointers](https://landthelab.com/questions/copy-a-linked-list-with-random-pointers) | Coding | Low | Jan 2026 |
 | [Merge intervals: combine every overlapping range](https://landthelab.com/questions/merge-intervals-combine-every-overlapping-range) | Coding | Low | Jan 2026 |
-| [Course schedule: can every course be finished?](https://landthelab.com/questions/course-schedule-can-every-course-be-finished) | Coding | Single report | Dec 2025 |
 
 ### Coding
 
@@ -143,13 +142,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Insert into a sorted circular linked list](https://landthelab.com/questions/insert-into-a-sorted-circular-linked-list) | Coding | Single report | Dec 2025 |
 | [Minimum time to finish target courses in a prerequisite DAG](https://landthelab.com/questions/minimum-time-to-finish-target-courses-in-a-prerequisite-dag) | Coding | Single report | Dec 2025 |
 | [Word break: split a string into dictionary words](https://landthelab.com/questions/word-break-split-a-string-into-dictionary-words) | Coding | Single report | Dec 2025 |
-| [Four short array and string exercises](https://landthelab.com/questions/four-short-array-and-string-exercises) | Coding | Single report | Dec 2025 |
-| [All root-to-leaf path sums](https://landthelab.com/questions/all-root-to-leaf-path-sums) | Coding | Single report | Dec 2025 |
-| [Convert an integer to hexadecimal](https://landthelab.com/questions/convert-an-integer-to-hexadecimal) | Coding | Single report | Dec 2025 |
-| [Design tic-tac-toe: an N-by-N game with win detection](https://landthelab.com/questions/design-tic-tac-toe-an-n-by-n-game-with-win-detection) | OO design | Single report | Dec 2025 |
-| [Insert plus or minus signs between digits to reach a target](https://landthelab.com/questions/insert-plus-or-minus-signs-between-digits-to-reach-a-target) | Coding | Single report | Dec 2025 |
-| [Making a large island](https://landthelab.com/questions/making-a-large-island) | Coding | Single report | Dec 2025 |
-| [Shortest distance from all buildings](https://landthelab.com/questions/shortest-distance-from-all-buildings) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -194,7 +186,6 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 | [Design an image copyright-violation detection system](https://landthelab.com/questions/design-an-image-copyright-violation-detection-system) | AI/ML design | Single report | Feb 2026 |
 | [Design a notification ranking system](https://landthelab.com/questions/design-a-notification-ranking-system) | AI/ML design | Single report | Jan 2026 |
 | [Design an ads ranking system with calibrated predictions](https://landthelab.com/questions/design-an-ads-ranking-system-with-calibrated-predictions) | AI/ML design | Single report | Jan 2026 |
-| [Design comment ranking for a news feed](https://landthelab.com/questions/design-comment-ranking-for-a-news-feed) | AI/ML design | Single report | Dec 2025 |
 
 ### Behavioral and leadership
 
@@ -229,4 +220,4 @@ What each round grades, its AI policy and how to prep: [Meta interview process](
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

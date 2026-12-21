@@ -1,6 +1,6 @@
 # Snowflake interview questions and loop (2026)
 
-90 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
+88 engineering interview questions candidates report from Snowflake, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Snowflake on Land the Lab](https://landthelab.com/companies/snowflake)**.
 
 ## The loop
 
@@ -64,7 +64,6 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 | [Shortest path between two cells in a grid](https://landthelab.com/questions/shortest-path-between-two-cells-in-a-grid) | Coding | Single report | Feb 2026 |
 | [Implement an event emitter](https://landthelab.com/questions/implement-an-event-emitter) | Coding | Single report | Jan 2026 |
 | [React class components, lifecycle methods and hooks](https://landthelab.com/questions/react-class-components-lifecycle-methods-and-hooks) | Coding | Single report | Jan 2026 |
-| [Validate a tic-tac-toe board state](https://landthelab.com/questions/validate-a-tic-tac-toe-board-state) | Coding | Single report | Dec 2025 |
 
 ### Coding
 
@@ -110,7 +109,6 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 | [Design a disk-backed key-value store under heavy contention](https://landthelab.com/questions/design-a-disk-backed-key-value-store-under-heavy-contention) | System design | Single report | Mar 2026 |
 | [Design a quota service](https://landthelab.com/questions/design-a-quota-service) | System design | Single report | Feb 2026 |
 | [Design an access management system](https://landthelab.com/questions/design-an-access-management-system) | System design | Single report | Jan 2026 |
-| [Design an S3-like object storage system](https://landthelab.com/questions/design-an-s3-like-object-storage-system) | System design | Single report | Dec 2025 |
 
 ### Hiring manager
 
@@ -141,4 +139,4 @@ What each round grades, its AI policy and how to prep: [Snowflake interview proc
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

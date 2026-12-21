@@ -1,6 +1,6 @@
 # Uber interview questions and loop (2026)
 
-120 engineering interview questions candidates report from Uber, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
+117 engineering interview questions candidates report from Uber, most recently in Nov 2026. Worked answers, a rubric per level and a prep plan: **[Uber on Land the Lab](https://landthelab.com/companies/uber)**.
 
 ## The loop
 
@@ -120,8 +120,6 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 | [Vertical order traversal of a binary tree](https://landthelab.com/questions/vertical-order-traversal-of-a-binary-tree) | Coding | Single report | Feb 2026 |
 | [Cart and pricing engine for a food delivery order](https://landthelab.com/questions/cart-and-pricing-engine-for-a-food-delivery-order) | OO design | Single report | Jan 2026 |
 | [Smallest starting index that never leaves on the left](https://landthelab.com/questions/smallest-starting-index-that-never-leaves-on-the-left) | Coding | Single report | Dec 2025 |
-| [Group dependent tasks into parallel levels](https://landthelab.com/questions/group-dependent-tasks-into-parallel-levels) | Coding | Single report | Dec 2025 |
-| [Place K pickup points to minimize total L1 distance](https://landthelab.com/questions/place-k-pickup-points-to-minimize-total-l1-distance) | Coding | Single report | Dec 2025 |
 
 ### System design
 
@@ -147,7 +145,6 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 | [Design a top-K popular items system](https://landthelab.com/questions/design-a-top-k-popular-items-system) | System design | Medium | Mar 2026 |
 | [Design a personalized search ranking system](https://landthelab.com/questions/design-a-personalized-search-ranking-system) | AI/ML design | Low | Mar 2026 |
 | [Design a driver queue for a pickup area](https://landthelab.com/questions/design-a-driver-queue-for-a-pickup-area) | System design | Single report | Feb 2026 |
-| [Design a nearby restaurant recommendation system](https://landthelab.com/questions/design-a-nearby-restaurant-recommendation-system) | AI/ML design | Single report | Dec 2025 |
 
 ### Hiring manager
 
@@ -172,4 +169,4 @@ What each round grades, its AI policy and how to prep: [Uber interview process](
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

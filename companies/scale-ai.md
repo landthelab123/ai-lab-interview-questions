@@ -1,6 +1,6 @@
 # Scale AI interview questions and loop (2026)
 
-20 engineering interview questions candidates report from Scale AI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Scale AI on Land the Lab](https://landthelab.com/companies/scale-ai)**.
+19 engineering interview questions candidates report from Scale AI, most recently in Oct 2026. Worked answers, a rubric per level and a prep plan: **[Scale AI on Land the Lab](https://landthelab.com/companies/scale-ai)**.
 
 ## The loop
 
@@ -34,7 +34,6 @@ What each round grades, its AI policy and how to prep: [Scale AI interview proce
 | [Order queries to minimize total completion time](https://landthelab.com/questions/order-queries-to-minimize-total-completion-time) | Coding | Single report | Apr 2026 |
 | [Update a grid of firing neurons](https://landthelab.com/questions/update-a-grid-of-firing-neurons) | Coding | Single report | Feb 2026 |
 | [Implement multi-head attention and LLM sampling](https://landthelab.com/questions/implement-multi-head-attention-and-llm-sampling) | Coding | Single report | Feb 2026 |
-| [Party hours and quiet gaps by neighborhood and city](https://landthelab.com/questions/party-hours-and-quiet-gaps-by-neighborhood-and-city) | Coding | Low | Dec 2025 |
 
 ### System design
 
@@ -64,4 +63,4 @@ What each round grades, its AI policy and how to prep: [Scale AI interview proce
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

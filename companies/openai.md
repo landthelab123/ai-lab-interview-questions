@@ -1,6 +1,6 @@
 # OpenAI interview questions and loop (2026)
 
-132 engineering interview questions candidates report from OpenAI, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
+130 engineering interview questions candidates report from OpenAI, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[OpenAI on Land the Lab](https://landthelab.com/companies/openai)**.
 
 ## The loop
 
@@ -113,7 +113,6 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 | [Design a RAG system over company docs](https://landthelab.com/questions/design-a-rag-system-over-company-docs) | System design | Single report | Mar 2026 |
 | [Design Google Calendar: recurring events, invites and free/busy](https://landthelab.com/questions/design-google-calendar-recurring-events-invites-and-free-busy) | System design | Low | Jan 2026 |
 | [Design TinyURL: a URL shortener with fast redirects](https://landthelab.com/questions/design-tinyurl-a-url-shortener-with-fast-redirects) | System design | Low | Jan 2026 |
-| [Improve a chatbot's answers to questions it doesn't know](https://landthelab.com/questions/improve-a-chatbot-s-answers-to-questions-it-doesn-t-know) | System design | Single report | Dec 2025 |
 
 ### Linux
 
@@ -171,7 +170,6 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 | [First meeting point of two digit-sum sequences](https://landthelab.com/questions/first-meeting-point-of-two-digit-sum-sequences) | Coding | Single report | Mar 2026 |
 | [Simulate particles from a point source hitting a screen](https://landthelab.com/questions/simulate-particles-from-a-point-source-hitting-a-screen) | Coding | Single report | Feb 2026 |
 | [Resolve a cd command to an absolute path](https://landthelab.com/questions/resolve-a-cd-command-to-an-absolute-path) | Coding | Single report | Dec 2025 |
-| [In-memory SQL table with filtering and multi-key sorting](https://landthelab.com/questions/in-memory-sql-table-with-filtering-and-multi-key-sorting) | Coding | Low | Dec 2025 |
 
 ### Tech talk
 
@@ -190,4 +188,4 @@ What each round grades, its AI policy and how to prep: [OpenAI interview process
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).

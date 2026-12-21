@@ -1,6 +1,6 @@
 # Airbnb interview questions and loop (2026)
 
-69 engineering interview questions candidates report from Airbnb, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
+68 engineering interview questions candidates report from Airbnb, most recently in Dec 2026. Worked answers, a rubric per level and a prep plan: **[Airbnb on Land the Lab](https://landthelab.com/companies/airbnb)**.
 
 ## The loop
 
@@ -104,7 +104,6 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 | [Design an A/B testing platform](https://landthelab.com/questions/design-an-a-b-testing-platform) | System design | Single report | Apr 2026 |
 | [Design photo and listing quality models](https://landthelab.com/questions/design-photo-and-listing-quality-models) | AI/ML design | Single report | Jan 2026 |
 | [Design Airbnb's notification system](https://landthelab.com/questions/design-airbnb-s-notification-system) | System design | Low | Dec 2025 |
-| [Design a user activity query system](https://landthelab.com/questions/design-a-user-activity-query-system) | System design | Single report | Dec 2025 |
 
 ### Tech talk
 
@@ -134,4 +133,4 @@ What each round grades, its AI policy and how to prep: [Airbnb interview process
 
 ---
 
-Updated 2026-12-14 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
+Updated 2026-12-21 from [Land the Lab](https://landthelab.com). Back to [all companies](../README.md).
